@@ -171,11 +171,20 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 | Eenheeten | mg/dL oder mmol/L, °C oder °F, kg oder lb. Du kanns zu all Moment wiesselen; d'Wäerter ginn ëmgerechent. Hei schalts de och d'Kuelenhydrater beim Iessen un |
 | Grafiken | Fir all Zort Miesswäert: wéi eng Zäit d'Kaart ënner Miesswäerter weist a mat wéi enger déi grouss Grafik opgeet, a wéi eng Bluttzocker-Grafik als éischt kënnt |
 | Erënnerungen | Wéi se sech widderhuelen, wat se weisen, an en Test |
+| App-Spär & Widget | Wien d'App opmaache kann, a wat de Startecran weist. Kuck hei drënner |
 | Backupen | Kuck hei drënner |
 | Garmin | Iwwerhëlt, wat deng Garmin-Auer an -Wo moossen. Kuck hei drënner |
 | Exportéieren | De Rapport fir den Dokter (PDF), oder all Donnéeën als Datei fir aner Programmer. Kuck hei drënner |
 | Importéieren & löschen | Iwwerhëlt Miesswäerter aus enger Excel-Datei, oder löscht se all. Kuck hei drënner |
 | Updates & Info | No Updaten kucken, Benoriichtegungen, Rondgang, dëst Handbuch, Iwwer |
+
+### App-Spär a Widget
+
+Mat **App spären** geet Health-y just mat dengem Fanger, dengem Gesiicht oder dem PIN vum Handy op, esou wéi Android dono freet. Wann's de d'App verléiss, späert se sech no der gewielter Zäit nees, am Ufank 1 Minutt. Wat's de grad agetippt hues, ass nom Entspären nach do. Och d'Lëscht vun de leschten Appe weist kee Bild dovun (virun Android 13 sinn dann och keng Screenshots méiglech). Den Handy brauch dofir eng eegen Ecranspär. Erënnerungen an hir Knäppercher funktionéiere weider, ouni ze entspären.
+
+De **Widget** um Startecran gëtt et an dräi Zorten: mat engem Rank, dee weist, wéi vill vun haut gemaach ass, als Linn mat all de Ronne vum Dag, oder mat enger grousser Auerzäit op denger Akzentfaarf. All eenzele weist déi nächst Ronn vun haut, wat dran ass, wat verpasst gouf a wat duerno kënnt. Maach en méi grouss, fir méi ze gesinn. Tipp drop, fir **Haut** opzemaachen. Lee en mat **Op de Startecran leeën** an der Zort, déi s de wëlls, dohin, oder andeems de de Fanger um Startecran häls. Bei méi Persoune weist en, wiem seng Ronn et ass.
+
+Ouni **Weise, wat an der Ronn ass** weist de Widget just d'Auerzäit, d'Ronn a wéi vill nach op ass. Wann's de d'App-Spär uschalts, geet dat och aus; du kanns et nees uschalten.
 
 ### Exportéieren
 
@@ -306,6 +315,8 @@ Eeler Backupe gi geläscht: standardméisseg bleiwen op all Späicherplaz déi 1
 An enger Späicherplaz wiels de, wéi eng automatesch Backupen dohi ginn. Bei Späicherplazen am Netz wiels de och d'**Verbindung**: mobil Donnéeën, och am Roaming, mobil Donnéeën, ausser am Roaming (Standard) oder just am WLAN. Ass d'Verbindung net erlaabt, waart de Backup a leeft méi spéit vu selwer.
 
 No all Backup hëlt d'App d'Datei zeréck a vergläicht se mat dengen Donnéeën. Wann alles stëmmt, steet bei der Späicherplaz „kontrolléiert ✓“. Wann net, steet do, wat net stëmmt.
+
+Wann en automatesche Backup och no e puer Versich net klappt, seet eng Benoriichtegung, wou a firwat. Tipp drop, fir d'Backupen opzemaachen. Se geet ewech, soubal alles nees klappt. Och an den **Astellungen** steet, wat net geklappt huet.
 
 ### Zerécksetzen
 
