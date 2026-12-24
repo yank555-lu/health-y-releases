@@ -1,0 +1,255 @@
+# Benotzerhandbuch fir Health-y
+
+Health-y ass en Notizbuch fir deng Gesondheet: Bluttdrock, Bluttzocker, Temperatur, Gewiicht a Medikamenter mat Erënnerungen, fir eng oder méi Persounen. Alles bleift op dengem Handy an op de Späicherplazen, déi's de dir eraussichs.
+
+Health-y ass kee medezineschen Apparat a gëtt kee medezinesche Rot. D'App vergläicht deng Zuelen just mat Grenzen. Schwätz mat dengem Dokter iwwer deng Wäerter, a ruff am Noutfall den 112 un.
+
+Aner Sproochen: [English](manual.en.md) · [Deutsch](manual.de.md) · [Français](manual.fr.md) · [Italiano](manual.it.md)
+
+## Fir unzefänken
+
+### Installéieren an updaten
+
+Health-y ass net am Play Store. Installéier d'APK vun der leschter Versioun vun der [Release-Säit](https://github.com/yank555-lu/health-y-releases/releases/latest). Android freet eemol, ob Appen aus där Quell installéiert däerfen ginn.
+
+Duerno updatet d'App sech eleng. Se kuckt no enger neier Versioun, wann's de se opmaachs, an eemol am Dag. Fir all nei Versioun kënnt eemol eng Benoriichtegung; wann's de drop tipps, geet **Astellungen > Updates & Info** op, wou's de se eroflueds an installéiers. Do kanns de och selwer kucken oder d'Sich ausschalten.
+
+### Den éischte Start
+
+E kuerze Rondgang (7 Säiten) erkläert dat Wichtegst. Eng Säit weist, wat Android fir d'Erënnerungen erlabe muss, z.B. Benoriichtegungen an Alarmer um ganzen Ecran: tipp op all Zeil, déi nach net erlaabt ass. Du kanns en ëmmer erëm iwwer **Astellungen > Updates & Info** kucken.
+
+### Déi fënnef Tabs
+
+| Tab | Fir wat |
+| --- | --- |
+| Haut | D'Ronnen vum Dag ofhaken, en neie Miesswäert androen a kucken, wat gemooss gouf |
+| Miesswäerter | De leschte Wäert vun all Zort an all déi virdrun |
+| Ronnen | Wat's de zu enger Auerzäit zesummen méchs, an der richteger Reiefolleg |
+| Medis | Deng Medikamenter mat Quantitéit, Ronnen an Deeg |
+| Astellungen | Usiicht, Persounen, Eenheeten, Erënnerungen, Backupen, Updaten |
+
+## Miesswäerter androen
+
+Tipp an **Haut** op **+** a wiel, wat's de gemooss hues. D'Zuelen fänken bei dengem leschte Wäert un: dréi se oder tipp op eng, fir se anzetippen. Gespäichert ginn Datum an Auerzäit vum Moment, wou's de op **Späicheren** tipps. Wann's de méi fréi gemooss hues, tipp drop a wiel anerer. **Elo** bréngt dech zeréck op déi aktuell Zäit. Eng Notiz ass fräiwëlleg.
+
+| Zort | Wat's de derbäi uginn kanns |
+| --- | --- |
+| Bluttdrock | Ieweschten an ënneschte Wäert, Puls, wéi en Aarm oder Handgelenk |
+| Bluttzocker | Wéini: niichter, virum oder nom Iessen, virum Schlofegoen. Gemooss mat: Fanger, CGM (e Sensor) oder Labo; wat's de normalerweis benotz, stells de ënner **Astellungen > Persounen** an |
+| Temperatur | Wou gemooss gouf |
+| Gewiicht | |
+
+**Bluttdrock e puer Mol hannerteneen gemooss:** tipp op **Nach eng Kéier gemooss** an dro déi nächst Miessung an. Se zielen als eng, mat hirem Mëttelwäert.
+
+**Ongewéinlech Wäerter:** wann eng Zuel no engem Tippfeeler oder der falscher Eenheet ausgesäit, oder d'Zäit an der Zukunft läit, freet Health-y virum Späicheren **Stëmmt dat?** Du kanns ëmmer trotzdeem späicheren.
+
+**Verbesseren:** tipp op e Miesswäert, fir en z'änneren, oder läsch e mat der Dreckskëscht.
+
+### Iessen
+
+Mat **+ > Iessen** schreifs de op, wat's de giess oder gedronk hues. D'**Moolzecht** (Moiesiessen, Mëttegiessen, Owesiessen, Snack oder Gedrënks) riicht sech no der Auerzäit; wiel eng aner, wann se net stëmmt. Bei **Wat** schreifs de et mat dengen eegenen Wierder, oder wiels mam Feil eppes, wat's de viru kuerzem agedroen hues. Du kanns et och eidel loossen.
+
+Wann's de **Kuelenhydrater** ziels, da schalt ënner **Astellungen > Eenheeten** **Kuelenhydrater opschreiwen** un. All Moolzecht huet dann e Feld fir d'Gramm, an Haut weist se riets.
+
+Eng Moolzecht kann och e Schrëtt an enger Ronn sinn: tipp ënner **Ronnen** op **Derbäisetzen** an dann op **Iessen**. Wann de Moment duerno eng Zäit waart, z. B. 2 Stonnen nom Iessen, dann zielt dat vun do un, wou's de wierklech giess hues.
+
+## Grafiken
+
+Ënner **Miesswäerter** weist all Kaart déi lescht Deeg am Klengen: am Ufank 7, beim Gewiicht ee Mount. Beim **Bluttdrock** ass d'Linn iwwer de Balken de Puls. Tipp op eng Kaart fir déi grouss Grafik. Drënner stinn d'Duerchschnëtter an all d'Miesswäerter vun där Zäit.
+
+- **Zäit:** 1 Woch, 1, 3, 6 oder 9 Méint, 1 Joer, oder **Alles**. Mat de Feiler gees de an der Zäit zréck an erëm no vir. Eng kuerz Zäit weist all Miesswäert, eng méi laang weist Duerchschnëtter: ee Punkt pro Dag, pro Woch, oder pro 4 Wochen, wann et e puer Joer sinn.
+- **Mat de Fanger:** zéi zwee Fanger auserneen, fir manner Zäit méi genee ze gesinn, oder zesummen, fir méi ze gesinn. Wësch no lénks oder riets, fir duerch d'Deeg ze goen.
+- **Detailer:** tipp op e Punkt. Oder hal de Fanger op d'Grafik a réckel en driwwer.
+- **Bluttdrock** huet eng Grafik fir all vun den zwou Zuelen, op de Faarwe vun hire Stufen, an eng fir de Puls. Wann's de op ee Punkt tipps, gëtt dee selwechte Miesswäert an alle markéiert.
+- **Bluttzocker** huet zwou Grafiken, mat engem Knäppchen fir all eenzel. **Dag fir Dag** geet der Zäit no; bei Duerchschnëtter weist e Stréch vum niddregsten bis zum héchste Wäert. **No Auerzäit** leet all d'Deeg iwwerteneen, vun 0:00 bis 24:00, ee Punkt pro Miesswäert (oder pro Stonn, mam Duerchschnëtt, wann et ganz vill sinn). Sou gesäis de, zu wéi engen Zäiten deng Wäerter héich oder niddreg sinn. Ënner der Grafik weist **Lescht 14 Miesswäerter** den Duerchschnëtt vun dengen 14 neiste Wäerter, an dovun deen vun de Wäerter vu moies (virun 12:00) a vum Rescht vum Dag, egal wéi eng Zäit d'Grafik weist.
+- **Iessen** steet ënner der Bluttzocker-Grafik, wann se eng Woch oder manner weist, Dag fir Dag: als Punkten, an als Besteck, wann's de op 3 Deeg eran zooms. Tipp drop, fir ze gesinn, wat's de giess hues a wéi däi Bluttzocker sech geännert huet: de leschte Wäert virdrun, bis zu 3 Stonnen, an deen, deen am nootsten un 2 Stonnen duerno ass.
+- **Gewiicht** weist däin Zil, **Temperatur** d'Linn fir Féiwer (38 °C). Bei all Gewiicht an all Temperatur steet den Ënnerscheed zum Wäert virdrun, z. B. ↓ 0.4, och ënner **Haut**.
+- **Dréi den Handy op d'Säit**, an d'Grafik fëllt den Ecran.
+
+Ënner **Astellungen > Grafiken** stells de d'Zäit fir all Zort Miesswäert an: eemol fir déi kleng Grafik op der Kaart, eemol fir déi grouss beim Opmaachen. Ännerungen op der Grafik selwer gëllen just, bis's de d'Säit verléisst.
+
+## Medikamenter a Ronnen
+
+Eng **Ronn** ass dat, wat's de zu enger Auerzäit zesummen hëls a mëss, zum Beispill Moien, ëmmer an der selwechter Reiefolleg.
+
+### Ariichten
+
+1. Tipp ënner **Ronnen** op **Moien, Mëtteg, Owend**, fir mat den üblechen dräi unzefänken, oder op **+** fir eng eegen.
+2. Tipp ënner **Medis** op **+** an dro Numm, Stäerkt a Form an. Mat **An eng Ronn leeën** wiels de d'Ronn, de Moment (zum Beispill **Als éischt** oder **Virum Iessen**) an d'Quantitéit. Du kanns et an esou vill Ronnen leeën, wéi's de brauchs.
+3. Wiel d'**Deeg**: all Dag vun der Ronn, bestëmmten Wochendeeg oder all puer Deeg, zum Beispill all 2 Deeg vun engem Datum un. Wann se net an all Ronn d'selwecht sinn, da maach en Hokën bei **Aner Deeg fir all Ronn**.
+4. Tipp duerno ënner **Ronnen** op eng Ronn, fir alles an déi richteg Reiefolleg ze bréngen a mat **Derbäisetzen** derbäizeleeën, wat's de mëss. Och Medikamenter kanns de do derbäisetzen.
+
+| An enger Ronn | Wat et mécht |
+| --- | --- |
+| Auerzäit | Wéini se ufänkt. **Eng aner Auerzäit um Weekend** setzt eng zweet fir Samschdeg a Sonndeg |
+| Wochendeeg | D'Deeg, un deenen d'Ronn ass |
+| Erënnerung | Kuck hei drënner |
+| Reiefolleg | Zéi un ≡, fir eppes ze réckelen, och an en aneren Moment. Hëls de et um Rand vum Ecran, da scrollt d'Säit mat. Tipp drop, fir Quantitéit an Deeg z'änneren: all Dag, bestëmmten Wochendeeg oder all puer Deeg. Beim Bluttzocker stells de och an, **Wéini** dat ass, zum Beispill niichter; am Ufank riicht sech dat nom Moment |
+| Momenter | Fräiwëlleg: eng nei Ronn weist einfach, wat's de derbäisetz. **Moment derbäisetzen** deelt se op. Déi üblech dräi Ronnen fänken mat **Als éischt**, **Virum Iessen**, **Beim Iessen** an **Nom Iessen** un. Mat ⋮ kanns de e Moment ëmbenennen, réckelen oder ewechhuelen; wat dran war, kënnt an de Moment virdrun, vun deem éischten op **Ouni Moment**. Dat steet ëmmer ganz uewen, fir alles, wat a kee Moment gehéiert; ouni anerer ass d'Ronn eng einfach Lëscht. Bei **Moment derbäisetzen** gëss de en eegenen Numm an oder wiels een aus der Lëscht |
+| Erënnerung vun engem Moment | Mam Moment virdrun oder eng Zäit nodeems en fäerdeg ass, z. B. 2 Stonnen nom Iessen. D'Zäit steet dann hannert dem Numm, z. B. **(+2 h)** |
+
+Eppes mat enger eegener Auerzäit ass einfach eng Ronn mat nëmmen enger Saach dran.
+
+Ännerungen un enger Ronn gëllen vun haut un, och wann hir Zäit scho virbäi ass: Wat's de dobäisetz, steet direkt an **Haut**. Vergaangen Deeg behalen, wat deemools geplangt war.
+
+### Medikamenter
+
+- **Medis** huet dräi Gruppen: **Aktiv** ass, wat an enger Ronn ass, **Bei Bedarf**, wat a kenger ass (mat engem Knäppchen **Huelen**), an **Inaktiv**, wat pauséiert oder eriwwer ass.
+- **Huelen ech de Moment net** pauséiert e Medikament: et behält seng Ronnen a Quantitéiten, gëtt awer vun haut un net geplangt an erënnert dech net. Huel den Zeechen ewech, fir weiderzemaachen. E leschten Dag bleift, wéi en ass.
+- Eng extra Dosis vun engem Medikament aus enger Ronn notéiers de mat **+** an **Haut**.
+- Fir e Medikament ausserhalb vun enger Ronn ze notéieren, tipp an **Haut** op **+** an dann op **Medikamenter**. Wiel, wat's de geholl hues, an **Medikament derbäisetzen** fir nach een; Quantitéit, Zäit an eng Notiz kanns de änneren. D'Lëscht huet déi selwecht Gruppen ewéi **Medis**, déi bei Bedarf als éischt, pauséiert an eriwwer Medikamenter um Enn; wann's de eng Dosis notéiers, ginn se dovun net erëm aktiv.
+- **Virrot** ass, wat nach do ass. E gëtt mat all Dosis manner. Health-y seet eemol Bescheed, wann et fir manner wéi eng Woch duergeet. Looss d'Feld eidel, wann's de net ziele wëlls.
+- **Startdatum** a **Fir … Deeg** si fir eppes, wat's de eng begrenzten Zäit hëls. Wann's de et net all Dag hëls, zielt d'Zuel d'Mol, déi's de et hëls. Wann et an e puer Ronnen den Dag ass, seet **Um éischten Dag**, wéivill's de deen Dag nach hëls (ëmmer déi lescht vum Dag), a **Gezielt ginn**, ob d'Zuel Deeg oder Kéieren mengt: 6 Kéieren, zweemol den Dag vun haut den Owend un, halen mat engem Moien op. D'Enn steet drënner. Ouni Zuel gëtt et keen Enn; mat **No haut ophalen** hält et op. Nom leschten Dag steet e Medikament ënner **Inaktiv** a behält seng Vergaangenheet.
+- Wann's de e Medikament läschs, verschwënnt et och aus all de vergaangenen Deeg.
+
+### Duerch den Dag
+
+**Haut** weist d'Ronnen vum Dag. Beim Nächste steet "als nächst". Alles, wou's de spéit drun bass, ass ervirgehuewen. Tipp op eng Zeil, fir se ze huelen oder anzedroen. Et geet eng Säit op, fir ze bestätegen, an duerno bass de erëm an Haut. Gespäichert gëtt ëmmer de Moment, wou's de bestätegs, net déi geplangten Zäit, ausser du wiels eng aner. E Bluttzockerwäert aus enger Ronn weess schonn, ob e niichter, virum oder nom Iessen ass, esou wéi et an der Ronn agestallt ass.
+
+Medikamenter aus deemselwechten Moment vun enger Ronn ginn zesummen bestätegt. Huel den Hoken ewech bei deem, wat's de net geholl hues: et bleift op. Tipp op eng Quantitéit, fir se just fir dës Kéier z'änneren, a setz eng Notiz derbäi, wann's de wëlls. **Iwwersprangen** léisst eppes aus, **Méi spéit** réckelt d'Erënnerung no hannen; an Haut steet dann, wéini se erëmkënnt.
+
+Wat gemaach ass, weist säi Wäert oder en Hoken. E Miesswäert, deen's de mat **+** aginn oder importéiert hues, haakt déi selwecht Miessung an enger Ronn of, wann en net méi wéi 3 Stonnen vun der geplangter Zäit ewech ass; deen, deen am nootsten drun ass, zielt fir d'éischt. All déi aner stinn drënner bei **Och gemooss**. Beim Iessen ass et d'selwecht: e Mëttegiessen, dat's de mat **+** andréis, haakt dat geplangt of. Wann eppes gemaach ass, tipp op seng Zeil fir **Auerzäit änneren** a **Réckgängeg maachen**. En Dag mat iwwersprongene Saachen zielt als an der Rei.
+
+D'Kreesser uewen sinn d'Deeg. Scroll se esou wäit zeréck oder no vir, wéi's de wëlls, oder tipp op de Mount (oder hal en Dag gedréckt), fir en Datum ze wielen. **Haut** niewent dem Mount bréngt dech zeréck. Bei vergaangenen Deeg weist de Rank, wéi vill vum Plang gemaach gouf; feelt eppes, ass den Dag rout ausgefëllt (wat's de extra iwwersprongen hues, zielt net); tipp op en Dag, fir en ze kucken oder nozedroen, wat feelt. Deeg, déi nach kommen, weisen, wat ustoe wäert, a kënne just gekuckt ginn.
+
+### Erënnerungen
+
+| Erënnerung | Wat se mécht |
+| --- | --- |
+| Keng Erënnerung | D'Ronn steet just ënner Haut |
+| Normal | Eng Benoriichtegung |
+| Haartnäckeg | Kënnt all 5 Minutten erëm, bis's du äntwers, bis zu enger Stonn laang (Ufanksastellung). Et ass all Kéier eng nei Benoriichtegung, esou vibréiert och eng Auer nees |
+| Alarm | Wéi Haartnäckeg, mee schellt wéi e Wecker a fëllt den Ecran, och wann den Handy gespaart ass |
+
+D'Erënnerung weist, wéini hire Schrëtt un der Rei ass: bei engem Moment mat enger Verspéidung ass dat seng eegen Zäit, net déi vun der Ronn. Äntwer mat **Bestätegen** (haakt all d'Medikamenter op der Lëscht of, als elo geholl), **Méi spéit** (kënnt an 30 Minutten erëm; dat kanns de ënner **Astellungen > Erënnerungen** änneren) oder **Iwwersprangen**. Wann et just eppes ze moossen gëtt, mécht **Androen** d'Säit fir de Wäert op. Tipp op d'Benoriichtegung, fir Haut opzemaachen.
+
+Ënner **Astellungen > Erënnerungen** änners de dës Zäiten, wiels Téin a probéiers all Zort aus. En Test kënnt no engem Countdown vun 10 Sekonnen, esou kanns de den Handy nach spären. Wann Android eppes zeréckhält, zum Beispill Benoriichtegungen, steet et do: tipp op d'Zeil, fir et z'erlaben. Um gespaarten Handy sinn d'Nimm verstoppt, ausser du schalts **Nimm um gespaarten Ecran verstoppen** aus. Wann's de den Handy benotz, kënnt en Alarm als Benoriichtegung uewen um Ecran, déi schellt; schalt **Alarmer ëmmer um ganzen Ecran** un, fir datt en och dann den Ecran fëllt. Android freet dofir, datt's de Health-y erlaabs, iwwer aneren Appen ze stoen. Wann de Schalter do gro ass, maach fir d'éischt dem Android seng Säit iwwer d'App op (hal d'Symbol vun Health-y gedréckt, dann **App-Info**) a wiel am Menü mat den dräi Punkten, fir déi ageschränkt Astellungen z'erlaben.
+
+No engem Neistart, engem Update vun der App oder engem Wiessel vun der Zäitzon lafen d'Erënnerungen vu selwer weider.
+
+## Zeréckkucken
+
+Den Tab **Miesswäerter** weist de leschte Wäert vun all Zort. Tipp op een, fir se all ze gesinn, déi neist fir d'éischt, an dro mat **+** en neien an.
+
+## Méi Persounen
+
+Setz Persounen ënner **Astellungen > Persounen** derbäi. All Persoun huet en Numm, eng Faarf, hir eege Miesswäerter an hir eegen Zilberäicher. **Üblech Plaz fir de Bluttdrock** gëtt bei all neiem Miesswäert virausgefëllt. Dat selwecht gëllt fir **Bluttzocker normalerweis gemooss mat**. Soubal et der zwou sinn, steet uewen e Knäppchen mam Numm vun der Persoun: tipp drop, fir ze wiesselen. Wann's de e Miesswäert änners, kanns de en och bei déi richteg Persoun setzen.
+
+Wann's de eng Persoun läschs, ginn och all hir Miesswäerter a Medikamenter geläscht.
+
+## Zilberäicher
+
+Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi's de kritt hues, zum Beispill vum Dokter: fir den ieweschten an den ënneschte Bluttdrock, fir de Bluttzocker a fir de Bluttzocker nom Iessen. En eidelt Feld heescht: keng Grenz.
+
+- **Bluttzocker** gëtt just mat dengen eegene Grenze verglach. **Am Zilberäich** steet just do, wann déi zwou Grenze gesat sinn. De Beräich nom Iessen zielt fir Miesswäerter mat „nom Iessen“; ass en eidel, zielt deen allgemengen. D'Grenze selwer zielen nach zum Zilberäich.
+- **Bluttdrock** huet dräi Grenze fir jiddereng vun den zwou Zuelen, dat gëtt véier Stufen: **Niddreg** bis a mat senger Grenz (≤), **Erhéicht** an **Héich** iwwer hirer (>), an **Normal** dertëscht. Du kanns der och nëmmen e puer androen. Wou's de **Erhéicht** oder **Héich** eidel léiss, zielen d'europäesch Grenze fir doheem ze moossen, déi gro am Feld stinn: erhéicht vun 120/70 un, héich vun 135/85 un. Fir niddreg Wäerter gëtt et keng. Déi méi schlecht vun den zwou Zuelen zielt.
+- **Gewiicht** kann en Zil hunn; den Tab Miesswäerter weist, wéi wäit et nach ass.
+- **Temperatur** gëtt net bewäert.
+
+## Astellungen
+
+| Astellung | Wat se mécht |
+| --- | --- |
+| Usiicht | Design (hell, däischter, schwaarz), Faarwen vum Hannergrondbild oder eng Akzentfaarf, déi's de selwer eraussichs (eng fäerdeg, oder all aner mat **Eegen…**), Sprooch, Datumsformat, Ausriichtung |
+| Persounen | Persounen an hir Zilberäicher |
+| Eenheeten | mg/dL oder mmol/L, °C oder °F, kg oder lb. Du kanns zu all Moment wiesselen; d'Wäerter ginn ëmgerechent. Hei schalts de och d'Kuelenhydrater beim Iessen un |
+| Grafiken | Fir all Zort Miesswäert: wéi eng Zäit d'Kaart ënner Miesswäerter weist a mat wéi enger déi grouss Grafik opgeet, a wéi eng Bluttzocker-Grafik als éischt kënnt |
+| Erënnerungen | Wéi se sech widderhuelen, wat se weisen, an en Test |
+| Backupen | Kuck hei drënner |
+| Exportéieren | De Rapport fir den Dokter (PDF), oder all Donnéeën als Datei fir aner Programmer. Kuck hei drënner |
+| Importéieren & löschen | Iwwerhëlt Miesswäerter aus enger Excel-Datei, oder löscht se all. Kuck hei drënner |
+| Updates & Info | No Updaten kucken, Benoriichtegungen, Rondgang, dëst Handbuch, Iwwer |
+
+### Exportéieren
+
+**Astellungen > Exportéieren** mécht eng Datei fir ze späicheren oder ze deelen. Wiel fir d'éischt de **Format**: de Rapport fir den Dokter als PDF, oder all Donnéeën fir aner Programmer. Wiel dann d'Persoun, den **Zäitraum** an d'**Sprooch**, an tipp op **Späicheren**, dat freet, wouhin d'Datei soll, oder op **Deelen**, dat gëtt se un eng aner App weider, z.B. Mail.
+
+D'Sprooch kann déi vun deem sinn, deen d'Datei kritt, z.B. vun dengem Dokter: si ännert näischt un der Sprooch vun der App. Wat's de selwer geschriwwen hues, z.B. d'Nimm vun de Medikamenter, bleift, wéi et ass. Deng Notizen stinn just an der Datei, wann's de **Meng Notizen mat exportéieren** ukräizt, an d'Iessen just mat **Iessen mat exportéieren**. D'App späichert dat.
+
+#### Rapport fir den Dokter (PDF)
+
+De Rapport ass iwwer eng Persoun. Fir all Zort vu Miesswäerter aus deem Zäitraum weist en:
+
+- d'Duerchschnëtter an den niddregsten an héchste Wäert; beim Bluttdrock och fir de Moien an d'Zäit no Mëtteg, beim Bluttzocker och fir all Moment, z.B. niichter
+- wéi vill Miesswäerter niddreg, am Zilberäich, erhéicht oder héich sinn, a mat wéi enge Limitten se verglach ginn
+- d'Grafiken; de Bluttzocker och no Auerzäit
+
+Wann's de et ukräizt, kënnt dono, wat's de giess hues, Dag fir Dag. Um Enn kommen d'Medikamenter: wat, wéini a wéi vill, a wéi vill vun de geplangten Anhuelen an där Zäit geholl goufen.
+
+#### All Donnéeën
+
+An den anere Formater stinn d'Miesswäerter, d'Medikamenter, d'Ronnen, d'Anhuelen, an d'Persounen mat hiren Zilberäicher, vun enger Persoun oder vu **Jiddereen**. Den Zäitraum gëllt fir Miesswäerter an Anhuelen:
+
+| Format | Wat's de kriss |
+| --- | --- |
+| Excel, LibreOffice | Eng Datei mat engem Blat fir all Zort vun Donnéeën. Datum, Auerzäit an Zuele sinn echt Wäerter, du kanns also sortéieren a rechnen |
+| CSV | En Zip mat enger Datei fir all Zort vun Donnéeën, mat Kommaen an engem Dezimalpunkt |
+| JSON | Eng Datei mat allem, fir Programméierer; d'Nimm dran sinn an all Sprooch d'selwecht |
+
+D'Wäerter sinn an den Eenheeten, déi an der App agestallt sinn.
+
+D'Dateie sinn net verschlësselt: jiddereen, deen eng kritt, kann se liesen. Zerécksetze kann een se och net; dofir gëtt et de Backup.
+
+### Aus Excel importéieren
+
+**Astellungen > Importéieren & löschen** iwwerhëlt dat, wat's de bis elo gemooss hues, aus enger Excel-Datei (.xlsx) mat enger Zeil pro Datum an Auerzäit.
+
+1. Tipp op **Datei wielen**. Bei e puer Persoune wiels de fir d'éischt, wiem d'Wäerter sinn.
+2. Kuck d'**Kolonnen** no. Si ginn un den Iwwerschrëften erkannt; änner, wat net stëmmt. Ausgerechent Kolonnen, wéi Duerchschnëtter, brauch een net. Eng **Notiz** kënnt bei all Miesswäert vun hirer Zeil.
+3. Beim Bluttzocker kanns de wielen, wat bei de Wäerter virun an no Mëtteg opgeschriwwe gëtt, zum Beispill **Niichter**. Soss gëtt näischt opgeschriwwen. Du kanns och wielen, mat wat se gemooss goufen.
+4. **Fonnt** weist, wéi vill Wäerter et vun all Zort gëtt, vu wéini bis wéini, an deen niddregsten an deen héchsten. Wäerter, déi net stëmme kënnen, ginn ewechgelooss: tipp op déi rout Zeil, fir ze gesinn, a wéi enge Zeilen se stinn. Zeilen ouni Auerzäit zielen als 12:00 a ginn och genannt.
+5. Tipp op **importéieren**. Eréischt elo ginn d'Miesswäerter gespäichert.
+
+Du kanns déi selwecht Datei zu all Moment nach eng Kéier importéieren: wat zur selwechter Minutt schonn an der App ass, gëtt iwwersprongen. Sou kanns de e Wäert, deen ewechgelooss gouf, an Excel verbesseren an nach eng Kéier importéieren.
+
+D'Eenheeten ginn un der Gréisst vun de Wäerter erkannt (mg/dL oder mmol/L, °C oder °F). D'Gewiicht zielt an der Eenheet, déi an der App agestallt ass.
+
+### All Miesswäerter löschen
+
+Op der selwechter Säit hëlt **All löschen** all d'Miesswäerter vun enger Persoun ewech: Bluttdrock, Bluttzocker, Temperatur a Gewiicht. Fir sécher ze goen, muss de **jo** antippen. Just e Backup bréngt se zréck. Ronnen a Medikamenter bleiwen; geplangt Miessunge sinn erëm op.
+
+## Backup an zerécksetzen
+
+All Backup ass eng Datei mat alle Persounen, Miesswäerter, Medikamenter an Astellungen.
+
+### Verschlësselung
+
+Backupe si vun Ufank un verschlësselt, also lee fir d'éischt e Passwuert fest: **Astellungen > Backupen > Backup-Passwuert festleeën** (mindestens 8 Zeechen). **Virdru gëtt kee Backup gemaach.**
+
+**Schreif d'Passwuert op eng sécher Plaz op.** Ouni dat kritt keen deng Backupen op, och du net. Wann's de et änners, behalen eeler Backupen d'Passwuert, mat deem se gemaach goufen.
+
+Du kanns **Backupe verschlësselen** ausschalten. Da kann jiddereen, deen eng Backup-Datei kritt, deng Gesondheetsdonnéeë liesen.
+
+### Späicherplazen
+
+Setz mat **Späicherplaz derbäisetzen** esou vill derbäi, wéi's de wëlls.
+
+| Typ | Wat's de aginn muss |
+| --- | --- |
+| Dossier op dësem Handy | Wiel en Dossier (Handy, SD-Kaart oder en Dossier, deen eng aner App synchroniséiert, z. B. Syncthing) |
+| Nextcloud / WebDAV | Serveradress, Benotzernumm, en App-Passwuert (Nextcloud: Astellungen > Sécherheet), wann's de wëlls e Pad (z. B. `/backups/Health-y`) |
+| Netzwierk-Dossier (SMB) | Servernumm oder IP, Fräigab, wann's de wëlls e Pad, Benotzernumm, Passwuert, wann néideg eng Domän |
+| SFTP-Server | Server, Port (22), wann's de wëlls e Pad, Benotzernumm, Passwuert. De Fangerofdrock vum Server gëtt déi éischte Kéier ugeholl an duerno kontrolléiert |
+
+**Verbindung testen** kontrolléiert eng Späicherplaz. Hiert Passwuert läit verschlësselt um Handy an ass net am Backup.
+
+### Wéini d'Backupe lafen
+
+- **All Dag e Backup** ëm eng Auerzäit, déi's de eraussichs (Standard 03:00).
+- **No Ännerunge sécheren**, e puer Minutten nodeems du eppes geännert hues.
+- **Elo sécheren** zu all Moment, op d'Späicherplaze fir déi deeglech Backupen (op all aktiv, wann et keng esou gëtt).
+
+Eeler Backupe gi geläscht: standardméisseg bleiwen op all Späicherplaz déi 10 neist deeglech an déi 5 neist no Ännerungen.
+
+An enger Späicherplaz wiels de, wéi eng automatesch Backupen dohi ginn. Bei Späicherplazen am Netz wiels de och d'**Verbindung**: mobil Donnéeën, och am Roaming, mobil Donnéeën, ausser am Roaming (Standard) oder just am WLAN. Ass d'Verbindung net erlaabt, waart de Backup a leeft méi spéit vu selwer.
+
+No all Backup hëlt d'App d'Datei zeréck a vergläicht se mat dengen Donnéeën. Wann alles stëmmt, steet bei der Späicherplaz „kontrolléiert ✓“. Wann net, steet do, wat net stëmmt.
+
+### Zerécksetzen
+
+**Zerécksetzen** weist d'Backupe vun enger Späicherplaz, oder du wiels mat **Enger Datei…** selwer eng eraus. Bei engem verschlësselte Backup hëlt d'App däin aktuellt Passwuert oder freet no deem, mat deem e gemaach gouf. De Backup gëtt fir d'éischt kontrolléiert; duerno ersetzt en all Persounen, Miesswäerter, Medikamenter an Astellungen. Deng Späicherplaze bleiwen, wéi se sinn.
+
+## Tipps
+
+- **Op en neit Handy wiesselen:** installéier Health-y, setz de leschte Backup mat **Enger Datei…** an dengem Backup-Passwuert zeréck, a setz dann deng Späicherplazen nei derbäi.
+- **No engem Ofstuerz:** beim nächste Start weist Health-y, wat schif gaangen ass. Tipp op **Kopéieren** a schéck d'Detailer weider. Vu selwer gëtt näischt geschéckt.
