@@ -57,7 +57,7 @@ Eine Mahlzeit kann auch ein Schritt einer Runde sein: Tippe unter **Runden** auf
 
 **Messwerte** hat eine Karte für alles, was du misst, und für jedes Medikament, das du nimmst. Was du zum ersten Mal benutzt, bekommt seine Karte am Ende.
 
-Die Karte eines Medikaments zeigt die letzten 7 Tage, mit der genommenen Menge unter jedem Tag: ein Haken für genommen, ✕ für übersprungen, rot für verpasst, ein leerer Kreis für heute noch offen, und ein kleiner Punkt, wenn nichts zu nehmen war. Hast du es eine Woche lang nicht genommen, steht dort nur, wann zuletzt. Tippe darauf für die Liste, wann du es genommen, übersprungen oder verpasst hast, nach Monaten. Tippe dort auf eine Zeile, um sie zu korrigieren, oder oben auf den Stift, um das Medikament zu ändern.
+Die Karte eines Medikaments zeigt die letzten 7 Tage, mit der genommenen Menge unter jedem Tag: ein Haken für genommen, ✕ für übersprungen, ein rotes **?** für verpasst, ein leerer Kreis für heute noch offen, und ein kleiner Punkt, wenn nichts zu nehmen war. Hast du es eine Woche lang nicht genommen, steht dort nur, wann zuletzt. Tippe darauf für die Liste, wann du es genommen, übersprungen oder verpasst hast, nach Monaten. Tippe dort auf eine Zeile, um sie zu korrigieren, oder oben auf den Stift, um das Medikament zu ändern.
 
 Was deine Garmin-Uhr und -Waage messen, etwa Schlaf, Stress oder Schritte, bekommt auch Karten, sobald es geladen ist. Siehe [Garmin](#garmin).
 
@@ -119,7 +119,7 @@ Etwas mit eigener Uhrzeit ist einfach eine Runde mit nur einem Eintrag.
 
 Medikamente aus demselben Moment einer Runde werden zusammen bestätigt. Entferne den Haken bei dem, was du nicht genommen hast: Es bleibt offen. Tippe auf eine Menge, um sie nur für dieses Mal zu ändern, und füge auf Wunsch eine Notiz hinzu. **Überspringen** lässt etwas aus, **Später** verschiebt die Erinnerung; in Heute steht dann, wann sie wiederkommt.
 
-Was erledigt ist, zeigt seinen Wert oder einen Haken. Ein Messwert, den du mit **+** eingibst oder importierst, hakt dieselbe Messung einer Runde ab, wenn er höchstens 3 Stunden von der geplanten Zeit entfernt ist; der nächstgelegene zählt zuerst. Alle anderen stehen darunter bei **Auch gemessen**. Beim Essen ist es genauso: Ein Mittagessen, das du mit **+** einträgst, hakt das geplante ab. Ist etwas erledigt, tippe auf seine Zeile für **Uhrzeit ändern** und **Rückgängig machen**. Ein Tag mit Übersprungenem gilt als in Ordnung.
+Was erledigt ist, zeigt seinen Wert oder einen Haken, Übersprungenes ein ✕ und Verpasstes ein rotes **?**. Ein Messwert, den du mit **+** eingibst oder importierst, hakt dieselbe Messung einer Runde ab, wenn er höchstens 3 Stunden von der geplanten Zeit entfernt ist; der nächstgelegene zählt zuerst. Alle anderen stehen darunter bei **Auch gemessen**. Beim Essen ist es genauso: Ein Mittagessen, das du mit **+** einträgst, hakt das geplante ab. Ist etwas erledigt, tippe auf seine Zeile für **Uhrzeit ändern** und **Rückgängig machen**. Ein Tag mit Übersprungenem gilt als in Ordnung.
 
 Die Kreise oben sind die Tage. Wische so weit zurück oder voraus, wie du willst, oder tippe auf den Monat (oder halte einen Tag gedrückt), um ein Datum zu wählen. **Heute** neben dem Monat bringt dich zurück. Bei vergangenen Tagen zeigt der Ring, wie viel vom Plan erledigt wurde; fehlt etwas, ist der Tag rot ausgefüllt (bewusst Übersprungenes zählt nicht); tippe auf einen Tag, um ihn anzusehen oder Fehlendes nachzutragen. Kommende Tage zeigen, was ansteht, und lassen sich nur ansehen.
 
