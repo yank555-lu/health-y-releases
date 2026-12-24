@@ -171,11 +171,20 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 | Einheiten | mg/dL oder mmol/L, °C oder °F, kg oder lb. Du kannst jederzeit wechseln; die Werte werden umgerechnet. Hier schaltest du auch die Kohlenhydrate beim Essen ein |
 | Grafiken | Für jede Art von Messwert: welche Zeit die Karte unter Messwerte zeigt und mit welcher die große Grafik öffnet, und welche Blutzucker-Grafik zuerst kommt |
 | Erinnerungen | Wie sie sich wiederholen, was sie zeigen, und ein Test |
+| App-Sperre & Widget | Wer die App öffnen kann, und was der Startbildschirm zeigt. Siehe unten |
 | Sicherungen | Siehe unten |
 | Garmin | Übernimmt, was deine Garmin-Uhr und -Waage messen. Siehe unten |
 | Exportieren | Der Bericht für den Arzt (PDF), oder alle Daten als Datei für andere Programme. Siehe unten |
 | Importieren & löschen | Übernimmt Messwerte aus einer Excel-Datei oder löscht alle. Siehe unten |
 | Updates & Info | Suche nach Updates, Benachrichtigungen, Rundgang, diese Anleitung, Über |
+
+### App-Sperre und Widget
+
+Mit **App sperren** öffnet sich Health-y nur mit deinem Finger, deinem Gesicht oder der PIN des Handys, so wie Android danach fragt. Wenn du die App verlässt, sperrt sie sich nach der gewählten Zeit wieder, am Anfang 1 Minute. Was du gerade eingegeben hast, ist nach dem Entsperren noch da. Auch die Liste der letzten Apps zeigt kein Bild davon (vor Android 13 sind dann auch keine Screenshots möglich). Das Handy braucht dafür eine eigene Bildschirmsperre. Erinnerungen und ihre Knöpfe funktionieren weiter, ohne zu entsperren.
+
+Das **Widget** auf dem Startbildschirm gibt es in drei Arten: mit einem Ring, der zeigt, wie viel von heute erledigt ist, als Linie mit allen Runden des Tages, oder mit großer Uhrzeit auf deiner Akzentfarbe. Jedes zeigt die nächste Runde von heute, was dazugehört, was verpasst wurde und was danach kommt. Mach es größer, um mehr zu sehen. Tippe darauf, um **Heute** zu öffnen. Füge es mit **Zum Startbildschirm hinzufügen** und der Art deiner Wahl hinzu, oder indem du den Finger auf dem Startbildschirm hältst. Bei mehreren Personen zeigt es, wessen Runde es ist.
+
+Ohne **Inhalt der Runde zeigen** zeigt das Widget nur Uhrzeit, Runde und wie viel offen ist. Wenn du die App-Sperre einschaltest, geht das auch aus; du kannst es wieder einschalten.
 
 ### Exportieren
 
@@ -306,6 +315,8 @@ Füge mit **Speicherort hinzufügen** so viele hinzu, wie du möchtest.
 In einem Speicherort wählst du, welche automatischen Sicherungen dorthin gehen. Bei Speicherorten im Netz wählst du auch die **Verbindung**: mobile Daten auch beim Roaming, mobile Daten außer beim Roaming (Standard) oder nur im WLAN. Ist die Verbindung nicht erlaubt, wartet die Sicherung und läuft später von selbst.
 
 Nach jeder Sicherung holt die App die Datei zurück und vergleicht sie mit deinen Daten. Stimmt alles, zeigt der Speicherort „geprüft ✓“. Wenn nicht, steht dort, was nicht stimmt.
+
+Schlägt eine automatische Sicherung auch nach ein paar Versuchen fehl, sagt eine Benachrichtigung, wo und warum. Tippe darauf, um die Sicherungen zu öffnen. Sie verschwindet, sobald alle wieder klappen. Auch in den **Einstellungen** steht, was fehlgeschlagen ist.
 
 ### Wiederherstellen
 
