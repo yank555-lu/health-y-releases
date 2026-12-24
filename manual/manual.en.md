@@ -59,6 +59,8 @@ A meal can also be a step of a round: in **Rounds**, tap **Add** and then **Food
 
 The card of a medicine shows the last 7 days, with the quantity taken under each day: a check mark for taken, ✕ for skipped, red for missed, an empty circle for still open today, and a small dot when there was nothing to take. If you haven't taken it for a week, the card only says when you last did. Tap it for the list of every time you took, skipped or missed it, by month. Tap a line there to correct it, or the pencil at the top to change the medicine itself.
 
+What your Garmin watch and scale measure, such as sleep, stress or steps, gets cards too once it's loaded. See [Garmin](#garmin).
+
 **Personalize**, at the end of the page, lets you choose the cards: − takes one off the page, + puts it back, and ≡ is for dragging them into your order. Nothing is deleted by this. Each person has their own cards.
 
 ## Graphs
@@ -72,6 +74,7 @@ In **Readings**, the card of each kind of reading shows the last days in small: 
 - **Blood sugar** has two graphs, with a button for each. **Day by day** follows the time; for averages, a bar shows the lowest to the highest value. **By time of day** puts all days over each other from 0:00 to 24:00, one point per reading (or per hour, with its average, when there are very many), so you see at which hours your values are high or low. Below the graph, **Last 14 readings** shows the average of your 14 newest values, and of the morning ones (before 12:00) and later ones among them, whatever time the graph shows.
 - **Food** is under the blood sugar graph when it shows a week or less, day by day: as dots, and as cutlery once you zoom in to 3 days. Tap one to see what you ate and how your blood sugar changed: the last value before, up to 3 hours, and the one closest to 2 hours after.
 - **Weight** shows your target, **temperature** the line for fever (38 °C). Each weight and temperature shows the difference to the one before, e.g. ↓ 0.4, also on **Today**.
+- **From Garmin** there is one value per day. **Sleep** is a bar per night with the time in each stage (deep, light, REM, awake); below it, two rows of tiles show the averages, the time in bed, the score and the time of each stage. **Stress** has the colors of its levels, and tiles for the time in each. For Body Battery and Pulse Ox, a line goes down to the lowest value of the day. Steps, floors and drinking show the target set at Garmin. On the pages of the **Body Battery** and the **Resting pulse**, a second graph shows how the Body Battery or the pulse went over the day. Tap a day, on the graph above or in the list, to see its curve; for a longer time it's the average of these days. Tap the curve to see the value at that time.
 - **Turn the phone sideways** and the graph fills the screen.
 
 In **Settings > Graphs** you set the time for every kind of reading: once for the small graph on the card, once for the large one when you open it. Changes on the graph itself last only until you leave the page.
@@ -168,6 +171,7 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 | Graphs | For every kind of reading, the time the card in Readings shows and the time the large graph opens with, and which blood sugar graph comes first |
 | Reminders | How reminders repeat, what they show, and a test |
 | Backups | See below |
+| Garmin | Takes over what your Garmin watch and scale measure. See below |
 | Export | The doctor's report (PDF), or all data as a file for other programs. See below |
 | Import & delete | Takes over readings from an Excel file, or deletes them all. See below |
 | Updates & about | Update check, notifications, tour, this manual, About |
@@ -176,7 +180,7 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 
 **Settings > Export** makes a file to save or to share. First choose the **Format**: the doctor's report as a PDF, or all data for other programs. Then choose the person, the **Period** and the **Language**, and tap **Save**, which asks where to put the file, or **Share**, which hands it to another app, such as mail.
 
-The language can be that of whoever gets the file, such as your doctor: it doesn't change that of the app. What you typed yourself, such as the names of medicines, stays as it is. Your notes are only in the file if you tick **Include my notes**, and food only with **Include food**. The app remembers these choices.
+The language can be that of whoever gets the file, such as your doctor: it doesn't change that of the app. What you typed yourself, such as the names of medicines, stays as it is. Your notes are only in the file if you tick **Include my notes**, and food only with **Include food**. What comes from Garmin has a tick of its own for each kind, such as **Sleep** or **Stress**, as soon as there is any. For the pulse and the Body Battery, the files for other programs also have the average of every hour. The app remembers these choices.
 
 #### Doctor's report (PDF)
 
@@ -186,7 +190,7 @@ The report is about one person. For each kind of reading measured in the period 
 - how many readings are low, in range, elevated or high, and the limits they're compared with
 - the graphs; blood sugar also by time of day
 
-If you include it, what you ate follows, day by day. At the end comes the medication: what's taken, when and how much, and how many of the planned doses were taken in that time.
+What you include from Garmin comes next: for each kind the average, the lowest and highest value, and the graph. If you include it, what you ate follows, day by day. At the end comes the medication: what's taken, when and how much, and how many of the planned doses were taken in that time.
 
 #### All data
 
@@ -218,11 +222,56 @@ Units are recognized by the size of the values (mg/dL or mmol/L, °C or °F). Th
 
 ### Delete all readings
 
-On the same page, **Delete all** removes every reading of one person: blood pressure, blood sugar, temperature and weight. To be sure, you have to type **yes**. Only a backup brings them back. Rounds and medicines stay; planned measurements show as open again.
+On the same page, **Delete all** removes every reading of one person: blood pressure, blood sugar, temperature and weight. To be sure, you have to type **yes**. Only a backup brings them back. Weights from Garmin are loaded again, as long as that's switched on. Rounds and medicines stay; planned measurements show as open again.
+
+## Garmin
+
+If you have a Garmin watch or scale, Health-y can take over what they measure and keep it as your own copy, on the phone and in your backups. It only reads, and changes nothing at Garmin.
+
+### The key
+
+You need your own key from Garmin. It's free, and each person needs their own.
+
+1. In **Settings > Garmin**, tap **Make a key at Garmin**. Your browser opens the right page. Sign in there and create a key.
+2. Copy the key and paste it into **Key**. Garmin shows it only once.
+3. Under **Key valid until**, enter the date Garmin shows, and tap **Save**.
+
+The key stays encrypted on this phone. It works for a year at most. Health-y reminds you 14 days and 3 days before it ends (7 and 3 days for a key that's valid for a month), and when Garmin no longer accepts it. Make a new one then, and enter it with the pencil: everything loaded so far stays.
+
+### What is loaded
+
+Tick what you want, each kind on its own:
+
+| Kind | What you see |
+| --- | --- |
+| Sleep | How long you slept, the time in each stage, in bed from when to when, and the score |
+| Stress | The average of the day, the highest value, and the time in each level |
+| Body Battery | The highest and lowest value, charged and used, and how it went over the day |
+| Resting pulse | Also the lowest and highest pulse of the day, and how the pulse went over the day |
+| Heart rate variability (HRV) | The average of the night, of 7 days, and your usual range |
+| Oxygen in the blood (Pulse Ox) | The average and the lowest value |
+| Breathing | Breaths per minute, with the lowest and highest value |
+| Drinking | What you entered at Garmin, and your target |
+| Steps | Also the distance, active calories and minutes of effort |
+| Floors climbed | Also the floors down, and your target |
+| Body fat | From a Garmin scale, also water, muscles and bones |
+| Weight | From a Garmin scale. It goes to your other weights; one with the same value that day isn't added twice |
+
+There is one value per day. Only the pulse and the Body Battery also have a curve over the day, with a point every 5 and every 15 minutes; Garmin has none for stress. Except for sleep and HRV, a day is loaded once it's over. Only what your watch or scale measures can be there. Activities such as runs aren't loaded.
+
+If you take a tick away, that kind is no longer loaded; what's already there stays.
+
+### When it's loaded
+
+**Get new data every day** does it once a day, at 11:00 at first, so that the night is there. **Get now** does it at once. The last few days are asked for again each time, as Garmin sometimes corrects them.
+
+Older data follows bit by bit in the background, from the newest to the oldest, until there is nothing older. That can take a few hours for many years. The curves of the pulse come last and slowly, 8 days every 2 hours, as Garmin has to be asked for each day on its own: a year takes about 4 days.
+
+If Garmin asks for a pause, Health-y waits a little longer than asked. Until then **Get now** is off, and the page says from when it works again.
 
 ## Backups and restore
 
-Each backup is one file with all people, readings, medication and settings.
+Each backup is one file with all people, readings, medication and settings. What was loaded from Garmin is in it too, but not your Garmin key: enter it again on a new phone.
 
 ### Encryption
 
