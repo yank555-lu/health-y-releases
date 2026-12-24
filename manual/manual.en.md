@@ -171,11 +171,20 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 | Units | mg/dL or mmol/L, °C or °F, kg or lb. You can switch at any time; readings are converted. Here you also switch on carbohydrates for food |
 | Graphs | For every kind of reading, the time the card in Readings shows and the time the large graph opens with, and which blood sugar graph comes first |
 | Reminders | How reminders repeat, what they show, and a test |
+| App lock & widget | Who can open the app, and what the home screen shows. See below |
 | Backups | See below |
 | Garmin | Takes over what your Garmin watch and scale measure. See below |
 | Export | The doctor's report (PDF), or all data as a file for other programs. See below |
 | Import & delete | Takes over readings from an Excel file, or deletes them all. See below |
 | Updates & about | Update check, notifications, tour, this manual, About |
+
+### App lock and widget
+
+With **Lock the app**, Health-y only opens with your finger, your face or the phone's PIN, as Android asks for them. When you leave the app, it locks again after the time you choose, 1 minute at first. What you were typing is still there after unlocking. The list of recent apps shows no picture of it either (before Android 13, that also means no screenshots). The phone needs a screen lock of its own for this. Reminders and their buttons keep working without unlocking.
+
+The **widget** on the home screen comes in three looks: with a ring that shows how much of today is done, as a timeline with all rounds of the day, or with a large time on your accent color. Each shows the next round of today, what's in it, what was missed and what comes after. Make it larger to see more. Tap it to open **Today**. Add it with **Add to the home screen** and the look you like, or by holding your finger on the home screen. With several people, it shows whose round it is.
+
+With **Say what's in the round** off, the widget shows only the time, the round and how much is open. Turning on the app lock turns this off too; you can turn it back on.
 
 ### Export
 
@@ -306,6 +315,8 @@ Older backups are deleted: by default, the newest 10 daily ones and the newest 5
 In a destination you choose which automatic backups go there. For network destinations you also choose the **Connection**: mobile data even when roaming, mobile data but not when roaming (default), or Wi-Fi only. If the connection isn't allowed, the backup waits and runs by itself later.
 
 After every backup, the app fetches the file back and compares it with your data. If everything matches, the destination shows "checked ✓". If not, it says what is wrong.
+
+If an automatic backup still fails after a few tries, a notification says where and why. Tap it to open the backups. It goes away once all of them work again. **Settings** also shows what failed.
 
 ### Restoring
 
