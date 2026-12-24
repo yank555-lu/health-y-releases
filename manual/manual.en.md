@@ -57,7 +57,7 @@ A meal can also be a step of a round: in **Rounds**, tap **Add** and then **Food
 
 **Readings** has a card for everything you measure and every medicine you take. Whatever you use for the first time gets its card at the end.
 
-The card of a medicine shows the last 7 days, with the quantity taken under each day: a check mark for taken, ✕ for skipped, red for missed, an empty circle for still open today, and a small dot when there was nothing to take. If you haven't taken it for a week, the card only says when you last did. Tap it for the list of every time you took, skipped or missed it, by month. Tap a line there to correct it, or the pencil at the top to change the medicine itself.
+The card of a medicine shows the last 7 days, with the quantity taken under each day: a check mark for taken, ✕ for skipped, a red **?** for missed, an empty circle for still open today, and a small dot when there was nothing to take. If you haven't taken it for a week, the card only says when you last did. Tap it for the list of every time you took, skipped or missed it, by month. Tap a line there to correct it, or the pencil at the top to change the medicine itself.
 
 What your Garmin watch and scale measure, such as sleep, stress or steps, gets cards too once it's loaded. See [Garmin](#garmin).
 
@@ -119,7 +119,7 @@ Changes to a round count from today on, even when its time has passed: what you 
 
 Medicines of the same moment of a round are confirmed together. Untick what you haven't taken: it stays open. Tap a quantity to change it just this once, and add a note if you like. **Skip** leaves something out, and **Later** puts the reminder off; Today then shows when it comes back.
 
-What's done shows its value or a check mark. A reading you add with **+** or import ticks off the same measurement of a round if it was made within 3 hours of its planned time, the closest one first. All others are listed below, under **Also measured**. The same goes for food: a lunch you add with **+** ticks off the planned lunch. Once something is done, tap its line for **Change the time** and **Undo**. A day with skipped things counts as in order.
+What's done shows its value or a check mark, what's skipped a ✕ and what's missed a red **?**. A reading you add with **+** or import ticks off the same measurement of a round if it was made within 3 hours of its planned time, the closest one first. All others are listed below, under **Also measured**. The same goes for food: a lunch you add with **+** ticks off the planned lunch. Once something is done, tap its line for **Change the time** and **Undo**. A day with skipped things counts as in order.
 
 The circles at the top are the days. Scroll them as far back or ahead as you like, or tap the month (or hold a day) to pick a date. **Today** beside the month brings you back. On past days, the ring shows how much of the plan was done; if something was missed, the day is filled in red (what you skipped on purpose doesn't count); tap a day to look at it or to fill in what's missing. Days to come show what will be on, and can only be looked at.
 
