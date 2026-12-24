@@ -248,7 +248,7 @@ Du brauchs däin eegene Schlëssel vu Garmin. En ass gratis, an all Persoun brau
 2. Kopéier en a setz en bei **Schlëssel** an. Garmin weist en just eng Kéier.
 3. Dro bei **Schlëssel gëllt bis** den Datum an, deen Garmin weist, an tipp op **Späicheren**.
 
-De Schlëssel bleift verschlësselt op dësem Handy. E gëllt héchstens ee Joer. Health-y erënnert dech 14 Deeg an 3 Deeg, ier en ofleeft (7 an 3 Deeg bei engem, deen ee Mount gëllt), a wann Garmin en net méi unhëlt. Maach dann en neien a gëff en mam Bläistëft an: alles, wat scho gelueden ass, bleift.
+De Schlëssel bleift verschlësselt, op dësem Handy an a verschlësselte Backupen. E gëllt héchstens ee Joer. Health-y erënnert dech 14 Deeg an 3 Deeg, ier en ofleeft (7 an 3 Deeg bei engem, deen ee Mount gëllt), a wann Garmin en net méi unhëlt. Maach dann en neien a gëff en mam Bläistëft an: alles, wat scho gelueden ass, bleift.
 
 ### Wat ofgeruff gëtt
 
@@ -283,7 +283,7 @@ Wann Garmin eng Paus freet, waart Health-y e bësse méi laang ewéi gefrot. Bis
 
 ## Backup an zerécksetzen
 
-All Backup ass eng Datei mat alle Persounen, Miesswäerter, Medikamenter an Astellungen. Wat vu Garmin geluede gouf, ass och dran, däi Garmin-Schlëssel awer net: gëff en op engem neien Handy nees an.
+All Backup ass eng Datei mat alle Persounen, Miesswäerter, Medikamenter an Astellungen. Wat vu Garmin geluede gouf, ass och dran, an deng Späicherplazen och. A verschlësselte Backupe sinn och d'Passwierder vun de Späicherplazen an däi Garmin-Schlëssel.
 
 ### Verschlësselung
 
@@ -291,7 +291,7 @@ Backupe si vun Ufank un verschlësselt, also lee fir d'éischt e Passwuert fest:
 
 **Schreif d'Passwuert op eng sécher Plaz op.** Ouni dat kritt keen deng Backupen op, och du net. Wann's de et änners, behalen eeler Backupen d'Passwuert, mat deem se gemaach goufen.
 
-Du kanns **Backupe verschlësselen** ausschalten. Da kann jiddereen, deen eng Backup-Datei kritt, deng Gesondheetsdonnéeë liesen.
+Du kanns **Backupe verschlësselen** ausschalten. Da kann jiddereen, deen eng Backup-Datei kritt, deng Gesondheetsdonnéeë liesen. Passwierder an de Garmin-Schlëssel sinn net an oppene Backupen.
 
 ### Späicherplazen
 
@@ -304,7 +304,7 @@ Setz mat **Späicherplaz derbäisetzen** esou vill derbäi, wéi's de wëlls.
 | Netzwierk-Dossier (SMB) | Servernumm oder IP, Fräigab, wann's de wëlls e Pad, Benotzernumm, Passwuert, wann néideg eng Domän |
 | SFTP-Server | Server, Port (22), wann's de wëlls e Pad, Benotzernumm, Passwuert. De Fangerofdrock vum Server gëtt déi éischte Kéier ugeholl an duerno kontrolléiert |
 
-**Verbindung testen** kontrolléiert eng Späicherplaz. Hiert Passwuert läit verschlësselt um Handy an ass net am Backup.
+**Verbindung testen** kontrolléiert eng Späicherplaz. Hiert Passwuert läit verschlësselt um Handy an ass just a verschlësselte Backupen.
 
 ### Wéini d'Backupe lafen
 
@@ -322,9 +322,9 @@ Wann en automatesche Backup och no e puer Versich net klappt, seet eng Benoriich
 
 ### Zerécksetzen
 
-**Zerécksetzen** weist d'Backupe vun enger Späicherplaz, oder du wiels mat **Enger Datei…** selwer eng eraus. Bei engem verschlësselte Backup hëlt d'App däin aktuellt Passwuert oder freet no deem, mat deem e gemaach gouf. De Backup gëtt fir d'éischt kontrolléiert; duerno ersetzt en all Persounen, Miesswäerter, Medikamenter an Astellungen. Deng Späicherplaze bleiwen, wéi se sinn.
+**Zerécksetzen** weist d'Backupe vun enger Späicherplaz, oder du wiels mat **Enger Datei…** selwer eng eraus. Bei engem verschlësselte Backup hëlt d'App däin aktuellt Passwuert oder freet no deem, mat deem e gemaach gouf. De Backup gëtt fir d'éischt kontrolléiert; duerno ersetzt en all Persounen, Miesswäerter, Medikamenter an Astellungen. Späicherplazen a Garmin-Schlësselen, déi et op dësem Handy nach net gëtt, kommen derbäi; déi aner bleiwen, wéi se sinn. Eng Späicherplaz, déi derbäikënnt, ass ausgeschalt, fir datt net zwee Handyen aus Versinn op déi selwecht Plaz schreiwen: schalt se un, wann's de se wëlls. En Dossier um Handy muss de nei wielen, an e Passwuert, dat net am Backup war, aginn: tipp dofir op d'Späicherplaz.
 
 ## Tipps
 
-- **Op en neit Handy wiesselen:** installéier Health-y, setz de leschte Backup mat **Enger Datei…** an dengem Backup-Passwuert zeréck, a setz dann deng Späicherplazen nei derbäi.
+- **Op en neit Handy wiesselen:** installéier Health-y, setz de leschte Backup mat **Enger Datei…** an dengem Backup-Passwuert zeréck, a schalt dann deng Späicherplazen un. De Garmin-Schlëssel kënnt och mat.
 - **No engem Ofstuerz:** beim nächste Start weist Health-y, wat schif gaangen ass. Tipp op **Kopéieren** a schéck d'Detailer weider. Vu selwer gëtt näischt geschéckt.
