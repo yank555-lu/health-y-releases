@@ -59,6 +59,8 @@ Un pasto può anche essere un passo di un giro: in **Giri** tocca **Aggiungi** e
 
 La scheda di un farmaco mostra gli ultimi 7 giorni, con la quantità presa sotto ogni giorno: un segno di spunta per preso, ✕ per saltato di proposito, rosso per saltato, un cerchio vuoto se oggi è ancora da prendere, e un puntino quando non c'era niente da prendere. Se non lo prendi da una settimana, la scheda dice solo quando è stata l'ultima volta. Toccala per l'elenco di quando l'hai preso, saltato di proposito o saltato, per mese. Lì tocca una riga per correggerla, o la matita in alto per modificare il farmaco.
 
+Anche ciò che misurano il tuo orologio e la tua bilancia Garmin, come sonno, stress o passi, riceve le sue schede una volta caricato. Vedi [Garmin](#garmin).
+
 Con **Personalizza**, in fondo alla pagina, scegli le schede: − ne toglie una, + la rimette, e con ≡ le trascini nel tuo ordine. Non viene eliminato nulla. Ogni persona ha le proprie schede.
 
 ## Grafici
@@ -72,6 +74,7 @@ In **Misurazioni** la scheda di ogni tipo di misurazione mostra in piccolo gli u
 - **La glicemia** ha due grafici, con un pulsante per ciascuno. **Giorno per giorno** segue il tempo; per le medie, una barra va dal valore più basso al più alto. **Per ora** sovrappone tutti i giorni dalle 0:00 alle 24:00, un punto per misurazione (o per ora, con la media, quando sono moltissime): così vedi a quali ore i tuoi valori sono alti o bassi. Sotto il grafico, **Ultime 14 misurazioni** mostra la media dei tuoi 14 valori più recenti e, tra questi, quella del mattino (prima delle 12:00) e del resto della giornata, qualunque sia il periodo mostrato.
 - **Il cibo** è sotto il grafico della glicemia quando mostra una settimana o meno, giorno per giorno: come punti, e come posate quando ingrandisci fino a 3 giorni. Toccane uno per vedere cosa hai mangiato e come è cambiata la glicemia: l'ultimo valore prima, fino a 3 ore, e quello più vicino a 2 ore dopo.
 - **Il peso** mostra il tuo obiettivo, **la temperatura** la linea della febbre (38 °C). Ogni peso e ogni temperatura mostra la differenza dalla misura precedente, ad es. ↓ 0,4, anche in **Oggi**.
+- **Da Garmin** arriva un valore al giorno. **Il sonno** è una barra per notte con il tempo di ogni fase (profondo, leggero, REM, sveglio); sotto, due file di riquadri mostrano le medie, le ore a letto, il punteggio e il tempo di ogni fase. **Lo stress** ha i colori dei suoi livelli, e riquadri per il tempo in ognuno. Per Body Battery e Pulse Ox una linea scende fino al valore più basso del giorno. Passi, piani e idratazione mostrano l'obiettivo impostato in Garmin. Nelle pagine di **Body Battery** e **Polso a riposo** un secondo grafico mostra l'andamento della Body Battery o del polso durante la giornata. Tocca un giorno, nel grafico sopra o nell'elenco, per vedere la sua curva; per un periodo più lungo è la media di quei giorni. Tocca la curva per il valore a quell'ora.
 - **Gira il telefono di lato** e il grafico riempie lo schermo.
 
 In **Impostazioni > Grafici** scegli il periodo per ogni tipo di misurazione: uno per il grafico piccolo sulla scheda, uno per quello grande quando lo apri. Le modifiche fatte sul grafico valgono solo finché non lasci la pagina.
@@ -168,6 +171,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 | Grafici | Per ogni tipo di misurazione, il periodo della scheda in Misurazioni e quello con cui si apre il grafico grande, e quale grafico della glicemia viene per primo |
 | Promemoria | Come si ripetono, cosa mostrano, e una prova |
 | Backup | Vedi sotto |
+| Garmin | Riprende ciò che misurano il tuo orologio e la tua bilancia Garmin. Vedi sotto |
 | Esportare | Il rapporto per il medico (PDF), o tutti i dati in un file per altri programmi. Vedi sotto |
 | Importare ed eliminare | Riprende misurazioni da un file Excel, o le elimina tutte. Vedi sotto |
 | Aggiornamenti e info | Ricerca aggiornamenti, notifiche, visita guidata, questo manuale, Informazioni |
@@ -176,7 +180,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 
 **Impostazioni > Esportare** crea un file da salvare o condividere. Scegli prima il **Formato**: il rapporto per il medico in PDF, o tutti i dati per altri programmi. Poi scegli la persona, il **Periodo** e la **Lingua**, e tocca **Salva**, che chiede dove mettere il file, o **Condividi**, che lo passa a un'altra app, per esempio la posta.
 
-La lingua può essere quella di chi riceve il file, come il tuo medico: non cambia quella dell'app. Ciò che hai scritto tu, come i nomi dei farmaci, resta com'è. Le tue note sono nel file solo se spunti **Includi le mie note**, e il cibo solo con **Includi il cibo**. L'app ricorda queste scelte.
+La lingua può essere quella di chi riceve il file, come il tuo medico: non cambia quella dell'app. Ciò che hai scritto tu, come i nomi dei farmaci, resta com'è. Le tue note sono nel file solo se spunti **Includi le mie note**, e il cibo solo con **Includi il cibo**. Ciò che arriva da Garmin ha una casella per ogni tipo, come **Sonno** o **Stress**, appena c'è qualcosa. Per il polso e la Body Battery, i file per altri programmi contengono anche la media di ogni ora. L'app ricorda queste scelte.
 
 #### Rapporto per il medico (PDF)
 
@@ -186,7 +190,7 @@ Il rapporto riguarda una sola persona. Per ogni tipo di misurazione del periodo 
 - quante misurazioni sono basse, nell'intervallo, elevate o alte, e i limiti con cui sono confrontate
 - i grafici; la glicemia anche per ora del giorno
 
-Se lo includi, segue ciò che hai mangiato, giorno per giorno. Alla fine ci sono i farmaci: quali, quando e quanto, e quante delle assunzioni previste sono state fatte in quel periodo.
+Poi viene ciò che includi da Garmin: per ogni tipo la media, il valore più basso e più alto, e il grafico. Se lo includi, segue ciò che hai mangiato, giorno per giorno. Alla fine ci sono i farmaci: quali, quando e quanto, e quante delle assunzioni previste sono state fatte in quel periodo.
 
 #### Tutti i dati
 
@@ -218,11 +222,56 @@ Le unità vengono riconosciute dalla grandezza dei valori (mg/dL o mmol/L, °C o
 
 ### Eliminare tutte le misurazioni
 
-Nella stessa pagina, **Elimina tutte** toglie tutte le misurazioni di una persona: pressione, glicemia, temperatura e peso. Per sicurezza devi scrivere **sì**. Solo un backup le riporta. Giri e farmaci restano; le misurazioni previste tornano aperte.
+Nella stessa pagina, **Elimina tutte** toglie tutte le misurazioni di una persona: pressione, glicemia, temperatura e peso. Per sicurezza devi scrivere **sì**. Solo un backup le riporta. I pesi da Garmin vengono caricati di nuovo, finché l'opzione è attiva. Giri e farmaci restano; le misurazioni previste tornano aperte.
+
+## Garmin
+
+Se hai un orologio o una bilancia Garmin, Health-y può riprendere ciò che misurano e tenerlo come tua copia, sul telefono e nei tuoi backup. L'app legge soltanto e non cambia nulla in Garmin.
+
+### La chiave
+
+Ti serve la tua chiave di Garmin. È gratuita, e ogni persona ha bisogno della propria.
+
+1. In **Impostazioni > Garmin** tocca **Crea una chiave da Garmin**. Il browser apre la pagina giusta. Accedi e crea una chiave.
+2. Copia la chiave e incollala in **Chiave**. Garmin la mostra una sola volta.
+3. In **Chiave valida fino al** inserisci la data mostrata da Garmin e tocca **Salva**.
+
+La chiave resta cifrata su questo telefono. Vale al massimo un anno. Health-y ti avvisa 14 giorni e 3 giorni prima della scadenza (7 e 3 giorni per una chiave valida un mese), e quando Garmin non la accetta più. Allora creane una nuova e inseriscila con la matita: tutto ciò che è già caricato resta.
+
+### Cosa viene caricato
+
+Spunta ciò che vuoi, ogni tipo per conto suo:
+
+| Tipo | Cosa vedi |
+| --- | --- |
+| Sonno | Quanto hai dormito, il tempo di ogni fase, a letto da quando a quando, e il punteggio |
+| Stress | La media del giorno, il valore più alto e il tempo in ogni livello |
+| Body Battery | Il valore più alto e più basso, caricato e usato, e l'andamento durante la giornata |
+| Polso a riposo | Anche il polso più basso e più alto del giorno, e l'andamento del polso durante la giornata |
+| Variabilità cardiaca (HRV) | La media della notte, quella di 7 giorni e il tuo intervallo abituale |
+| Ossigeno nel sangue (Pulse Ox) | La media e il valore più basso |
+| Respirazione | Respiri al minuto, con il valore più basso e più alto |
+| Idratazione | Ciò che hai inserito in Garmin, e il tuo obiettivo |
+| Passi | Anche la distanza, le calorie attive e i minuti di sforzo |
+| Piani saliti | Anche i piani scesi, e il tuo obiettivo |
+| Massa grassa | Da una bilancia Garmin, anche acqua, muscoli e ossa |
+| Peso | Da una bilancia Garmin. Si aggiunge agli altri tuoi pesi; uno con lo stesso valore in quel giorno non viene aggiunto due volte |
+
+C'è un valore al giorno. Solo il polso e la Body Battery hanno anche una curva della giornata, con un punto ogni 5 e ogni 15 minuti; per lo stress Garmin non ne fornisce. Tranne sonno e HRV, un giorno viene caricato quando è finito. Può esserci solo ciò che il tuo orologio o la tua bilancia misura. Le attività, come le corse, non vengono caricate.
+
+Se togli la spunta a un tipo, non viene più caricato; ciò che c'è già resta.
+
+### Quando viene caricato
+
+**Recupera i nuovi dati ogni giorno** lo fa una volta al giorno, all'inizio alle 11:00, così la notte c'è già. **Recupera ora** lo fa subito. Gli ultimi giorni vengono chiesti di nuovo ogni volta, perché a volte Garmin li corregge.
+
+I dati più vecchi arrivano un po' alla volta in background, dai più recenti ai più vecchi, finché non c'è più niente. Per molti anni può volerci qualche ora. Le curve del polso arrivano per ultime e lentamente, 8 giorni ogni 2 ore, perché Garmin va interrogato per ogni giorno separatamente: un anno richiede circa 4 giorni.
+
+Se Garmin chiede una pausa, Health-y aspetta un po' più a lungo del richiesto. Fino ad allora **Recupera ora** è disattivato, e la pagina dice da quando funziona di nuovo.
 
 ## Backup e ripristino
 
-Ogni backup è un solo file con tutte le persone, le misurazioni, i farmaci e le impostazioni.
+Ogni backup è un solo file con tutte le persone, le misurazioni, i farmaci e le impostazioni. Contiene anche ciò che è stato caricato da Garmin, ma non la tua chiave Garmin: inseriscila di nuovo su un nuovo telefono.
 
 ### Crittografia
 
