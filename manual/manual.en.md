@@ -74,7 +74,7 @@ In **Readings**, the card of each kind of reading shows the last days in small: 
 - **Blood sugar** has two graphs, with a button for each. **Day by day** follows the time; for averages, a bar shows the lowest to the highest value. **By time of day** puts all days over each other from 0:00 to 24:00, one point per reading (or per hour, with its average, when there are very many), so you see at which hours your values are high or low. Below the graph, **Last 14 readings** shows the average of your 14 newest values, and of the morning ones (before 12:00) and later ones among them, whatever time the graph shows.
 - **Food** is under the blood sugar graph when it shows a week or less, day by day: as dots, and as cutlery once you zoom in to 3 days. Tap one to see what you ate and how your blood sugar changed: the last value before, up to 3 hours, and the one closest to 2 hours after.
 - **Weight** shows your target, **temperature** the line for fever (38 °C). Each weight and temperature shows the difference to the one before, e.g. ↓ 0.4, also on **Today**.
-- **From Garmin** there is one value per day. **Sleep** is a bar per night with the time in each stage (deep, light, REM, awake); below it, two rows of tiles show the averages, the time in bed, the score and the time of each stage. **Stress** has the colors of its levels, and tiles for the time in each. For Body Battery and Pulse Ox, a line goes down to the lowest value of the day. Steps, floors and drinking show the target set at Garmin. On the pages of the **Body Battery** and the **Resting pulse**, a second graph shows how the Body Battery or the pulse went over the day. Tap a day, on the graph above or in the list, to see its curve; for a longer time it's the average of these days. Tap the curve to see the value at that time.
+- **From Garmin** there is one value per day. **Sleep** is a bar per night with the time in each stage (deep, light, REM, awake); below it, two rows of tiles show the averages, the time in bed, the score and the time of each stage. The line across the bars is your target for each night; the time awake, on top, doesn't count for it. **Stress** has the colors of its levels, and tiles for the time in each. For Body Battery and Pulse Ox, a line goes down to the lowest value of the day. Steps, floors and drinking show the target set at Garmin. On the pages of the **Body Battery** and the **Resting pulse**, a second graph shows how the Body Battery or the pulse went over the day. Tap a day, on the graph above or in the list, to see its curve; for a longer time it's the average of these days. Tap the curve to see the value at that time.
 - **Turn the phone sideways** and the graph fills the screen.
 
 In **Settings > Graphs** you set the time for every kind of reading: once for the small graph on the card, once for the large one when you open it. Changes on the graph itself last only until you leave the page.
@@ -115,7 +115,7 @@ Changes to a round count from today on, even when its time has passed: what you 
 
 ### Going through the day
 
-**Today** shows the rounds of the day. The next thing to do is marked "next". Everything that's late is highlighted. Tap a line to take or enter it. A page opens to confirm it, and then you're back in Today. The time saved is always the moment you confirm, not the planned one, unless you pick another. A blood sugar reading entered from a round already knows whether it's fasting, before or after the meal, as set in the round.
+**Today** shows the rounds of the day. The next thing to do is marked "next". Everything that's late is highlighted, and red as "missed" once it's 4 hours late; you can still enter it then. Change the hours in **Settings > Reminders**. Tap a line to take or enter it. A page opens to confirm it, and then you're back in Today. The time saved is always the moment you confirm, not the planned one, unless you pick another. A blood sugar reading entered from a round already knows whether it's fasting, before or after the meal, as set in the round.
 
 Medicines of the same moment of a round are confirmed together. Untick what you haven't taken: it stays open. Tap a quantity to change it just this once, and add a note if you like. **Skip** leaves something out, and **Later** puts the reminder off; Today then shows when it comes back.
 
@@ -159,6 +159,7 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 - **Blood sugar** is compared only with your own limits. **In range** appears only when both limits are set. The range after a meal is used for readings marked "after a meal"; if it's empty, the general one counts. The limits themselves still count as in range.
 - **Blood pressure** has three limits for each of the two numbers, which give four levels: **Low** up to and including its limit (≤), **Elevated** and **High** above theirs (>), and **Normal** in between. You can fill in only some of them. Where you leave **Elevated** or **High** empty, the European limits for measuring at home count, shown in grey in the field: elevated from 120/70, high from 135/85. There are none for low values. The worse of the two numbers counts.
 - **Weight** can have a target; the Readings tab shows how far away it is.
+- **Sleep target** is there with [Garmin](#garmin). **From Garmin** is what it works out for each night, usually from 7 to 9 hours. Or pick a time that's the same for all nights; Garmin's then shows as a small dot on each bar.
 - **Temperature** isn't judged.
 
 ## Settings
@@ -244,7 +245,7 @@ Tick what you want, each kind on its own:
 
 | Kind | What you see |
 | --- | --- |
-| Sleep | How long you slept, the time in each stage, in bed from when to when, and the score |
+| Sleep | How long you slept, the time in each stage, in bed from when to when, the score, and how much sleep you needed |
 | Stress | The average of the day, the highest value, and the time in each level |
 | Body Battery | The highest and lowest value, charged and used, and how it went over the day |
 | Resting pulse | Also the lowest and highest pulse of the day, and how the pulse went over the day |
