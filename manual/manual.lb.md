@@ -57,7 +57,9 @@ Eng Moolzecht kann och e Schrëtt an enger Ronn sinn: tipp ënner **Ronnen** op 
 
 **Miesswäerter** huet eng Kaart fir alles, wat gemooss gëtt, an fir all Medikament, dat geholl gëtt. Wat's de fir d'éischt benotz, kritt seng Kaart um Enn.
 
-D'Kaart vun engem Medikament weist déi lescht 7 Deeg, mat der Quantitéit ënner all Dag: en Hook fir geholl, ✕ fir iwwersprongen, e rout **?** fir verpasst, en eidele Krees fir haut nach oppen, an e klenge Punkt, wann näischt ze huele war. Gouf et eng Woch laang net geholl, steet do just, wéini d'lescht Kéier war. Tipp drop fir d'Lëscht, wéini et geholl, iwwersprongen oder verpasst gouf, no Méint. Tipp do op eng Linn, fir se ze korrigéieren, oder uewen op de Bläistëft, fir d'Medikament z'änneren.
+An de klenge Grafike vum Bluttzocker, der Temperatur an dem Gewiicht weist e grénge Sträif hannert der Linn de Beräich, an deem's de sollt sinn: däin Zilberäich beim Bluttzocker, 36.1 bis 37.2 °C bei der Temperatur (normal bei gesonden Erwuessenen) a bis zu 1 kg iwwer oder ënner dengem Zilgewiicht. Bass de nach wäit vum Zilgewiicht ewech, da feelt de Sträif.
+
+D'Kaart vun engem Medikament an enger Ronn weist déi lescht 7 Deeg, mat der Quantitéit ënner all Dag: en Hook fir geholl, ✕ fir iwwersprongen, e rout **?** fir verpasst, en eidele Krees fir haut nach oppen, an e klenge Punkt, wann näischt ze huele war. Gouf et eng Woch laang net geholl, steet do just, wéini d'lescht Kéier war. Bei engem Medikament, dat bei Bedarf geholl gëtt, weist d'Kaart amplaz déi lescht 6 Méint, mat der ganzer Quantitéit vun all Mount, a wéini d'lescht Kéier war. Wann's de och do léiwer d'Deeg hues, änner et ënner **Astellungen > Grafiken**. Tipp op eng Kaart fir d'Lëscht, wéini et geholl, iwwersprongen oder verpasst gouf, no Méint. Tipp do op eng Linn, fir se ze korrigéieren, oder uewen op de Bläistëft, fir d'Medikament z'änneren.
 
 Wat deng Garmin-Auer an -Wo moossen, zum Beispill Schlof, Stress oder Schrëtt, kritt och Kaarten, soubal et gelueden ass. Kuck [Garmin](#garmin).
 
@@ -169,7 +171,7 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 | Usiicht | Design (hell, däischter, schwaarz), Faarwen vum Hannergrondbild oder eng Akzentfaarf, déi's de selwer eraussichs (eng fäerdeg, oder all aner mat **Eegen…**), Sprooch, Datumsformat, Ausriichtung |
 | Persounen | Persounen an hir Zilberäicher |
 | Eenheeten | mg/dL oder mmol/L, °C oder °F, kg oder lb. Du kanns zu all Moment wiesselen; d'Wäerter ginn ëmgerechent. Hei schalts de och d'Kuelenhydrater beim Iessen un |
-| Grafiken | Fir all Zort Miesswäert: wéi eng Zäit d'Kaart ënner Miesswäerter weist a mat wéi enger déi grouss Grafik opgeet, a wéi eng Bluttzocker-Grafik als éischt kënnt |
+| Grafiken | Fir all Zort Miesswäert: wéi eng Zäit d'Kaart ënner Miesswäerter weist a mat wéi enger déi grouss Grafik opgeet, wéi eng Bluttzocker-Grafik als éischt kënnt, an ob Medikamenter bei Bedarf Wochendeeg oder Méint weisen |
 | Erënnerungen | Wéi se sech widderhuelen, wat se weisen, an en Test |
 | App-Spär & Widget | Wien d'App opmaache kann, a wat de Startecran weist. Kuck hei drënner |
 | Backupen | Kuck hei drënner |
