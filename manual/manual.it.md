@@ -57,7 +57,7 @@ Un pasto può anche essere un passo di un giro: in **Giri** tocca **Aggiungi** e
 
 **Misurazioni** ha una scheda per tutto ciò che misuri e per ogni farmaco che prendi. Ciò che usi per la prima volta riceve la sua scheda alla fine.
 
-La scheda di un farmaco mostra gli ultimi 7 giorni, con la quantità presa sotto ogni giorno: un segno di spunta per preso, ✕ per saltato di proposito, rosso per saltato, un cerchio vuoto se oggi è ancora da prendere, e un puntino quando non c'era niente da prendere. Se non lo prendi da una settimana, la scheda dice solo quando è stata l'ultima volta. Toccala per l'elenco di quando l'hai preso, saltato di proposito o saltato, per mese. Lì tocca una riga per correggerla, o la matita in alto per modificare il farmaco.
+La scheda di un farmaco mostra gli ultimi 7 giorni, con la quantità presa sotto ogni giorno: un segno di spunta per preso, ✕ per saltato di proposito, un **?** rosso per saltato, un cerchio vuoto se oggi è ancora da prendere, e un puntino quando non c'era niente da prendere. Se non lo prendi da una settimana, la scheda dice solo quando è stata l'ultima volta. Toccala per l'elenco di quando l'hai preso, saltato di proposito o saltato, per mese. Lì tocca una riga per correggerla, o la matita in alto per modificare il farmaco.
 
 Anche ciò che misurano il tuo orologio e la tua bilancia Garmin, come sonno, stress o passi, riceve le sue schede una volta caricato. Vedi [Garmin](#garmin).
 
@@ -119,7 +119,7 @@ Le modifiche a un giro valgono da oggi, anche se la sua ora è già passata: ci�
 
 I farmaci dello stesso momento di un giro si confermano insieme. Togli la spunta a ciò che non hai preso: resta aperto. Tocca una quantità per cambiarla solo per questa volta, e aggiungi una nota se vuoi. **Salta** tralascia qualcosa, **Più tardi** rimanda il promemoria; Oggi mostra allora quando torna.
 
-Ciò che è fatto mostra il valore o una spunta. Una misurazione aggiunta con **+** o importata spunta la stessa misurazione di un giro se è stata fatta entro 3 ore dall'ora prevista, la più vicina per prima. Tutte le altre sono elencate sotto, in **Misurato anche**. Lo stesso vale per il cibo: un pranzo aggiunto con **+** spunta il pranzo previsto. Quando qualcosa è fatto, tocca la sua riga per **Cambia l'ora** e **Annulla**. Un giorno con cose saltate vale come in ordine.
+Ciò che è fatto mostra il valore o una spunta, ciò che è saltato di proposito una ✕ e ciò che è saltato un **?** rosso. Una misurazione aggiunta con **+** o importata spunta la stessa misurazione di un giro se è stata fatta entro 3 ore dall'ora prevista, la più vicina per prima. Tutte le altre sono elencate sotto, in **Misurato anche**. Lo stesso vale per il cibo: un pranzo aggiunto con **+** spunta il pranzo previsto. Quando qualcosa è fatto, tocca la sua riga per **Cambia l'ora** e **Annulla**. Un giorno con cose saltate vale come in ordine.
 
 I cerchi in alto sono i giorni. Scorrili indietro o avanti quanto vuoi, o tocca il mese (o tieni premuto un giorno) per scegliere una data. **Oggi** accanto al mese ti riporta indietro. Nei giorni passati l'anello mostra quanto del piano è stato fatto; se manca qualcosa, il giorno è riempito di rosso (ciò che hai saltato apposta non conta); tocca un giorno per vederlo o per completare ciò che manca. I giorni futuri mostrano cosa è in programma e si possono solo guardare.
 
