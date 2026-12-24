@@ -57,7 +57,9 @@ Eine Mahlzeit kann auch ein Schritt einer Runde sein: Tippe unter **Runden** auf
 
 **Messwerte** hat eine Karte für alles, was du misst, und für jedes Medikament, das du nimmst. Was du zum ersten Mal benutzt, bekommt seine Karte am Ende.
 
-Die Karte eines Medikaments zeigt die letzten 7 Tage, mit der genommenen Menge unter jedem Tag: ein Haken für genommen, ✕ für übersprungen, ein rotes **?** für verpasst, ein leerer Kreis für heute noch offen, und ein kleiner Punkt, wenn nichts zu nehmen war. Hast du es eine Woche lang nicht genommen, steht dort nur, wann zuletzt. Tippe darauf für die Liste, wann du es genommen, übersprungen oder verpasst hast, nach Monaten. Tippe dort auf eine Zeile, um sie zu korrigieren, oder oben auf den Stift, um das Medikament zu ändern.
+In den kleinen Grafiken von Blutzucker, Temperatur und Gewicht zeigt ein grüner Streifen hinter der Linie den Bereich, in dem du sein solltest: dein Zielbereich beim Blutzucker, 36,1 bis 37,2 °C bei der Temperatur (üblich bei gesunden Erwachsenen) und bis zu 1 kg über oder unter deinem Zielgewicht. Bist du noch weit vom Zielgewicht entfernt, fehlt der Streifen.
+
+Die Karte eines Medikaments in einer Runde zeigt die letzten 7 Tage, mit der genommenen Menge unter jedem Tag: ein Haken für genommen, ✕ für übersprungen, ein rotes **?** für verpasst, ein leerer Kreis für heute noch offen, und ein kleiner Punkt, wenn nichts zu nehmen war. Hast du es eine Woche lang nicht genommen, steht dort nur, wann zuletzt. Bei einem Medikament bei Bedarf zeigt die Karte stattdessen die letzten 6 Monate, mit der Gesamtmenge jedes Monats, und wann du es zuletzt genommen hast. Möchtest du auch dort lieber die Tage, ändere es unter **Einstellungen > Grafiken**. Tippe auf eine Karte für die Liste, wann du es genommen, übersprungen oder verpasst hast, nach Monaten. Tippe dort auf eine Zeile, um sie zu korrigieren, oder oben auf den Stift, um das Medikament zu ändern.
 
 Was deine Garmin-Uhr und -Waage messen, etwa Schlaf, Stress oder Schritte, bekommt auch Karten, sobald es geladen ist. Siehe [Garmin](#garmin).
 
@@ -169,7 +171,7 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 | Ansicht | Design (hell, dunkel, schwarz), Farben vom Hintergrundbild oder eine Akzentfarbe nach Wahl (fertige, oder jede andere mit **Eigene…**), Sprache, Datumsformat, Ausrichtung |
 | Personen | Personen und ihre Zielbereiche |
 | Einheiten | mg/dL oder mmol/L, °C oder °F, kg oder lb. Du kannst jederzeit wechseln; die Werte werden umgerechnet. Hier schaltest du auch die Kohlenhydrate beim Essen ein |
-| Grafiken | Für jede Art von Messwert: welche Zeit die Karte unter Messwerte zeigt und mit welcher die große Grafik öffnet, und welche Blutzucker-Grafik zuerst kommt |
+| Grafiken | Für jede Art von Messwert: welche Zeit die Karte unter Messwerte zeigt und mit welcher die große Grafik öffnet, welche Blutzucker-Grafik zuerst kommt, und ob Medikamente bei Bedarf Wochentage oder Monate zeigen |
 | Erinnerungen | Wie sie sich wiederholen, was sie zeigen, und ein Test |
 | App-Sperre & Widget | Wer die App öffnen kann, und was der Startbildschirm zeigt. Siehe unten |
 | Sicherungen | Siehe unten |
