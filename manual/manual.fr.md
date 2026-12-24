@@ -23,7 +23,7 @@ Une courte visite guidée (7 pages) explique l'essentiel. Une page montre ce qu'
 | Onglet | À quoi il sert |
 | --- | --- |
 | Aujourd'hui | Cocher les tournées du jour, saisir une nouvelle mesure et voir celles du jour |
-| Mesures | La dernière valeur de chaque type et toutes les précédentes |
+| Mesures | La dernière valeur de chaque type et toutes les précédentes, et les 7 derniers jours de chaque médicament |
 | Tournées | Ce que vous faites ensemble à une heure de la journée, dans l'ordre |
 | Médics | Vos médicaments, avec quantité, tournées et jours |
 | Paramètres | Affichage, personnes, unités, rappels, sauvegardes, mises à jour |
@@ -53,9 +53,17 @@ Si vous comptez les **glucides**, activez **Noter les glucides** dans **Paramèt
 
 Un repas peut aussi être une étape d'une tournée : dans **Tournées**, touchez **Ajouter**, puis **Alimentation**. Si le moment suivant a un délai, par exemple 2 heures après le repas, il compte à partir de l'heure où vous avez vraiment mangé.
 
+## Les cartes de Mesures
+
+**Mesures** a une carte pour tout ce que vous mesurez et pour chaque médicament que vous prenez. Ce que vous utilisez pour la première fois reçoit sa carte à la fin.
+
+La carte d'un médicament montre les 7 derniers jours, avec la quantité prise sous chaque jour : une coche pour pris, ✕ pour passé, rouge pour oublié, un cercle vide pour encore à prendre aujourd'hui, et un petit point quand il n'y avait rien à prendre. Si vous ne l'avez pas pris depuis une semaine, la carte indique seulement la dernière prise. Touchez-la pour voir la liste de toutes les fois où vous l'avez pris, passé ou oublié, par mois. Touchez-y une ligne pour la corriger, ou le crayon en haut pour modifier le médicament.
+
+**Personnaliser**, à la fin de la page, permet de choisir les cartes : − en retire une, + la remet, et ≡ sert à les faire glisser dans l'ordre voulu. Rien n'est supprimé. Chaque personne a ses propres cartes.
+
 ## Graphiques
 
-Dans **Mesures**, chaque carte montre les derniers jours en petit : 7 au départ, un mois pour le poids. Pour la **tension**, la ligne au-dessus des barres est le pouls. Touchez une carte pour ouvrir le grand graphique. En dessous se trouvent les moyennes et toutes les mesures de la période affichée.
+Dans **Mesures**, la carte de chaque type de mesure montre les derniers jours en petit : 7 au départ, un mois pour le poids. Pour la **tension**, la ligne au-dessus des barres est le pouls. Touchez une carte pour ouvrir le grand graphique. En dessous se trouvent les moyennes et toutes les mesures de la période affichée.
 
 - **Période :** 1 semaine, 1, 3, 6 ou 9 mois, 1 an, ou **Tout**. Les flèches permettent de remonter dans le temps et de revenir. Une courte période montre chaque mesure ; une plus longue montre des moyennes, un point par jour, par semaine, ou par 4 semaines quand elle couvre plusieurs années.
 - **Avec les doigts :** écartez deux doigts pour voir moins de temps avec plus de détails, rapprochez-les pour en voir plus. Balayez vers la gauche ou la droite pour parcourir les dates.
@@ -126,6 +134,10 @@ Le rappel indique l'heure de son étape : pour un moment avec un délai, c'est s
 Dans **Paramètres > Rappels**, vous changez ces durées, choisissez les sons et essayez chaque type. Un essai arrive après un compte à rebours de 10 secondes, le temps de verrouiller le téléphone. Si Android bloque quelque chose, par exemple les notifications, la page le dit : touchez la ligne pour l'autoriser. Sur un téléphone verrouillé, les noms sont masqués, sauf si vous désactivez **Masquer les noms sur l'écran verrouillé**. Pendant que vous utilisez le téléphone, une alarme apparaît comme une notification qui sonne en haut de l'écran ; activez **Alarmes toujours en plein écran** pour qu'elle remplisse l'écran là aussi. Android demande pour cela d'autoriser Health-y à s'afficher par-dessus les autres applis. Si l'interrupteur y est grisé, ouvrez d'abord la page d'Android sur l'app (maintenez l'icône de Health-y, puis **Infos sur l'appli**) et choisissez **Autoriser les paramètres restreints** dans le menu à trois points.
 
 Les rappels continuent tout seuls après un redémarrage, une mise à jour de l'application ou un changement de fuseau horaire.
+
+### Médics pour un voyage
+
+**Médics pour un voyage** est une carte dans **Mesures**, et la valise en haut de **Médics**. Choisissez le jour du départ et celui du retour : la liste montre tous les médicaments nécessaires et la quantité de chacun, ces deux jours compris. Ce que vous avez déjà coché aujourd'hui n'est pas compté. Si vous suivez le stock d'un médicament, l'app indique aussi quand il ne suffira pas, en tenant compte de ce que vous prendrez encore avant le départ. Les médicaments au besoin sont listés sans quantité, car vous seul savez combien en emporter. La carte peut être retirée avec **Personnaliser**.
 
 ## Revoir ses mesures
 
