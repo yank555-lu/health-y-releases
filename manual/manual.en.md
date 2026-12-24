@@ -248,7 +248,7 @@ You need your own key from Garmin. It's free, and each person needs their own.
 2. Copy the key and paste it into **Key**. Garmin shows it only once.
 3. Under **Key valid until**, enter the date Garmin shows, and tap **Save**.
 
-The key stays encrypted on this phone. It works for a year at most. Health-y reminds you 14 days and 3 days before it ends (7 and 3 days for a key that's valid for a month), and when Garmin no longer accepts it. Make a new one then, and enter it with the pencil: everything loaded so far stays.
+The key is kept encrypted, on this phone and in encrypted backups. It works for a year at most. Health-y reminds you 14 days and 3 days before it ends (7 and 3 days for a key that's valid for a month), and when Garmin no longer accepts it. Make a new one then, and enter it with the pencil: everything loaded so far stays.
 
 ### What is loaded
 
@@ -283,7 +283,7 @@ If Garmin asks for a pause, Health-y waits a little longer than asked. Until the
 
 ## Backups and restore
 
-Each backup is one file with all people, readings, medication and settings. What was loaded from Garmin is in it too, but not your Garmin key: enter it again on a new phone.
+Each backup is one file with all people, readings, medication and settings. What was loaded from Garmin is in it too, and so are your backup destinations. Encrypted backups also hold the passwords of the destinations and your Garmin key.
 
 ### Encryption
 
@@ -291,7 +291,7 @@ Backups are encrypted from the start, so choose a password first: **Settings > B
 
 **Write the password down somewhere safe.** Without it, nobody can open your backups, not even you. If you change it, older backups keep the password they were made with.
 
-You can switch off **Encrypt backups**. Then anyone who gets a backup file can read your health data.
+You can switch off **Encrypt backups**. Then anyone who gets a backup file can read your health data. Passwords and the Garmin key are left out of open backups.
 
 ### Destinations
 
@@ -304,7 +304,7 @@ Add as many as you like with **Add destination**.
 | Network share (SMB) | Server name or IP, share, optional path, user name, password, optional domain |
 | SFTP server | Server, port (22), optional path, user name, password. The server's fingerprint is trusted the first time and checked afterwards |
 
-**Test connection** checks a destination. Its password is stored encrypted on the phone and is not part of the backup.
+**Test connection** checks a destination. Its password is stored encrypted on the phone, and is only in encrypted backups.
 
 ### When backups run
 
@@ -322,9 +322,9 @@ If an automatic backup still fails after a few tries, a notification says where 
 
 ### Restoring
 
-**Restore** lists the backups in a destination, or lets you pick **A file…**. For an encrypted backup, the app uses your current password, or asks for the one it was made with. The backup is checked first; then all people, readings, medication and settings are replaced by it. Your destinations stay as they are.
+**Restore** lists the backups in a destination, or lets you pick **A file…**. For an encrypted backup, the app uses your current password, or asks for the one it was made with. The backup is checked first; then all people, readings, medication and settings are replaced by it. Destinations and Garmin keys that aren't on this phone yet are added; those that are stay as they are. An added destination is switched off, so that two phones don't write to the same place by accident: switch it on when you want it. A folder on the phone has to be chosen again, and a password that wasn't in the backup entered: tap the destination for that.
 
 ## Tips
 
-- **Moving to a new phone:** install Health-y, restore the latest backup with **A file…** and your backup password, then add your destinations again.
+- **Moving to a new phone:** install Health-y, restore the latest backup with **A file…** and your backup password, then switch your destinations on. The Garmin key comes along too.
 - **After a crash:** the next time Health-y starts, it shows what went wrong. Tap **Copy** and send the details along. Nothing is sent by itself.
