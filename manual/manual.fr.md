@@ -248,7 +248,7 @@ Il vous faut votre propre clé de Garmin. Elle est gratuite, et chaque personne 
 2. Copiez la clé et collez-la dans **Clé**. Garmin ne l'affiche qu'une fois.
 3. Sous **Clé valable jusqu'au**, saisissez la date affichée par Garmin, puis touchez **Enregistrer**.
 
-La clé reste chiffrée sur ce téléphone. Elle est valable un an au plus. Health-y vous prévient 14 jours et 3 jours avant la fin (7 et 3 jours pour une clé valable un mois), et quand Garmin ne l'accepte plus. Créez-en alors une nouvelle et saisissez-la avec le crayon : tout ce qui est déjà chargé reste.
+La clé reste chiffrée, sur ce téléphone et dans les sauvegardes chiffrées. Elle est valable un an au plus. Health-y vous prévient 14 jours et 3 jours avant la fin (7 et 3 jours pour une clé valable un mois), et quand Garmin ne l'accepte plus. Créez-en alors une nouvelle et saisissez-la avec le crayon : tout ce qui est déjà chargé reste.
 
 ### Ce qui est chargé
 
@@ -283,7 +283,7 @@ Si Garmin demande une pause, Health-y attend un peu plus longtemps que demandé.
 
 ## Sauvegarder et restaurer
 
-Chaque sauvegarde est un seul fichier avec toutes les personnes, toutes les mesures, tous les médicaments et tous les réglages. Ce qui a été chargé de Garmin s'y trouve aussi, mais pas votre clé Garmin : saisissez-la à nouveau sur un nouveau téléphone.
+Chaque sauvegarde est un seul fichier avec toutes les personnes, toutes les mesures, tous les médicaments et tous les réglages. Ce qui a été chargé de Garmin s'y trouve aussi, tout comme vos destinations de sauvegarde. Les sauvegardes chiffrées contiennent aussi les mots de passe des destinations et votre clé Garmin.
 
 ### Chiffrement
 
@@ -291,7 +291,7 @@ Les sauvegardes sont chiffrées dès le départ. Choisissez donc d'abord un mot 
 
 **Notez ce mot de passe en lieu sûr.** Sans lui, personne ne peut ouvrir vos sauvegardes, pas même vous. Si vous le changez, les anciennes sauvegardes gardent le mot de passe avec lequel elles ont été faites.
 
-Vous pouvez désactiver **Chiffrer les sauvegardes**. Toute personne qui obtient un fichier de sauvegarde peut alors lire vos données de santé.
+Vous pouvez désactiver **Chiffrer les sauvegardes**. Toute personne qui obtient un fichier de sauvegarde peut alors lire vos données de santé. Les mots de passe et la clé Garmin ne figurent pas dans les sauvegardes non chiffrées.
 
 ### Destinations
 
@@ -304,7 +304,7 @@ Ajoutez-en autant que vous voulez avec **Ajouter une destination**.
 | Partage réseau (SMB) | Nom ou IP du serveur, partage, chemin facultatif, nom d'utilisateur, mot de passe, domaine facultatif |
 | Serveur SFTP | Serveur, port (22), chemin facultatif, nom d'utilisateur, mot de passe. L'empreinte du serveur est acceptée la première fois, puis vérifiée |
 
-**Tester la connexion** vérifie une destination. Son mot de passe est stocké chiffré sur le téléphone et ne fait pas partie de la sauvegarde.
+**Tester la connexion** vérifie une destination. Son mot de passe est stocké chiffré sur le téléphone et ne figure que dans les sauvegardes chiffrées.
 
 ### Quand les sauvegardes ont lieu
 
@@ -322,9 +322,9 @@ Si une sauvegarde automatique échoue encore après quelques essais, une notific
 
 ### Restaurer
 
-**Restaurer** montre les sauvegardes d'une destination ou vous laisse choisir **Un fichier…**. Pour une sauvegarde chiffrée, l'application utilise votre mot de passe actuel ou demande celui avec lequel elle a été faite. La sauvegarde est d'abord vérifiée ; ensuite, elle remplace toutes les personnes, les mesures, les médicaments et les réglages. Vos destinations restent inchangées.
+**Restaurer** montre les sauvegardes d'une destination ou vous laisse choisir **Un fichier…**. Pour une sauvegarde chiffrée, l'application utilise votre mot de passe actuel ou demande celui avec lequel elle a été faite. La sauvegarde est d'abord vérifiée ; ensuite, elle remplace toutes les personnes, les mesures, les médicaments et les réglages. Les destinations et les clés Garmin qui ne sont pas encore sur ce téléphone sont ajoutées ; les autres restent inchangées. Une destination ajoutée est désactivée, pour que deux téléphones n'écrivent pas au même endroit par erreur : activez-la quand vous le voulez. Un dossier du téléphone doit être choisi à nouveau, et un mot de passe absent de la sauvegarde doit être saisi : touchez pour cela la destination.
 
 ## Astuces
 
-- **Changer de téléphone :** installez Health-y, restaurez la dernière sauvegarde avec **Un fichier…** et votre mot de passe de sauvegarde, puis ajoutez à nouveau vos destinations.
+- **Changer de téléphone :** installez Health-y, restaurez la dernière sauvegarde avec **Un fichier…** et votre mot de passe de sauvegarde, puis activez vos destinations. La clé Garmin est reprise aussi.
 - **Après un plantage :** au prochain démarrage, Health-y montre ce qui s'est passé. Touchez **Copier** et envoyez les détails. Rien n'est envoyé automatiquement.
