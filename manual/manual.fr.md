@@ -57,7 +57,9 @@ Un repas peut aussi être une étape d'une tournée : dans **Tournées**, touche
 
 **Mesures** a une carte pour tout ce que vous mesurez et pour chaque médicament que vous prenez. Ce que vous utilisez pour la première fois reçoit sa carte à la fin.
 
-La carte d'un médicament montre les 7 derniers jours, avec la quantité prise sous chaque jour : une coche pour pris, ✕ pour passé, un **?** rouge pour oublié, un cercle vide pour encore à prendre aujourd'hui, et un petit point quand il n'y avait rien à prendre. Si vous ne l'avez pas pris depuis une semaine, la carte indique seulement la dernière prise. Touchez-la pour voir la liste de toutes les fois où vous l'avez pris, passé ou oublié, par mois. Touchez-y une ligne pour la corriger, ou le crayon en haut pour modifier le médicament.
+Dans les petits graphiques de la glycémie, de la température et du poids, une bande verte derrière la courbe montre la plage à respecter : votre plage cible pour la glycémie, 36,1 à 37,2 °C pour la température (habituel chez un adulte en bonne santé), et jusqu'à 1 kg au-dessus ou en dessous de votre poids visé. Si vous êtes encore loin de votre poids visé, la bande n'apparaît pas.
+
+La carte d'un médicament qui est dans une tournée montre les 7 derniers jours, avec la quantité prise sous chaque jour : une coche pour pris, ✕ pour passé, un **?** rouge pour oublié, un cercle vide pour encore à prendre aujourd'hui, et un petit point quand il n'y avait rien à prendre. Si vous ne l'avez pas pris depuis une semaine, la carte indique seulement la dernière prise. Pour un médicament au besoin, la carte montre plutôt les 6 derniers mois, avec le total pris chaque mois, et la dernière prise. Si vous préférez les jours là aussi, changez-le dans **Paramètres > Graphiques**. Touchez une carte pour voir la liste de toutes les fois où vous l'avez pris, passé ou oublié, par mois. Touchez-y une ligne pour la corriger, ou le crayon en haut pour modifier le médicament.
 
 Ce que mesurent votre montre et votre balance Garmin, comme le sommeil, le stress ou les pas, reçoit aussi des cartes une fois chargé. Voir [Garmin](#garmin).
 
@@ -169,7 +171,7 @@ Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites 
 | Affichage | Thème (clair, sombre, noir), couleurs du fond d'écran ou couleur d'accentuation au choix (toute faite, ou n'importe laquelle avec **Personnalisée…**), langue, format de date, orientation |
 | Personnes | Les personnes et leurs plages cibles |
 | Unités | mg/dL ou mmol/L, °C ou °F, kg ou lb. Vous pouvez changer à tout moment ; les mesures sont converties. C'est aussi ici que vous activez les glucides pour l'alimentation |
-| Graphiques | Pour chaque type de mesure, la période de la carte dans Mesures et celle du grand graphique à l'ouverture, et le graphique de glycémie affiché en premier |
+| Graphiques | Pour chaque type de mesure, la période de la carte dans Mesures et celle du grand graphique à l'ouverture, le graphique de glycémie affiché en premier, et si les médicaments au besoin montrent les jours ou les mois |
 | Rappels | Comment ils se répètent, ce qu'ils montrent, et un essai |
 | Verrouillage et widget | Qui peut ouvrir l'app, et ce que montre l'écran d'accueil. Voir plus bas |
 | Sauvegardes | Voir plus bas |
