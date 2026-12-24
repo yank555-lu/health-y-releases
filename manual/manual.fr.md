@@ -57,7 +57,7 @@ Un repas peut aussi être une étape d'une tournée : dans **Tournées**, touche
 
 **Mesures** a une carte pour tout ce que vous mesurez et pour chaque médicament que vous prenez. Ce que vous utilisez pour la première fois reçoit sa carte à la fin.
 
-La carte d'un médicament montre les 7 derniers jours, avec la quantité prise sous chaque jour : une coche pour pris, ✕ pour passé, rouge pour oublié, un cercle vide pour encore à prendre aujourd'hui, et un petit point quand il n'y avait rien à prendre. Si vous ne l'avez pas pris depuis une semaine, la carte indique seulement la dernière prise. Touchez-la pour voir la liste de toutes les fois où vous l'avez pris, passé ou oublié, par mois. Touchez-y une ligne pour la corriger, ou le crayon en haut pour modifier le médicament.
+La carte d'un médicament montre les 7 derniers jours, avec la quantité prise sous chaque jour : une coche pour pris, ✕ pour passé, un **?** rouge pour oublié, un cercle vide pour encore à prendre aujourd'hui, et un petit point quand il n'y avait rien à prendre. Si vous ne l'avez pas pris depuis une semaine, la carte indique seulement la dernière prise. Touchez-la pour voir la liste de toutes les fois où vous l'avez pris, passé ou oublié, par mois. Touchez-y une ligne pour la corriger, ou le crayon en haut pour modifier le médicament.
 
 Ce que mesurent votre montre et votre balance Garmin, comme le sommeil, le stress ou les pas, reçoit aussi des cartes une fois chargé. Voir [Garmin](#garmin).
 
@@ -119,7 +119,7 @@ Les modifications d'une tournée comptent à partir d'aujourd'hui, même si son 
 
 Les médicaments d'un même moment de la tournée se confirment ensemble. Décochez ce que vous n'avez pas pris : cela reste ouvert. Touchez une quantité pour la changer juste pour cette fois, et ajoutez une note si vous voulez. **Passer** laisse un élément de côté, **Plus tard** reporte le rappel ; Aujourd'hui montre alors quand il revient.
 
-Ce qui est fait affiche sa valeur ou une coche. Une mesure ajoutée avec **+** ou importée coche la même mesure d'une tournée si elle a été faite à moins de 3 heures de l'heure prévue, la plus proche d'abord. Toutes les autres figurent en dessous, sous **Mesuré aussi**. Il en va de même pour l'alimentation : un déjeuner ajouté avec **+** coche le déjeuner prévu. Une fois que c'est fait, touchez la ligne pour **Changer l'heure** et **Annuler cette saisie**. Un jour avec des éléments passés compte comme en ordre.
+Ce qui est fait affiche sa valeur ou une coche, ce qui est passé un ✕ et ce qui est oublié un **?** rouge. Une mesure ajoutée avec **+** ou importée coche la même mesure d'une tournée si elle a été faite à moins de 3 heures de l'heure prévue, la plus proche d'abord. Toutes les autres figurent en dessous, sous **Mesuré aussi**. Il en va de même pour l'alimentation : un déjeuner ajouté avec **+** coche le déjeuner prévu. Une fois que c'est fait, touchez la ligne pour **Changer l'heure** et **Annuler cette saisie**. Un jour avec des éléments passés compte comme en ordre.
 
 Les cercles en haut sont les jours. Faites-les défiler aussi loin que vous voulez, en arrière ou en avant, ou touchez le mois (ou maintenez un jour appuyé) pour choisir une date. **Aujourd'hui**, à côté du mois, vous ramène. Pour les jours passés, l'anneau montre quelle part du plan a été faite ; s'il manque quelque chose, le jour est rempli en rouge (ce que vous avez passé exprès ne compte pas) ; touchez un jour pour le voir ou pour compléter ce qui manque. Les jours à venir montrent ce qui est prévu, à titre d'aperçu seulement.
 
