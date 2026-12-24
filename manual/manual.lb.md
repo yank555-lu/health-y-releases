@@ -59,6 +59,8 @@ Eng Moolzecht kann och e Schrëtt an enger Ronn sinn: tipp ënner **Ronnen** op 
 
 D'Kaart vun engem Medikament weist déi lescht 7 Deeg, mat der Quantitéit ënner all Dag: en Hook fir geholl, ✕ fir iwwersprongen, rout fir verpasst, en eidele Krees fir haut nach oppen, an e klenge Punkt, wann näischt ze huele war. Gouf et eng Woch laang net geholl, steet do just, wéini d'lescht Kéier war. Tipp drop fir d'Lëscht, wéini et geholl, iwwersprongen oder verpasst gouf, no Méint. Tipp do op eng Linn, fir se ze korrigéieren, oder uewen op de Bläistëft, fir d'Medikament z'änneren.
 
+Wat deng Garmin-Auer an -Wo moossen, zum Beispill Schlof, Stress oder Schrëtt, kritt och Kaarten, soubal et gelueden ass. Kuck [Garmin](#garmin).
+
 Mat **Upassen** um Enn vun der Säit wiels de d'Kaarten aus: − hëlt eng ewech, + bréngt se zréck, an un ≡ zitts de se an deng Reiefolleg. Geläscht gëtt dobäi näischt. All Persoun huet hir eege Kaarten.
 
 ## Grafiken
@@ -72,6 +74,7 @@ Mat **Upassen** um Enn vun der Säit wiels de d'Kaarten aus: − hëlt eng ewech
 - **Bluttzocker** huet zwou Grafiken, mat engem Knäppchen fir all eenzel. **Dag fir Dag** geet der Zäit no; bei Duerchschnëtter weist e Stréch vum niddregsten bis zum héchste Wäert. **No Auerzäit** leet all d'Deeg iwwerteneen, vun 0:00 bis 24:00, ee Punkt pro Miesswäert (oder pro Stonn, mam Duerchschnëtt, wann et ganz vill sinn). Sou gesäis de, zu wéi engen Zäiten deng Wäerter héich oder niddreg sinn. Ënner der Grafik weist **Lescht 14 Miesswäerter** den Duerchschnëtt vun dengen 14 neiste Wäerter, an dovun deen vun de Wäerter vu moies (virun 12:00) a vum Rescht vum Dag, egal wéi eng Zäit d'Grafik weist.
 - **Iessen** steet ënner der Bluttzocker-Grafik, wann se eng Woch oder manner weist, Dag fir Dag: als Punkten, an als Besteck, wann's de op 3 Deeg eran zooms. Tipp drop, fir ze gesinn, wat's de giess hues a wéi däi Bluttzocker sech geännert huet: de leschte Wäert virdrun, bis zu 3 Stonnen, an deen, deen am nootsten un 2 Stonnen duerno ass.
 - **Gewiicht** weist däin Zil, **Temperatur** d'Linn fir Féiwer (38 °C). Bei all Gewiicht an all Temperatur steet den Ënnerscheed zum Wäert virdrun, z. B. ↓ 0.4, och ënner **Haut**.
+- **Vu Garmin** gëtt et ee Wäert pro Dag. **Schlof** ass ee Balken pro Nuecht mat der Zäit an all Phas (déif, liicht, REM, wakreg); drënner weisen zwou Reie Kachelen d'Duerchschnëtter, d'Zäit am Bett, de Score an d'Zäit vun all Phas. **Stress** huet d'Faarwe vu senge Stufen, a Kachele fir d'Zäit an all eenzelner. Bei Body Battery a Pulse Ox geet e Stréch bis zum niddregste Wäert vum Dag. Schrëtt, Stäck a Gedronk weisen d'Zil, dat bei Garmin agestallt ass. Op de Säite vu **Body Battery** a **Roupuls** weist eng zweet Grafik, wéi d'Body Battery oder de Puls am Laf vum Dag war. Tipp op en Dag, op der Grafik driwwer oder an der Lëscht, fir seng Kurv ze gesinn; bei enger méi laanger Zäit ass et den Duerchschnëtt vun deene Deeg. Tipp op d'Kurv fir de Wäert zu där Auerzäit.
 - **Dréi den Handy op d'Säit**, an d'Grafik fëllt den Ecran.
 
 Ënner **Astellungen > Grafiken** stells de d'Zäit fir all Zort Miesswäert an: eemol fir déi kleng Grafik op der Kaart, eemol fir déi grouss beim Opmaachen. Ännerungen op der Grafik selwer gëllen just, bis's de d'Säit verléisst.
@@ -168,6 +171,7 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 | Grafiken | Fir all Zort Miesswäert: wéi eng Zäit d'Kaart ënner Miesswäerter weist a mat wéi enger déi grouss Grafik opgeet, a wéi eng Bluttzocker-Grafik als éischt kënnt |
 | Erënnerungen | Wéi se sech widderhuelen, wat se weisen, an en Test |
 | Backupen | Kuck hei drënner |
+| Garmin | Iwwerhëlt, wat deng Garmin-Auer an -Wo moossen. Kuck hei drënner |
 | Exportéieren | De Rapport fir den Dokter (PDF), oder all Donnéeën als Datei fir aner Programmer. Kuck hei drënner |
 | Importéieren & löschen | Iwwerhëlt Miesswäerter aus enger Excel-Datei, oder löscht se all. Kuck hei drënner |
 | Updates & Info | No Updaten kucken, Benoriichtegungen, Rondgang, dëst Handbuch, Iwwer |
@@ -176,7 +180,7 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 
 **Astellungen > Exportéieren** mécht eng Datei fir ze späicheren oder ze deelen. Wiel fir d'éischt de **Format**: de Rapport fir den Dokter als PDF, oder all Donnéeën fir aner Programmer. Wiel dann d'Persoun, den **Zäitraum** an d'**Sprooch**, an tipp op **Späicheren**, dat freet, wouhin d'Datei soll, oder op **Deelen**, dat gëtt se un eng aner App weider, z.B. Mail.
 
-D'Sprooch kann déi vun deem sinn, deen d'Datei kritt, z.B. vun dengem Dokter: si ännert näischt un der Sprooch vun der App. Wat's de selwer geschriwwen hues, z.B. d'Nimm vun de Medikamenter, bleift, wéi et ass. Deng Notizen stinn just an der Datei, wann's de **Meng Notizen mat exportéieren** ukräizt, an d'Iessen just mat **Iessen mat exportéieren**. D'App späichert dat.
+D'Sprooch kann déi vun deem sinn, deen d'Datei kritt, z.B. vun dengem Dokter: si ännert näischt un der Sprooch vun der App. Wat's de selwer geschriwwen hues, z.B. d'Nimm vun de Medikamenter, bleift, wéi et ass. Deng Notizen stinn just an der Datei, wann's de **Meng Notizen mat exportéieren** ukräizt, an d'Iessen just mat **Iessen mat exportéieren**. Wat vu Garmin kënnt, huet fir all Zort seng eege Këscht, zum Beispill **Schlof** oder **Stress**, soubal eppes do ass. Fir de Puls an d'Body Battery steet an den Dateie fir aner Programmer och den Duerchschnëtt vun all Stonn. D'App späichert dat.
 
 #### Rapport fir den Dokter (PDF)
 
@@ -186,7 +190,7 @@ De Rapport ass iwwer eng Persoun. Fir all Zort vu Miesswäerter aus deem Zäitra
 - wéi vill Miesswäerter niddreg, am Zilberäich, erhéicht oder héich sinn, a mat wéi enge Limitten se verglach ginn
 - d'Grafiken; de Bluttzocker och no Auerzäit
 
-Wann's de et ukräizt, kënnt dono, wat's de giess hues, Dag fir Dag. Um Enn kommen d'Medikamenter: wat, wéini a wéi vill, a wéi vill vun de geplangten Anhuelen an där Zäit geholl goufen.
+Duerno kënnt, wat's de vu Garmin mat exportéiers: fir all Zort den Duerchschnëtt, den niddregsten an den héchste Wäert, an d'Grafik. Wann's de et ukräizt, kënnt dono, wat's de giess hues, Dag fir Dag. Um Enn kommen d'Medikamenter: wat, wéini a wéi vill, a wéi vill vun de geplangten Anhuelen an där Zäit geholl goufen.
 
 #### All Donnéeën
 
@@ -218,11 +222,56 @@ D'Eenheeten ginn un der Gréisst vun de Wäerter erkannt (mg/dL oder mmol/L, °C
 
 ### All Miesswäerter löschen
 
-Op der selwechter Säit hëlt **All löschen** all d'Miesswäerter vun enger Persoun ewech: Bluttdrock, Bluttzocker, Temperatur a Gewiicht. Fir sécher ze goen, muss de **jo** antippen. Just e Backup bréngt se zréck. Ronnen a Medikamenter bleiwen; geplangt Miessunge sinn erëm op.
+Op der selwechter Säit hëlt **All löschen** all d'Miesswäerter vun enger Persoun ewech: Bluttdrock, Bluttzocker, Temperatur a Gewiicht. Fir sécher ze goen, muss de **jo** antippen. Just e Backup bréngt se zréck. Gewiichter vu Garmin ginn nees gelueden, soulaang dat ugeschalt ass. Ronnen a Medikamenter bleiwen; geplangt Miessunge sinn erëm op.
+
+## Garmin
+
+Wann's de eng Garmin-Auer oder -Wo hues, kann Health-y iwwerhuelen, wat se moossen, an et als deng eege Kopie halen, um Handy an an dengen Backupen. Et liest just, an ännert näischt bei Garmin.
+
+### De Schlëssel
+
+Du brauchs däin eegene Schlëssel vu Garmin. En ass gratis, an all Persoun brauch hiren eegenen.
+
+1. Tipp ënner **Astellungen > Garmin** op **Schlëssel bei Garmin maachen**. Däi Browser mécht déi richteg Säit op. Mell dech do un a maach e Schlëssel.
+2. Kopéier en a setz en bei **Schlëssel** an. Garmin weist en just eng Kéier.
+3. Dro bei **Schlëssel gëllt bis** den Datum an, deen Garmin weist, an tipp op **Späicheren**.
+
+De Schlëssel bleift verschlësselt op dësem Handy. E gëllt héchstens ee Joer. Health-y erënnert dech 14 Deeg an 3 Deeg, ier en ofleeft (7 an 3 Deeg bei engem, deen ee Mount gëllt), a wann Garmin en net méi unhëlt. Maach dann en neien a gëff en mam Bläistëft an: alles, wat scho gelueden ass, bleift.
+
+### Wat ofgeruff gëtt
+
+Kräiz un, wat's de wëlls, all Zort fir sech:
+
+| Zort | Wat's de gesäis |
+| --- | --- |
+| Schlof | Wéi laang's de geschlof hues, d'Zäit an all Phas, vu wéini bis wéini am Bett, an de Score |
+| Stress | Den Duerchschnëtt vum Dag, den héchste Wäert an d'Zäit an all Stuf |
+| Body Battery | Den héchsten an den niddregste Wäert, opgelueden a verbraucht, a wéi et am Laf vum Dag war |
+| Roupuls | Och den niddregsten an den héchste Puls vum Dag, a wéi de Puls am Laf vum Dag war |
+| Häerzfrequenzvariabilitéit (HRV) | Den Duerchschnëtt vun der Nuecht, dee vu 7 Deeg, an däin üblechen Beräich |
+| Sauerstoff am Blutt (Pulse Ox) | Den Duerchschnëtt an den niddregste Wäert |
+| Otmung | Wéi dacks's de an der Minutt oteems, mam niddregsten an dem héchste Wäert |
+| Gedronk | Wat's de bei Garmin agedroen hues, an däin Zil |
+| Schrëtt | Och d'Streck, déi aktiv Kalorien an d'Minutten mat Ustrengung |
+| Stäck eropgaangen | Och d'Stäck erof, an däin Zil |
+| Kierperfett | Vun enger Garmin-Wo, och Waasser, Muskelen a Schanken |
+| Gewiicht | Vun enger Garmin-Wo. Et kënnt bei deng aner Gewiichter; eent mam selwechte Wäert op deem Dag gëtt net duebel agedroen |
+
+Et gëtt ee Wäert pro Dag. Just de Puls an d'Body Battery hunn och eng Kurv iwwer den Dag, mat engem Punkt all 5 an all 15 Minutten; fir de Stress gëtt Garmin keng hier. Ausser beim Schlof a bei der HRV gëtt en Dag gelueden, wann en eriwwer ass. Et kann just do sinn, wat deng Auer oder Wo moosst. Aktivitéite wéi Lafen ginn net gelueden.
+
+Wann's du eng Zort deaktivéiers, gëtt se net méi gelueden; wat schonn do ass, bleift.
+
+### Wéini's geluede gëtt
+
+**All Dag nei Donnéeën ofruffen** mécht dat eemol am Dag, am Ufank um 11:00, fir datt d'Nuecht schonn dobäi ass. **Elo ofruffen** mécht et direkt. Déi lescht Deeg ginn all Kéier nei gefrot, well Garmin se heiansdo nach verbessert.
+
+Eeler Donnéeë kommen no an no am Hannergrond, vun den neisten bis zu den eelsten, bis näischt Eeleres méi do ass. Bei ville Joer kann dat e puer Stonnen daueren. D'Kurve vum Puls komme fir d'lescht a lues, 8 Deeg all 2 Stonnen, well Garmin no all Dag eenzel gefrot muss ginn: ee Joer dauert ongeféier 4 Deeg.
+
+Wann Garmin eng Paus freet, waart Health-y e bësse méi laang ewéi gefrot. Bis dohin ass **Elo ofruffen** ausgeschalt, an d'Säit seet, vu wéini un et nees geet.
 
 ## Backup an zerécksetzen
 
-All Backup ass eng Datei mat alle Persounen, Miesswäerter, Medikamenter an Astellungen.
+All Backup ass eng Datei mat alle Persounen, Miesswäerter, Medikamenter an Astellungen. Wat vu Garmin geluede gouf, ass och dran, däi Garmin-Schlëssel awer net: gëff en op engem neien Handy nees an.
 
 ### Verschlësselung
 
