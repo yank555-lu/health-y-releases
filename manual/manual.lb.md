@@ -57,7 +57,7 @@ Eng Moolzecht kann och e Schrëtt an enger Ronn sinn: tipp ënner **Ronnen** op 
 
 **Miesswäerter** huet eng Kaart fir alles, wat gemooss gëtt, an fir all Medikament, dat geholl gëtt. Wat's de fir d'éischt benotz, kritt seng Kaart um Enn.
 
-D'Kaart vun engem Medikament weist déi lescht 7 Deeg, mat der Quantitéit ënner all Dag: en Hook fir geholl, ✕ fir iwwersprongen, rout fir verpasst, en eidele Krees fir haut nach oppen, an e klenge Punkt, wann näischt ze huele war. Gouf et eng Woch laang net geholl, steet do just, wéini d'lescht Kéier war. Tipp drop fir d'Lëscht, wéini et geholl, iwwersprongen oder verpasst gouf, no Méint. Tipp do op eng Linn, fir se ze korrigéieren, oder uewen op de Bläistëft, fir d'Medikament z'änneren.
+D'Kaart vun engem Medikament weist déi lescht 7 Deeg, mat der Quantitéit ënner all Dag: en Hook fir geholl, ✕ fir iwwersprongen, e rout **?** fir verpasst, en eidele Krees fir haut nach oppen, an e klenge Punkt, wann näischt ze huele war. Gouf et eng Woch laang net geholl, steet do just, wéini d'lescht Kéier war. Tipp drop fir d'Lëscht, wéini et geholl, iwwersprongen oder verpasst gouf, no Méint. Tipp do op eng Linn, fir se ze korrigéieren, oder uewen op de Bläistëft, fir d'Medikament z'änneren.
 
 Wat deng Garmin-Auer an -Wo moossen, zum Beispill Schlof, Stress oder Schrëtt, kritt och Kaarten, soubal et gelueden ass. Kuck [Garmin](#garmin).
 
@@ -119,7 +119,7 @@ Eppes mat enger eegener Auerzäit ass einfach eng Ronn mat nëmmen enger Saach d
 
 Medikamenter aus deemselwechten Moment vun enger Ronn ginn zesummen bestätegt. Huel den Hoken ewech bei deem, wat's de net geholl hues: et bleift op. Tipp op eng Quantitéit, fir se just fir dës Kéier z'änneren, a setz eng Notiz derbäi, wann's de wëlls. **Iwwersprangen** léisst eppes aus, **Méi spéit** réckelt d'Erënnerung no hannen; an Haut steet dann, wéini se erëmkënnt.
 
-Wat gemaach ass, weist säi Wäert oder en Hoken. E Miesswäert, deen's de mat **+** aginn oder importéiert hues, haakt déi selwecht Miessung an enger Ronn of, wann en net méi wéi 3 Stonnen vun der geplangter Zäit ewech ass; deen, deen am nootsten drun ass, zielt fir d'éischt. All déi aner stinn drënner bei **Och gemooss**. Beim Iessen ass et d'selwecht: e Mëttegiessen, dat's de mat **+** andréis, haakt dat geplangt of. Wann eppes gemaach ass, tipp op seng Zeil fir **Auerzäit änneren** a **Réckgängeg maachen**. En Dag mat iwwersprongene Saachen zielt als an der Rei.
+Wat gemaach ass, weist säi Wäert oder en Hoken, wat iwwersprongen ass en ✕ a wat verpasst ass e rout **?**. E Miesswäert, deen's de mat **+** aginn oder importéiert hues, haakt déi selwecht Miessung an enger Ronn of, wann en net méi wéi 3 Stonnen vun der geplangter Zäit ewech ass; deen, deen am nootsten drun ass, zielt fir d'éischt. All déi aner stinn drënner bei **Och gemooss**. Beim Iessen ass et d'selwecht: e Mëttegiessen, dat's de mat **+** andréis, haakt dat geplangt of. Wann eppes gemaach ass, tipp op seng Zeil fir **Auerzäit änneren** a **Réckgängeg maachen**. En Dag mat iwwersprongene Saachen zielt als an der Rei.
 
 D'Kreesser uewen sinn d'Deeg. Scroll se esou wäit zeréck oder no vir, wéi's de wëlls, oder tipp op de Mount (oder hal en Dag gedréckt), fir en Datum ze wielen. **Haut** niewent dem Mount bréngt dech zeréck. Bei vergaangenen Deeg weist de Rank, wéi vill vum Plang gemaach gouf; feelt eppes, ass den Dag rout ausgefëllt (wat's de extra iwwersprongen hues, zielt net); tipp op en Dag, fir en ze kucken oder nozedroen, wat feelt. Deeg, déi nach kommen, weisen, wat ustoe wäert, a kënne just gekuckt ginn.
 
