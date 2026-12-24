@@ -248,7 +248,7 @@ Ti serve la tua chiave di Garmin. È gratuita, e ogni persona ha bisogno della p
 2. Copia la chiave e incollala in **Chiave**. Garmin la mostra una sola volta.
 3. In **Chiave valida fino al** inserisci la data mostrata da Garmin e tocca **Salva**.
 
-La chiave resta cifrata su questo telefono. Vale al massimo un anno. Health-y ti avvisa 14 giorni e 3 giorni prima della scadenza (7 e 3 giorni per una chiave valida un mese), e quando Garmin non la accetta più. Allora creane una nuova e inseriscila con la matita: tutto ciò che è già caricato resta.
+La chiave resta cifrata, su questo telefono e nei backup criptati. Vale al massimo un anno. Health-y ti avvisa 14 giorni e 3 giorni prima della scadenza (7 e 3 giorni per una chiave valida un mese), e quando Garmin non la accetta più. Allora creane una nuova e inseriscila con la matita: tutto ciò che è già caricato resta.
 
 ### Cosa viene caricato
 
@@ -283,7 +283,7 @@ Se Garmin chiede una pausa, Health-y aspetta un po' più a lungo del richiesto. 
 
 ## Backup e ripristino
 
-Ogni backup è un solo file con tutte le persone, le misurazioni, i farmaci e le impostazioni. Contiene anche ciò che è stato caricato da Garmin, ma non la tua chiave Garmin: inseriscila di nuovo su un nuovo telefono.
+Ogni backup è un solo file con tutte le persone, le misurazioni, i farmaci e le impostazioni. Contiene anche ciò che è stato caricato da Garmin, e anche le tue destinazioni. I backup criptati contengono anche le password delle destinazioni e la tua chiave Garmin.
 
 ### Crittografia
 
@@ -291,7 +291,7 @@ I backup sono criptati fin dall'inizio, quindi scegli prima una password: **Impo
 
 **Scrivi la password in un posto sicuro.** Senza, nessuno può aprire i tuoi backup, nemmeno tu. Se la cambi, i backup più vecchi mantengono la password con cui sono stati creati.
 
-Puoi disattivare **Cripta i backup**. Allora chiunque abbia un file di backup può leggere i tuoi dati di salute.
+Puoi disattivare **Cripta i backup**. Allora chiunque abbia un file di backup può leggere i tuoi dati di salute. Le password e la chiave Garmin non sono nei backup non criptati.
 
 ### Destinazioni
 
@@ -304,7 +304,7 @@ Aggiungine quante vuoi con **Aggiungi destinazione**.
 | Cartella di rete (SMB) | Nome o IP del server, condivisione, percorso facoltativo, nome utente, password, dominio facoltativo |
 | Server SFTP | Server, porta (22), percorso facoltativo, nome utente, password. L'impronta del server viene accettata la prima volta e poi controllata |
 
-**Prova connessione** controlla una destinazione. La sua password è salvata criptata sul telefono e non fa parte del backup.
+**Prova connessione** controlla una destinazione. La sua password è salvata criptata sul telefono ed è solo nei backup criptati.
 
 ### Quando vengono fatti i backup
 
@@ -322,9 +322,9 @@ Se un backup automatico non riesce nemmeno dopo alcuni tentativi, una notifica d
 
 ### Ripristinare
 
-**Ripristina** mostra i backup di una destinazione o ti lascia scegliere **Un file…**. Per un backup criptato l'app usa la tua password attuale o chiede quella con cui è stato creato. Il backup viene prima controllato; poi sostituisce tutte le persone, le misurazioni, i farmaci e le impostazioni. Le tue destinazioni restano come sono.
+**Ripristina** mostra i backup di una destinazione o ti lascia scegliere **Un file…**. Per un backup criptato l'app usa la tua password attuale o chiede quella con cui è stato creato. Il backup viene prima controllato; poi sostituisce tutte le persone, le misurazioni, i farmaci e le impostazioni. Le destinazioni e le chiavi Garmin che non sono ancora su questo telefono vengono aggiunte; le altre restano come sono. Una destinazione aggiunta è disattivata, così due telefoni non scrivono per sbaglio nello stesso posto: attivala quando vuoi. Una cartella del telefono va scelta di nuovo, e una password che non era nel backup va inserita: per questo tocca la destinazione.
 
 ## Consigli
 
-- **Passare a un nuovo telefono:** installa Health-y, ripristina l'ultimo backup con **Un file…** e la tua password dei backup, poi aggiungi di nuovo le destinazioni.
+- **Passare a un nuovo telefono:** installa Health-y, ripristina l'ultimo backup con **Un file…** e la tua password dei backup, poi attiva le tue destinazioni. Viene ripresa anche la chiave Garmin.
 - **Dopo un arresto anomalo:** al prossimo avvio Health-y mostra cosa è successo. Tocca **Copia** e invia i dettagli. Niente viene inviato da solo.
