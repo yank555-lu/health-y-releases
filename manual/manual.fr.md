@@ -59,6 +59,8 @@ Un repas peut aussi être une étape d'une tournée : dans **Tournées**, touche
 
 La carte d'un médicament montre les 7 derniers jours, avec la quantité prise sous chaque jour : une coche pour pris, ✕ pour passé, rouge pour oublié, un cercle vide pour encore à prendre aujourd'hui, et un petit point quand il n'y avait rien à prendre. Si vous ne l'avez pas pris depuis une semaine, la carte indique seulement la dernière prise. Touchez-la pour voir la liste de toutes les fois où vous l'avez pris, passé ou oublié, par mois. Touchez-y une ligne pour la corriger, ou le crayon en haut pour modifier le médicament.
 
+Ce que mesurent votre montre et votre balance Garmin, comme le sommeil, le stress ou les pas, reçoit aussi des cartes une fois chargé. Voir [Garmin](#garmin).
+
 **Personnaliser**, à la fin de la page, permet de choisir les cartes : − en retire une, + la remet, et ≡ sert à les faire glisser dans l'ordre voulu. Rien n'est supprimé. Chaque personne a ses propres cartes.
 
 ## Graphiques
@@ -72,6 +74,7 @@ Dans **Mesures**, la carte de chaque type de mesure montre les derniers jours en
 - **La glycémie** a deux graphiques, avec un bouton pour chacun. **Jour par jour** suit le temps ; pour les moyennes, un trait va de la valeur la plus basse à la plus haute. **Par heure** superpose tous les jours de 0:00 à 24:00, un point par mesure (ou par heure, avec la moyenne, quand il y en a beaucoup) : vous voyez à quelles heures vos valeurs sont hautes ou basses. Sous le graphique, **14 dernières mesures** montre la moyenne de vos 14 valeurs les plus récentes, et celles du matin (avant 12:00) et du reste de la journée parmi elles, quelle que soit la période affichée.
 - **Les repas** figurent sous le graphique de la glycémie quand il montre une semaine ou moins, jour par jour : sous forme de points, et de couverts dès que vous zoomez sur 3 jours. Touchez-en un pour voir ce que vous avez mangé et comment votre glycémie a changé : la dernière valeur avant, jusqu'à 3 heures, et la plus proche de 2 heures après.
 - **Le poids** montre votre objectif, **la température** la ligne de la fièvre (38 °C). Chaque poids et chaque température indique la différence avec la mesure précédente, p. ex. ↓ 0,4, aussi sous **Aujourd'hui**.
+- **Garmin** donne une valeur par jour. **Le sommeil** est une barre par nuit avec le temps de chaque phase (profond, léger, REM, éveillé) ; en dessous, deux rangées de cases montrent les moyennes, les heures au lit, le score et le temps de chaque phase. **Le stress** a les couleurs de ses niveaux, et des cases pour le temps passé dans chacun. Pour la Body Battery et l'oxymétrie, un trait descend jusqu'à la valeur la plus basse du jour. Les pas, les étages et l'hydratation montrent l'objectif fixé chez Garmin. Sur les pages de la **Body Battery** et du **Pouls au repos**, un deuxième graphique montre l'évolution de la Body Battery ou du pouls au fil de la journée. Touchez un jour, sur le graphique au-dessus ou dans la liste, pour voir sa courbe ; pour une période plus longue, c'est la moyenne de ces jours. Touchez la courbe pour voir la valeur à cette heure.
 - **Tournez le téléphone sur le côté** et le graphique remplit l'écran.
 
 Dans **Paramètres > Graphiques**, vous réglez la période pour chaque type de mesure : une fois pour le petit graphique sur la carte, une fois pour le grand à l'ouverture. Les changements faits sur le graphique ne durent que jusqu'à ce que vous quittiez la page.
@@ -168,6 +171,7 @@ Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites 
 | Graphiques | Pour chaque type de mesure, la période de la carte dans Mesures et celle du grand graphique à l'ouverture, et le graphique de glycémie affiché en premier |
 | Rappels | Comment ils se répètent, ce qu'ils montrent, et un essai |
 | Sauvegardes | Voir plus bas |
+| Garmin | Reprend ce que mesurent votre montre et votre balance Garmin. Voir plus bas |
 | Exporter | Le rapport pour le médecin (PDF), ou toutes les données dans un fichier pour d'autres programmes. Voir plus bas |
 | Importer et supprimer | Reprend des mesures d'un fichier Excel, ou les supprime toutes. Voir plus bas |
 | Mises à jour et infos | Recherche de mises à jour, notifications, visite guidée, ce mode d'emploi, À propos |
@@ -176,7 +180,7 @@ Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites 
 
 **Paramètres > Exporter** crée un fichier à enregistrer ou à partager. Choisissez d'abord le **Format** : le rapport pour le médecin en PDF, ou toutes les données pour d'autres programmes. Choisissez ensuite la personne, la **Période** et la **Langue**, puis touchez **Enregistrer**, qui demande où mettre le fichier, ou **Partager**, qui le donne à une autre app, par exemple le courrier.
 
-La langue peut être celle de la personne qui reçoit le fichier, comme votre médecin : elle ne change pas celle de l'app. Ce que vous avez écrit vous-même, comme les noms des médicaments, reste tel quel. Vos notes ne figurent dans le fichier que si vous cochez **Inclure mes notes**, et l'alimentation que si vous cochez **Inclure l'alimentation**. L'app retient ces choix.
+La langue peut être celle de la personne qui reçoit le fichier, comme votre médecin : elle ne change pas celle de l'app. Ce que vous avez écrit vous-même, comme les noms des médicaments, reste tel quel. Vos notes ne figurent dans le fichier que si vous cochez **Inclure mes notes**, et l'alimentation que si vous cochez **Inclure l'alimentation**. Ce qui vient de Garmin a sa propre case pour chaque type, comme **Sommeil** ou **Stress**, dès qu'il y en a. Pour le pouls et la Body Battery, les fichiers pour d'autres programmes contiennent aussi la moyenne de chaque heure. L'app retient ces choix.
 
 #### Rapport pour le médecin (PDF)
 
@@ -186,7 +190,7 @@ Le rapport concerne une seule personne. Pour chaque type de mesure de la périod
 - combien de mesures sont basses, dans la cible, élevées ou hautes, et les limites auxquelles elles sont comparées
 - les graphiques ; la glycémie aussi par heure de la journée
 
-Si vous l'incluez, ce que vous avez mangé suit, jour par jour. À la fin viennent les médicaments : lesquels, quand et combien, et combien des prises prévues ont été faites pendant cette période.
+Vient ensuite ce que vous incluez de Garmin : pour chaque type, la moyenne, la valeur la plus basse et la plus haute, et le graphique. Si vous l'incluez, ce que vous avez mangé suit, jour par jour. À la fin viennent les médicaments : lesquels, quand et combien, et combien des prises prévues ont été faites pendant cette période.
 
 #### Toutes les données
 
@@ -218,11 +222,56 @@ Les unités sont reconnues à la grandeur des valeurs (mg/dL ou mmol/L, °C ou �
 
 ### Supprimer toutes les mesures
 
-Sur la même page, **Tout supprimer** enlève toutes les mesures d'une personne : tension, glycémie, température et poids. Par sécurité, il faut taper **oui**. Seule une sauvegarde les ramène. Les tournées et les médicaments restent ; les mesures prévues réapparaissent comme ouvertes.
+Sur la même page, **Tout supprimer** enlève toutes les mesures d'une personne : tension, glycémie, température et poids. Par sécurité, il faut taper **oui**. Seule une sauvegarde les ramène. Les poids venant de Garmin sont chargés à nouveau, tant que c'est activé. Les tournées et les médicaments restent ; les mesures prévues réapparaissent comme ouvertes.
+
+## Garmin
+
+Si vous avez une montre ou une balance Garmin, Health-y peut reprendre ce qu'elles mesurent et le garder comme votre propre copie, sur le téléphone et dans vos sauvegardes. L'application ne fait que lire et ne change rien chez Garmin.
+
+### La clé
+
+Il vous faut votre propre clé de Garmin. Elle est gratuite, et chaque personne a besoin de la sienne.
+
+1. Dans **Paramètres > Garmin**, touchez **Créer une clé chez Garmin**. Votre navigateur ouvre la bonne page. Connectez-vous et créez une clé.
+2. Copiez la clé et collez-la dans **Clé**. Garmin ne l'affiche qu'une fois.
+3. Sous **Clé valable jusqu'au**, saisissez la date affichée par Garmin, puis touchez **Enregistrer**.
+
+La clé reste chiffrée sur ce téléphone. Elle est valable un an au plus. Health-y vous prévient 14 jours et 3 jours avant la fin (7 et 3 jours pour une clé valable un mois), et quand Garmin ne l'accepte plus. Créez-en alors une nouvelle et saisissez-la avec le crayon : tout ce qui est déjà chargé reste.
+
+### Ce qui est chargé
+
+Cochez ce que vous voulez, chaque type séparément :
+
+| Type | Ce que vous voyez |
+| --- | --- |
+| Sommeil | La durée, le temps de chaque phase, au lit de quand à quand, et le score |
+| Stress | La moyenne du jour, la valeur la plus haute, et le temps à chaque niveau |
+| Body Battery | La valeur la plus haute et la plus basse, chargé et utilisé, et l'évolution au fil de la journée |
+| Pouls au repos | Aussi le pouls le plus bas et le plus haut du jour, et l'évolution du pouls au fil de la journée |
+| Variabilité cardiaque (VFC) | La moyenne de la nuit, celle de 7 jours, et votre plage habituelle |
+| Oxygène dans le sang (SpO₂) | La moyenne et la valeur la plus basse |
+| Respiration | Respirations par minute, avec la valeur la plus basse et la plus haute |
+| Hydratation | Ce que vous avez saisi chez Garmin, et votre objectif |
+| Pas | Aussi la distance, les calories actives et les minutes d'effort |
+| Étages montés | Aussi les étages descendus, et votre objectif |
+| Masse grasse | D'une balance Garmin, aussi l'eau, les muscles et les os |
+| Poids | D'une balance Garmin. Il rejoint vos autres poids ; un poids de même valeur ce jour-là n'est pas ajouté deux fois |
+
+Il y a une valeur par jour. Seuls le pouls et la Body Battery ont aussi une courbe au fil de la journée, avec un point toutes les 5 et toutes les 15 minutes ; Garmin n'en donne pas pour le stress. Sauf pour le sommeil et la VFC, un jour est chargé une fois terminé. Seul ce que votre montre ou votre balance mesure peut s'y trouver. Les activités, comme la course, ne sont pas chargées.
+
+Si vous décochez un type, il n'est plus chargé ; ce qui est déjà là reste.
+
+### Quand c'est chargé
+
+**Récupérer les nouvelles données chaque jour** le fait une fois par jour, à 11:00 au départ, pour que la nuit y soit. **Récupérer maintenant** le fait tout de suite. Les derniers jours sont redemandés à chaque fois, car Garmin les corrige parfois.
+
+Les données plus anciennes suivent petit à petit en arrière-plan, des plus récentes aux plus anciennes, jusqu'à ce qu'il n'y en ait plus. Pour de nombreuses années, cela peut prendre quelques heures. Les courbes du pouls viennent en dernier et lentement, 8 jours toutes les 2 heures, car il faut demander chaque jour séparément à Garmin : une année prend environ 4 jours.
+
+Si Garmin demande une pause, Health-y attend un peu plus longtemps que demandé. Jusque-là, **Récupérer maintenant** est désactivé, et la page indique à partir de quand il fonctionne à nouveau.
 
 ## Sauvegarder et restaurer
 
-Chaque sauvegarde est un seul fichier avec toutes les personnes, toutes les mesures, tous les médicaments et tous les réglages.
+Chaque sauvegarde est un seul fichier avec toutes les personnes, toutes les mesures, tous les médicaments et tous les réglages. Ce qui a été chargé de Garmin s'y trouve aussi, mais pas votre clé Garmin : saisissez-la à nouveau sur un nouveau téléphone.
 
 ### Chiffrement
 
