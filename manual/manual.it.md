@@ -1,0 +1,255 @@
+# Manuale d'uso di Health-y
+
+Health-y è un quaderno per la tua salute: pressione, glicemia, temperatura, peso e farmaci con promemoria, per una o più persone. Tutto resta sul tuo telefono e nelle destinazioni di backup che scegli.
+
+Health-y non è un dispositivo medico e non dà consigli medici. Confronta solo i tuoi numeri con dei limiti. Parla dei tuoi valori con il medico e, in caso di emergenza, chiama il 112.
+
+Altre lingue: [English](manual.en.md) · [Deutsch](manual.de.md) · [Français](manual.fr.md) · [Lëtzebuergesch](manual.lb.md)
+
+## Per iniziare
+
+### Installare e aggiornare
+
+Health-y non è sul Play Store. Installa l'APK dell'ultima versione dalla [pagina delle versioni](https://github.com/yank555-lu/health-y-releases/releases/latest). Android chiede una volta se le app da quella fonte possono essere installate.
+
+Poi l'app si aggiorna da sola. Cerca una nuova versione quando la apri e una volta al giorno, e mostra una notifica per ogni versione. Toccala per aprire **Impostazioni > Aggiornamenti e info**, dove la scarichi e la installi. Lì puoi anche controllare tu o disattivare la ricerca giornaliera.
+
+### Primo avvio
+
+Una breve visita guidata (7 pagine) spiega le cose principali. Una pagina mostra cosa Android deve consentire per i promemoria, come le notifiche e gli allarmi a tutto schermo: tocca ogni riga non ancora consentita. La ritrovi quando vuoi in **Impostazioni > Aggiornamenti e info**.
+
+### Le cinque schede
+
+| Scheda | A cosa serve |
+| --- | --- |
+| Oggi | Spuntare i giri del giorno, inserire una nuova misurazione e vedere quelle di oggi |
+| Misurazioni | L'ultimo valore di ogni tipo e tutti i precedenti |
+| Giri | Ciò che fai insieme a una certa ora del giorno, in ordine |
+| Farmaci | I tuoi farmaci, con quantità, giri e giorni |
+| Impostazioni | Visualizzazione, persone, unità, promemoria, backup, aggiornamenti |
+
+## Inserire le misurazioni
+
+In **Oggi** tocca **+** e scegli ciò che hai misurato. I numeri partono dal tuo ultimo valore: falli scorrere, o toccane uno per digitarlo. Vengono salvate la data e l'ora del momento in cui tocchi **Salva**. Se hai misurato prima, toccale per sceglierne altre. **Adesso** torna all'ora attuale. La nota è facoltativa.
+
+| Tipo | Cosa puoi aggiungere |
+| --- | --- |
+| Pressione | Valore massimo e minimo, polso, quale braccio o polso |
+| Glicemia | Momento: a digiuno, prima o dopo il pasto, prima di dormire. Misurata con: dito, CGM (un sensore) o laboratorio; imposta quello abituale in **Impostazioni > Persone** |
+| Temperatura | Dove è stata misurata |
+| Peso | |
+
+**Più misurazioni della pressione di seguito:** tocca **Misurato di nuovo** e inserisci la successiva. Contano come una sola, con la loro media.
+
+**Valori insoliti:** se un numero sembra un errore di battitura o l'unità sbagliata, o se l'ora è nel futuro, Health-y chiede **È corretto?** prima di salvare. Puoi sempre salvare comunque.
+
+**Correggere:** tocca una misurazione per modificarla, oppure eliminala con il cestino.
+
+### Cibo
+
+Con **+ > Cibo** annoti ciò che hai mangiato o bevuto. Il **Pasto** (colazione, pranzo, cena, spuntino o bevanda) segue l'ora del giorno; scegline un altro se non è giusto. In **Cosa** lo scrivi con parole tue, oppure scegli con la freccia qualcosa che hai inserito di recente. Puoi anche lasciarlo vuoto.
+
+Se conti i **carboidrati**, attiva **Annota i carboidrati** in **Impostazioni > Unità**. Ogni pasto ha allora un campo per i grammi, e Oggi li mostra a destra.
+
+Un pasto può anche essere un passo di un giro: in **Giri** tocca **Aggiungi** e poi **Cibo**. Se il momento successivo ha un ritardo, ad es. 2 ore dopo il pasto, conta dall'ora in cui hai davvero mangiato.
+
+## Grafici
+
+In **Misurazioni** ogni scheda mostra in piccolo gli ultimi giorni: 7 all'inizio, un mese per il peso. Per la **pressione**, la linea sopra le barre è il polso. Tocca una scheda per il grafico grande. Sotto trovi le medie e tutte le misurazioni del periodo mostrato.
+
+- **Periodo:** 1 settimana, 1, 3, 6 o 9 mesi, 1 anno, oppure **Tutto**. Con le frecce vai indietro nel tempo e di nuovo avanti. Un periodo breve mostra ogni misurazione; uno più lungo mostra le medie, un punto al giorno, a settimana, oppure ogni 4 settimane quando copre più anni.
+- **Con le dita:** allontana due dita per vedere meno tempo con più dettagli, avvicinale per vederne di più. Scorri a sinistra o a destra per passare da una data all'altra.
+- **Dettagli:** tocca un punto. Oppure tieni il dito sul grafico e fallo scorrere.
+- **La pressione** ha un grafico per ciascuno dei due valori, sui colori dei suoi livelli, e uno per il polso. Un tocco segna la stessa misurazione in tutti.
+- **La glicemia** ha due grafici, con un pulsante per ciascuno. **Giorno per giorno** segue il tempo; per le medie, una barra va dal valore più basso al più alto. **Per ora** sovrappone tutti i giorni dalle 0:00 alle 24:00, un punto per misurazione (o per ora, con la media, quando sono moltissime): così vedi a quali ore i tuoi valori sono alti o bassi. Sotto il grafico, **Ultime 14 misurazioni** mostra la media dei tuoi 14 valori più recenti e, tra questi, quella del mattino (prima delle 12:00) e del resto della giornata, qualunque sia il periodo mostrato.
+- **Il cibo** è sotto il grafico della glicemia quando mostra una settimana o meno, giorno per giorno: come punti, e come posate quando ingrandisci fino a 3 giorni. Toccane uno per vedere cosa hai mangiato e come è cambiata la glicemia: l'ultimo valore prima, fino a 3 ore, e quello più vicino a 2 ore dopo.
+- **Il peso** mostra il tuo obiettivo, **la temperatura** la linea della febbre (38 °C). Ogni peso e ogni temperatura mostra la differenza dalla misura precedente, ad es. ↓ 0,4, anche in **Oggi**.
+- **Gira il telefono di lato** e il grafico riempie lo schermo.
+
+In **Impostazioni > Grafici** scegli il periodo per ogni tipo di misurazione: uno per il grafico piccolo sulla scheda, uno per quello grande quando lo apri. Le modifiche fatte sul grafico valgono solo finché non lasci la pagina.
+
+## Farmaci e giri
+
+Un **giro** è ciò che prendi e misuri insieme in un momento della giornata, per esempio Mattina, sempre nello stesso ordine.
+
+### Preparazione
+
+1. In **Giri** tocca **Mattina, Mezzogiorno, Sera** per iniziare con i tre soliti, o **+** per uno tuo.
+2. In **Farmaci** tocca **+** e inserisci nome, dosaggio e forma. Con **Aggiungi a un giro** scegli il giro, il momento (per esempio **Per prima cosa** o **Prima del pasto**) e la quantità. Aggiungilo a tutti i giri che servono.
+3. Scegli i **Giorni**: tutti i giorni del giro, certi giorni della settimana o ogni tot giorni, per esempio ogni 2 giorni da una data. Se non sono gli stessi in ogni giro, spunta **Giorni diversi per ogni giro**.
+4. Di nuovo in **Giri**, tocca un giro per mettere tutto in ordine e aggiungere ciò che misuri con **Aggiungi**. Anche i farmaci si possono aggiungere lì.
+
+| In un giro | Cosa fa |
+| --- | --- |
+| Ora | Quando inizia. **Un altro orario nel weekend** ne imposta un secondo per sabato e domenica |
+| Giorni della settimana | I giorni in cui si fa il giro |
+| Promemoria | Vedi sotto |
+| Ordine | Trascina ≡ per spostare un elemento, anche in un altro momento. Tenendolo al bordo dello schermo, la pagina scorre. Toccalo per cambiare quantità e giorni: tutti i giorni, certi giorni della settimana o ogni tot giorni. Per la glicemia imposti anche il **momento**, per esempio a digiuno; all'inizio segue il momento del giro |
+| Momenti | Facoltativi: un giro nuovo elenca semplicemente ciò che aggiungi. **Aggiungi momento** lo divide. I tre giri soliti iniziano con **Per prima cosa**, **Prima del pasto**, **Durante il pasto** e **Dopo il pasto**. Con ⋮ ne rinomini, sposti o togli uno; ciò che conteneva passa al momento precedente, dal primo, a **Senza momento**. Questo è sempre in alto, per ciò che non appartiene a nessun momento; senza altri, il giro è un semplice elenco. **Aggiungi momento** accetta un nome tuo o uno dalla lista |
+| Promemoria di un momento | Con il momento precedente, o un po' di tempo dopo che è fatto, per es. 2 ore dopo il pasto. L'attesa appare poi dietro il nome, per esempio **(+2 h)** |
+
+Qualcosa con un orario proprio è semplicemente un giro con un solo elemento.
+
+Le modifiche a un giro valgono da oggi, anche se la sua ora è già passata: ciò che aggiungi appare subito in **Oggi**. I giorni passati mantengono ciò che era previsto.
+
+### Farmaci
+
+- **Farmaci** ha tre gruppi: **Attivi**, ciò che è in un giro; **Al bisogno**, ciò che non è in nessuno (con un pulsante **Prendi**); **Inattivi**, ciò che è in pausa o terminato.
+- **Per ora non lo prendo** mette in pausa un farmaco: mantiene giri e quantità, ma da oggi non è previsto e non ti avvisa. Togli la spunta per riprendere. Un eventuale ultimo giorno non cambia.
+- Una dose in più di un farmaco che è in un giro si annota con **+** in **Oggi**.
+- Per annotare un farmaco preso fuori da un giro, tocca **+** in **Oggi**, poi **Farmaci**. Scegli ciò che hai preso, e **Aggiungi farmaco** per un altro; quantità, ora e una nota si possono cambiare. La lista ha gli stessi gruppi di **Farmaci**, con quelli al bisogno per primi e quelli in pausa o terminati in fondo; annotare una dose non li rende di nuovo attivi.
+- **Scorta** è quanto resta. Diminuisce a ogni dose. Health-y avvisa una volta quando ne resta per meno di una settimana. Lascia vuoto se non vuoi contare.
+- **Data di inizio** e **Per … giorni** servono per qualcosa che prendi per un tempo limitato. Se non lo prendi ogni giorno, il numero conta le assunzioni. Se è in più giri al giorno, **Il primo giorno** stabilisce quante ne prendi ancora quel giorno (sempre le ultime), e **Contare** se il numero indica giorni o assunzioni: 6 assunzioni, due volte al giorno da stasera, finiscono con una mattina. La fine è indicata sotto. Senza numero non c'è una fine; **Interrompi dopo oggi** lo fa terminare. Dopo l'ultimo giorno il farmaco passa sotto **Inattivi** e mantiene il suo passato.
+- Se elimini un farmaco, viene tolto anche da tutti i giorni passati.
+
+### Durante la giornata
+
+**Oggi** mostra i giri del giorno. La prossima cosa da fare è segnata con "prossimo". Tutto ciò che è in ritardo è evidenziato. Tocca una riga per prenderla o inserirla. Si apre una pagina per confermare, poi torni a Oggi. L'ora salvata è sempre quella in cui confermi, non quella prevista, a meno che tu ne scelga un'altra. Una glicemia inserita da un giro sa già se è a digiuno, prima o dopo il pasto, come impostato nel giro.
+
+I farmaci dello stesso momento di un giro si confermano insieme. Togli la spunta a ciò che non hai preso: resta aperto. Tocca una quantità per cambiarla solo per questa volta, e aggiungi una nota se vuoi. **Salta** tralascia qualcosa, **Più tardi** rimanda il promemoria; Oggi mostra allora quando torna.
+
+Ciò che è fatto mostra il valore o una spunta. Una misurazione aggiunta con **+** o importata spunta la stessa misurazione di un giro se è stata fatta entro 3 ore dall'ora prevista, la più vicina per prima. Tutte le altre sono elencate sotto, in **Misurato anche**. Lo stesso vale per il cibo: un pranzo aggiunto con **+** spunta il pranzo previsto. Quando qualcosa è fatto, tocca la sua riga per **Cambia l'ora** e **Annulla**. Un giorno con cose saltate vale come in ordine.
+
+I cerchi in alto sono i giorni. Scorrili indietro o avanti quanto vuoi, o tocca il mese (o tieni premuto un giorno) per scegliere una data. **Oggi** accanto al mese ti riporta indietro. Nei giorni passati l'anello mostra quanto del piano è stato fatto; se manca qualcosa, il giorno è riempito di rosso (ciò che hai saltato apposta non conta); tocca un giorno per vederlo o per completare ciò che manca. I giorni futuri mostrano cosa è in programma e si possono solo guardare.
+
+### Promemoria
+
+| Promemoria | Cosa fa |
+| --- | --- |
+| Nessun promemoria | Il giro appare solo in Oggi |
+| Normale | Una notifica |
+| Insistente | Ritorna ogni 5 minuti finché non rispondi, per un'ora al massimo (impostazione iniziale). Ogni volta è una nuova notifica, così vibra di nuovo anche un orologio |
+| Allarme | Come Insistente, ma suona come una sveglia e riempie lo schermo, anche a telefono bloccato |
+
+Il promemoria mostra quando tocca al suo passo: per un momento con un ritardo è la sua ora, non quella del giro. Rispondi con **Conferma** (spunta tutti i farmaci elencati, presi adesso), **Più tardi** (torna dopo 30 minuti; si cambia in **Impostazioni > Promemoria**) o **Salta**. Se c'è solo da misurare, **Inserisci** apre la pagina per il valore. Tocca la notifica per aprire Oggi.
+
+In **Impostazioni > Promemoria** cambi questi tempi, scegli i suoni e provi ogni tipo. Una prova arriva dopo un conto alla rovescia di 10 secondi, il tempo di bloccare il telefono. Se Android blocca qualcosa, per esempio le notifiche, la pagina lo dice: tocca la riga per consentirlo. A telefono bloccato i nomi sono nascosti, a meno che tu non disattivi **Nascondi i nomi sulla schermata di blocco**. Mentre usi il telefono, un allarme appare come notifica che suona in alto; attiva **Allarmi sempre a tutto schermo** perché riempia lo schermo anche allora. Per questo Android chiede di consentire a Health-y di mostrarsi sopra le altre app. Se l'interruttore lì è grigio, apri prima la pagina di Android sull'app (tieni premuta l'icona di Health-y, poi **Informazioni app**) e scegli **Consenti impostazioni con limitazioni** nel menu con i tre puntini.
+
+I promemoria continuano da soli dopo un riavvio, un aggiornamento dell'app o un cambio di fuso orario.
+
+## Rivedere i valori
+
+La scheda **Misurazioni** mostra l'ultimo valore di ogni tipo. Toccane uno per vedere tutte le misurazioni, dalle più recenti, e aggiungine una con **+**.
+
+## Più persone
+
+Aggiungi persone in **Impostazioni > Persone**. Ognuna ha un nome, un colore, le proprie misurazioni e i propri intervalli obiettivo. Il **Punto abituale per la pressione** viene precompilato per ogni nuova misurazione. Lo stesso vale per **Glicemia di solito misurata con**. Appena sono due, in alto appare un pulsante con il nome della persona: toccalo per cambiare. Quando modifichi una misurazione puoi anche assegnarla alla persona giusta.
+
+Se elimini una persona, vengono eliminati anche tutte le sue misurazioni e i suoi farmaci.
+
+## Intervalli obiettivo
+
+In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono stati dati, per esempio dal medico: per la pressione massima e minima, per la glicemia e per la glicemia dopo il pasto. Un campo vuoto significa nessun limite.
+
+- **La glicemia** viene confrontata solo con i tuoi limiti. **Nell'intervallo** appare solo se sono impostati entrambi i limiti. L'intervallo dopo il pasto vale per le misurazioni segnate "dopo il pasto"; se è vuoto, conta quello generale. I limiti stessi contano ancora come nell'intervallo.
+- **La pressione** ha tre limiti per ciascuno dei due numeri, che danno quattro livelli: **Basso** fino al suo limite compreso (≤), **Elevato** e **Alto** sopra il loro (>), e **Normale** nel mezzo. Puoi inserirne anche solo alcuni. Dove lasci vuoto **Elevato** o **Alto** valgono i limiti europei per le misurazioni a casa, mostrati in grigio nel campo: elevata da 120/70, alta da 135/85. Per i valori bassi non ce ne sono. Conta il peggiore dei due numeri.
+- **Il peso** può avere un obiettivo; la scheda Misurazioni mostra quanto manca.
+- **La temperatura** non viene valutata.
+
+## Impostazioni
+
+| Impostazione | Cosa fa |
+| --- | --- |
+| Visualizzazione | Tema (chiaro, scuro, nero), colori dallo sfondo o un colore principale a scelta (già pronto, o qualsiasi altro con **Personalizzato…**), lingua, formato data, orientamento |
+| Persone | Le persone e i loro intervalli obiettivo |
+| Unità | mg/dL o mmol/L, °C o °F, kg o lb. Puoi cambiare in qualsiasi momento; i valori vengono convertiti. Qui attivi anche i carboidrati per il cibo |
+| Grafici | Per ogni tipo di misurazione, il periodo della scheda in Misurazioni e quello con cui si apre il grafico grande, e quale grafico della glicemia viene per primo |
+| Promemoria | Come si ripetono, cosa mostrano, e una prova |
+| Backup | Vedi sotto |
+| Esportare | Il rapporto per il medico (PDF), o tutti i dati in un file per altri programmi. Vedi sotto |
+| Importare ed eliminare | Riprende misurazioni da un file Excel, o le elimina tutte. Vedi sotto |
+| Aggiornamenti e info | Ricerca aggiornamenti, notifiche, visita guidata, questo manuale, Informazioni |
+
+### Esportare
+
+**Impostazioni > Esportare** crea un file da salvare o condividere. Scegli prima il **Formato**: il rapporto per il medico in PDF, o tutti i dati per altri programmi. Poi scegli la persona, il **Periodo** e la **Lingua**, e tocca **Salva**, che chiede dove mettere il file, o **Condividi**, che lo passa a un'altra app, per esempio la posta.
+
+La lingua può essere quella di chi riceve il file, come il tuo medico: non cambia quella dell'app. Ciò che hai scritto tu, come i nomi dei farmaci, resta com'è. Le tue note sono nel file solo se spunti **Includi le mie note**, e il cibo solo con **Includi il cibo**. L'app ricorda queste scelte.
+
+#### Rapporto per il medico (PDF)
+
+Il rapporto riguarda una sola persona. Per ogni tipo di misurazione del periodo mostra:
+
+- le medie e il valore più basso e più alto; per la pressione anche del mattino e del pomeriggio, per la glicemia anche di ogni momento, per esempio a digiuno
+- quante misurazioni sono basse, nell'intervallo, elevate o alte, e i limiti con cui sono confrontate
+- i grafici; la glicemia anche per ora del giorno
+
+Se lo includi, segue ciò che hai mangiato, giorno per giorno. Alla fine ci sono i farmaci: quali, quando e quanto, e quante delle assunzioni previste sono state fatte in quel periodo.
+
+#### Tutti i dati
+
+Gli altri formati contengono misurazioni, farmaci, giri, assunzioni e le persone con i loro intervalli obiettivo, di una persona o di **Tutti**. Il periodo vale per misurazioni e assunzioni:
+
+| Formato | Cosa ottieni |
+| --- | --- |
+| Excel, LibreOffice | Un file con un foglio per ogni tipo di dati. Date, ore e numeri sono valori veri, quindi puoi ordinare e calcolare |
+| CSV | Uno zip con un file per ogni tipo di dati, con virgole e punto decimale |
+| JSON | Un solo file con tutto, per programmatori; i nomi al suo interno sono gli stessi in ogni lingua |
+
+I valori sono nelle unità impostate nell'app.
+
+I file non sono cifrati: chiunque ne riceva uno può leggerlo. Inoltre non possono essere ripristinati; per quello fai un backup.
+
+### Importare da Excel
+
+**Impostazioni > Importare ed eliminare** riprende ciò che hai misurato finora da un file Excel (.xlsx) con una riga per data e ora.
+
+1. Tocca **Scegli un file**. Se ci sono più persone, scegli prima di chi sono i valori.
+2. Controlla le **Colonne**. Vengono riconosciute dai titoli; correggi ciò che non va. Le colonne calcolate, come le medie, non servono. Una **Nota** va a ogni misurazione della sua riga.
+3. Per la glicemia puoi scegliere cosa annotare per i valori prima e dopo mezzogiorno, per esempio **A digiuno**. Altrimenti non viene annotato nulla. Puoi anche scegliere con che cosa sono stati misurati.
+4. **Trovato** mostra quanti valori ci sono di ogni tipo, da quando a quando, e il più basso e il più alto. I valori impossibili vengono tralasciati: tocca la riga rossa per vedere in quali righe sono. Le righe senza ora valgono come 12:00 e vengono indicate anche loro.
+5. Tocca **Importa**. Solo ora le misurazioni vengono salvate.
+
+Puoi importare di nuovo lo stesso file quando vuoi: ciò che è già nell'app allo stesso minuto viene saltato. Così puoi correggere in Excel un valore tralasciato e importare di nuovo.
+
+Le unità vengono riconosciute dalla grandezza dei valori (mg/dL o mmol/L, °C o °F). Il peso è preso nell'unità impostata nell'app.
+
+### Eliminare tutte le misurazioni
+
+Nella stessa pagina, **Elimina tutte** toglie tutte le misurazioni di una persona: pressione, glicemia, temperatura e peso. Per sicurezza devi scrivere **sì**. Solo un backup le riporta. Giri e farmaci restano; le misurazioni previste tornano aperte.
+
+## Backup e ripristino
+
+Ogni backup è un solo file con tutte le persone, le misurazioni, i farmaci e le impostazioni.
+
+### Crittografia
+
+I backup sono criptati fin dall'inizio, quindi scegli prima una password: **Impostazioni > Backup > Imposta la password dei backup** (almeno 8 caratteri). **Prima di allora non viene fatto nessun backup.**
+
+**Scrivi la password in un posto sicuro.** Senza, nessuno può aprire i tuoi backup, nemmeno tu. Se la cambi, i backup più vecchi mantengono la password con cui sono stati creati.
+
+Puoi disattivare **Cripta i backup**. Allora chiunque abbia un file di backup può leggere i tuoi dati di salute.
+
+### Destinazioni
+
+Aggiungine quante vuoi con **Aggiungi destinazione**.
+
+| Tipo | Cosa inserisci |
+| --- | --- |
+| Cartella su questo telefono | Scegli una cartella (telefono, scheda SD o una cartella sincronizzata da un'altra app, per es. Syncthing) |
+| Nextcloud / WebDAV | Indirizzo del server, nome utente, una password per app (Nextcloud: Impostazioni > Sicurezza), percorso facoltativo (per es. `/backups/Health-y`) |
+| Cartella di rete (SMB) | Nome o IP del server, condivisione, percorso facoltativo, nome utente, password, dominio facoltativo |
+| Server SFTP | Server, porta (22), percorso facoltativo, nome utente, password. L'impronta del server viene accettata la prima volta e poi controllata |
+
+**Prova connessione** controlla una destinazione. La sua password è salvata criptata sul telefono e non fa parte del backup.
+
+### Quando vengono fatti i backup
+
+- **Backup giornaliero** all'ora che scegli (predefinita 03:00).
+- **Backup dopo le modifiche**, alcuni minuti dopo una modifica.
+- **Esegui backup ora** in qualsiasi momento, verso le destinazioni dei backup giornalieri (verso tutte quelle attive se non ce ne sono).
+
+I backup più vecchi vengono eliminati: in ogni destinazione restano, se non cambi nulla, gli ultimi 10 giornalieri e gli ultimi 5 dopo le modifiche.
+
+In una destinazione scegli quali backup automatici riceve. Per le destinazioni di rete scegli anche la **Connessione**: dati mobili anche in roaming, dati mobili ma non in roaming (predefinita) o solo Wi-Fi. Se la connessione non è permessa, il backup aspetta e parte da solo più tardi.
+
+Dopo ogni backup l'app riprende il file e lo confronta con i tuoi dati. Se tutto corrisponde, la destinazione mostra "verificato ✓". Altrimenti dice cosa non va.
+
+### Ripristinare
+
+**Ripristina** mostra i backup di una destinazione o ti lascia scegliere **Un file…**. Per un backup criptato l'app usa la tua password attuale o chiede quella con cui è stato creato. Il backup viene prima controllato; poi sostituisce tutte le persone, le misurazioni, i farmaci e le impostazioni. Le tue destinazioni restano come sono.
+
+## Consigli
+
+- **Passare a un nuovo telefono:** installa Health-y, ripristina l'ultimo backup con **Un file…** e la tua password dei backup, poi aggiungi di nuovo le destinazioni.
+- **Dopo un arresto anomalo:** al prossimo avvio Health-y mostra cosa è successo. Tocca **Copia** e invia i dettagli. Niente viene inviato da solo.
