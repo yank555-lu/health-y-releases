@@ -1,0 +1,255 @@
+# Health-y user manual
+
+Health-y is a notebook for your health: blood pressure, blood sugar, temperature, weight and medication with reminders, for one or several people. Everything stays on your phone and in the backup places you choose.
+
+Health-y is not a medical device and gives no medical advice. It only compares your numbers with limits. Talk to your doctor about your values, and in an emergency call 112.
+
+Other languages: [Deutsch](manual.de.md) · [Français](manual.fr.md) · [Lëtzebuergesch](manual.lb.md) · [Italiano](manual.it.md)
+
+## Getting started
+
+### Installing and updating
+
+Health-y is not on the Play Store. Install the APK of the latest version from the [releases page](https://github.com/yank555-lu/health-y-releases/releases/latest). Android asks once whether apps from that source may be installed.
+
+After that, the app updates itself. It looks for a new version when you open it and once a day, and shows one notification per new version. Tap it to open **Settings > Updates & about**, where you download and install it. You can also check there yourself, or switch the daily check off.
+
+### First start
+
+A short tour (7 pages) explains the main things. One page lists what Android has to allow for the reminders, such as notifications and alarms on the whole screen: tap each line that isn't allowed yet. See it again with **Settings > Updates & about > Show the guided tour**.
+
+### The five tabs
+
+| Tab | What for |
+| --- | --- |
+| Today | Tick off the rounds of the day, enter a new reading, and see what was measured |
+| Readings | The latest value of each kind, and all earlier ones |
+| Rounds | What you do together at one time of the day, in order |
+| Meds | Your medicines, with quantity, rounds and days |
+| Settings | Display, people, units, reminders, backups, updates |
+
+## Entering readings
+
+In **Today**, tap **+** and choose what you measured. The numbers start at your last value: turn them, or tap one to type it. The date and time saved are those of the moment you tap **Save**. If you measured earlier, tap them to pick another date or time. **Now** takes you back to the current time. A note is optional.
+
+| Kind | What you can add |
+| --- | --- |
+| Blood pressure | Upper and lower value, pulse, which arm or wrist |
+| Blood sugar | When: fasting, before or after a meal, at bedtime. Measured with: finger, CGM (a sensor) or lab; set the usual one in **Settings > People** |
+| Temperature | Where it was measured |
+| Weight | |
+
+**Several blood pressure readings in a row:** tap **Measured again** and enter the next one. They count as one reading, with their average.
+
+**Unusual values:** if a number looks like a typing mistake or the wrong unit, or the time is in the future, Health-y asks **Is this right?** before saving. You can always save anyway.
+
+**Correcting:** tap a reading to change it, or delete it with the bin.
+
+### Food
+
+With **+ > Food** you note what you ate or drank. The **Meal** (breakfast, lunch, dinner, snack or drink) follows the time of day; pick another if it's wrong. Under **What** you write it in your own words, or pick something you entered recently with the arrow. You can also leave it empty.
+
+If you count **carbohydrates**, switch on **Note carbohydrates** in **Settings > Units**. Each meal then has a field for the grams, and Today shows them on the right.
+
+A meal can also be a step of a round: in **Rounds**, tap **Add** and then **Food**. If the next moment has a delay, such as 2 hours after the meal, it counts from the time you really ate.
+
+## Graphs
+
+In **Readings**, each card shows the last days in small: 7 at first, a month for weight. On **Blood pressure**, the pulse is the line above the bars. Tap a card for the big graph. Under it are the averages and all readings of the time shown.
+
+- **Time:** 1 week, 1, 3, 6 or 9 months, 1 year, or **All**. The arrows go back in time and forward again. A short time shows every reading; a longer one shows averages, one point per day, per week, or per 4 weeks when it covers several years.
+- **With your fingers:** pull two fingers apart to see less time in more detail, or together to see more. Swipe left or right to go through the dates.
+- **Details:** tap a point. Or hold your finger on the graph and slide it along.
+- **Blood pressure** has one graph for each of the two numbers, on the colors of its levels, and one for the pulse. A tap marks the same reading in all of them.
+- **Blood sugar** has two graphs, with a button for each. **Day by day** follows the time; for averages, a bar shows the lowest to the highest value. **By time of day** puts all days over each other from 0:00 to 24:00, one point per reading (or per hour, with its average, when there are very many), so you see at which hours your values are high or low. Below the graph, **Last 14 readings** shows the average of your 14 newest values, and of the morning ones (before 12:00) and later ones among them, whatever time the graph shows.
+- **Food** is under the blood sugar graph when it shows a week or less, day by day: as dots, and as cutlery once you zoom in to 3 days. Tap one to see what you ate and how your blood sugar changed: the last value before, up to 3 hours, and the one closest to 2 hours after.
+- **Weight** shows your target, **temperature** the line for fever (38 °C). Each weight and temperature shows the difference to the one before, e.g. ↓ 0.4, also on **Today**.
+- **Turn the phone sideways** and the graph fills the screen.
+
+In **Settings > Graphs** you set the time for every kind of reading: once for the small graph on the card, once for the large one when you open it. Changes on the graph itself last only until you leave the page.
+
+## Medication and rounds
+
+A **round** is what you take and measure together at one time of the day, such as Morning, always in the same order.
+
+### Setting it up
+
+1. In **Rounds**, tap **Morning, Noon, Evening** to start with the usual three, or **+** for your own.
+2. In **Meds**, tap **+** and enter the name, strength and form. With **Add to a round** you choose the round, the moment (such as **First thing** or **Before the meal**) and the quantity. Add it to as many rounds as you need.
+3. Choose the **Days**: every day of the round, certain weekdays, or every few days, for example every 2 days from a date. If they aren't the same in each round, tick **Different days for each round**.
+4. Back in **Rounds**, tap a round to put everything in order and to add what you measure with **Add**. Medicines can be added there too.
+
+| In a round | What it does |
+| --- | --- |
+| Time | When it starts. **Another time at the weekend** sets a second time for Saturday and Sunday |
+| Weekdays | The days the round takes place |
+| Reminder | See below |
+| Order | Drag ≡ to move something, also to another moment. Held at the edge of the screen, the page scrolls along. Tap it to change its quantity and days: every day, certain weekdays, or every few days. For blood sugar, you also set **When** it is, such as fasting; at first, that follows the moment |
+| Moments | Optional: a new round simply lists what you add. **Add moment** splits it up. The usual three rounds start with **First thing**, **Before the meal**, **During the meal** and **After the meal**. With ⋮ you rename, move or remove one; what was in a removed one goes to the moment before, from the first one, to **No moment**. That's always at the top, for things that belong to no moment; without any other, the round is a simple list. **Add moment** takes a name of your own, or one from the list |
+| Reminder of a moment | Together with the moment before, or some time after it's done, e.g. 2 hours after the meal. The wait then stands behind its name, such as **(+2 h)** |
+
+Something with a time of its own is simply a round with one thing in it.
+
+Changes to a round count from today on, even when its time has passed: what you add shows in **Today** at once. Past days keep what was planned then.
+
+### Medicines
+
+- **Meds** has three groups: **Active** is what's in a round, **On demand** what isn't in any (with a **Take** button), and **Inactive** what's paused or ended.
+- **Not taking it for now** pauses a medicine: it keeps its rounds and quantities, but isn't planned and doesn't remind you, from today on. Take the tick away to go on. Its last day, if it has one, stays the same.
+- An extra dose of a medicine that's in a round is noted with **+** in **Today**.
+- To note a medicine taken outside a round, tap **+** in **Today**, then **Medication**. Pick what you've taken, and **Add medicine** for another one; the quantity, time and a note can be changed. The list has the same groups as **Meds**, with those on demand first and paused or ended ones last; noting a dose doesn't make them active again.
+- **Stock** is what's left. It goes down with each dose. Health-y tells you once when less than a week's worth is left. Leave it empty if you don't want to count.
+- **Start date** and **For … days** are for something taken for a limited time. If it isn't taken every day, the number counts the takes instead. If it's in several rounds a day, **On the first day** sets how many you still take that day (always the last ones), and **Count** whether the number means days or takes: 6 takes, twice a day from this evening, end with a morning. The end is shown below. Without a number there's no end; **Stop after today** ends it. After its last day, a medicine moves to **Inactive** and keeps its past.
+- Deleting a medicine also removes it from all past days.
+
+### Going through the day
+
+**Today** shows the rounds of the day. The next thing to do is marked "next". Everything that's late is highlighted. Tap a line to take or enter it. A page opens to confirm it, and then you're back in Today. The time saved is always the moment you confirm, not the planned one, unless you pick another. A blood sugar reading entered from a round already knows whether it's fasting, before or after the meal, as set in the round.
+
+Medicines of the same moment of a round are confirmed together. Untick what you haven't taken: it stays open. Tap a quantity to change it just this once, and add a note if you like. **Skip** leaves something out, and **Later** puts the reminder off; Today then shows when it comes back.
+
+What's done shows its value or a check mark. A reading you add with **+** or import ticks off the same measurement of a round if it was made within 3 hours of its planned time, the closest one first. All others are listed below, under **Also measured**. The same goes for food: a lunch you add with **+** ticks off the planned lunch. Once something is done, tap its line for **Change the time** and **Undo**. A day with skipped things counts as in order.
+
+The circles at the top are the days. Scroll them as far back or ahead as you like, or tap the month (or hold a day) to pick a date. **Today** beside the month brings you back. On past days, the ring shows how much of the plan was done; if something was missed, the day is filled in red (what you skipped on purpose doesn't count); tap a day to look at it or to fill in what's missing. Days to come show what will be on, and can only be looked at.
+
+### Reminders
+
+| Reminder | What it does |
+| --- | --- |
+| No reminder | The round only shows in Today |
+| Normal | One notification |
+| Insistent | Comes back every 5 minutes until you answer, for up to an hour (start setting). Each time it's a new notification, so a watch vibrates again too |
+| Alarm | Like Insistent, but rings like an alarm clock and fills the screen, also of a locked phone |
+
+The reminder shows when its step is due: for a moment with a delay, that's its own time, not that of the round. Answer with **Confirm** (ticks off all medicines listed, taken now), **Later** (comes back in 30 minutes; you can change that in **Settings > Reminders**) or **Skip**. If there are only measurements, **Enter** opens the page for the value. Tap the notification to open Today.
+
+In **Settings > Reminders** you change these times, pick sounds, and try each kind out. A test comes after a 10-second countdown, time enough to lock the phone. If Android holds something back, for example notifications, the page says so: tap the line to allow it. On a locked phone, names are hidden unless you switch **Hide names on the lock screen** off. While you're using the phone, an alarm shows as a ringing notification at the top; switch **Alarms always on the whole screen** on to have it fill the screen then too. Android asks to allow Health-y to display over other apps for that. If the switch there is grey, first open Android's page about the app (hold the Health-y icon, then **App info**) and pick **Allow restricted settings** in the menu with the three dots.
+
+Reminders continue by themselves after a restart, an app update or a change of time zone.
+
+## Looking back
+
+The **Readings** tab shows the latest value of each kind. Tap one to see all its readings, newest first, and add one with **+**.
+
+## Several people
+
+Add people in **Settings > People**. Each person has a name, a color, their own readings and their own target ranges. **Usual place for blood pressure** is filled in for each new reading. So is **Blood sugar usually measured with**. As soon as there are two, a button with the person's name appears at the top: tap it to switch. When you change a reading, you can also move it to the right person.
+
+Deleting a person also deletes all their readings and medication.
+
+## Target ranges
+
+In **Settings > People**, tap a person and enter the limits you were given, for example by your doctor: for upper and lower blood pressure, for blood sugar, and for blood sugar after a meal. An empty field means no limit.
+
+- **Blood sugar** is compared only with your own limits. **In range** appears only when both limits are set. The range after a meal is used for readings marked "after a meal"; if it's empty, the general one counts. The limits themselves still count as in range.
+- **Blood pressure** has three limits for each of the two numbers, which give four levels: **Low** up to and including its limit (≤), **Elevated** and **High** above theirs (>), and **Normal** in between. You can fill in only some of them. Where you leave **Elevated** or **High** empty, the European limits for measuring at home count, shown in grey in the field: elevated from 120/70, high from 135/85. There are none for low values. The worse of the two numbers counts.
+- **Weight** can have a target; the Readings tab shows how far away it is.
+- **Temperature** isn't judged.
+
+## Settings
+
+| Setting | What it does |
+| --- | --- |
+| Display | Theme (light, dark, black), colors from the wallpaper or an accent color of your choice (ready-made, or any with **Custom…**), language, date format, orientation |
+| People | People and their target ranges |
+| Units | mg/dL or mmol/L, °C or °F, kg or lb. You can switch at any time; readings are converted. Here you also switch on carbohydrates for food |
+| Graphs | For every kind of reading, the time the card in Readings shows and the time the large graph opens with, and which blood sugar graph comes first |
+| Reminders | How reminders repeat, what they show, and a test |
+| Backups | See below |
+| Export | The doctor's report (PDF), or all data as a file for other programs. See below |
+| Import & delete | Takes over readings from an Excel file, or deletes them all. See below |
+| Updates & about | Update check, notifications, tour, this manual, About |
+
+### Export
+
+**Settings > Export** makes a file to save or to share. First choose the **Format**: the doctor's report as a PDF, or all data for other programs. Then choose the person, the **Period** and the **Language**, and tap **Save**, which asks where to put the file, or **Share**, which hands it to another app, such as mail.
+
+The language can be that of whoever gets the file, such as your doctor: it doesn't change that of the app. What you typed yourself, such as the names of medicines, stays as it is. Your notes are only in the file if you tick **Include my notes**, and food only with **Include food**. The app remembers these choices.
+
+#### Doctor's report (PDF)
+
+The report is about one person. For each kind of reading measured in the period it shows:
+
+- the averages, and the lowest and highest value; for blood pressure also of the morning and after noon, for blood sugar also of each moment, such as fasting
+- how many readings are low, in range, elevated or high, and the limits they're compared with
+- the graphs; blood sugar also by time of day
+
+If you include it, what you ate follows, day by day. At the end comes the medication: what's taken, when and how much, and how many of the planned doses were taken in that time.
+
+#### All data
+
+The other formats hold readings, medicines, rounds, doses, and the people with their target ranges, of one person or of **Everyone**. The period is for readings and doses:
+
+| Format | What you get |
+| --- | --- |
+| Excel, LibreOffice | One file with a sheet for each kind of data. Dates, times and numbers are real ones, so you can sort and calculate |
+| CSV | A zip with a file for each kind of data, with commas and a decimal point |
+| JSON | One file with everything, for programmers; the names in it are the same in every language |
+
+Values are in the units set in the app.
+
+The files aren't encrypted: anyone who gets one can read it. They also can't be restored; for that, make a backup.
+
+### Import from Excel
+
+**Settings > Import & delete** takes over what you've measured so far from an Excel file (.xlsx) with one row per date and time.
+
+1. Tap **Choose a file**. With several people, first choose whose values they are.
+2. Check the **Columns**. They're recognized by their titles; change what's wrong. Calculated columns, such as averages, aren't needed. A **Note** goes to every reading of its row.
+3. For blood sugar, you can choose what to note for the values before and after noon, such as **Fasting**. Otherwise nothing is noted. You can also choose what they were measured with.
+4. **Found** shows how many values of each kind there are, from when to when, and the lowest and highest. Values that can't be right are left out: tap the red line to see in which rows they are. Rows without a time count as 12:00 and are named too.
+5. Tap **Import**. Only now are the readings saved.
+
+You can import the same file again at any time: what's already in the app at the same minute is skipped. So you can correct a value that was left out in Excel and import again.
+
+Units are recognized by the size of the values (mg/dL or mmol/L, °C or °F). The weight is taken in the unit set in the app.
+
+### Delete all readings
+
+On the same page, **Delete all** removes every reading of one person: blood pressure, blood sugar, temperature and weight. To be sure, you have to type **yes**. Only a backup brings them back. Rounds and medicines stay; planned measurements show as open again.
+
+## Backups and restore
+
+Each backup is one file with all people, readings, medication and settings.
+
+### Encryption
+
+Backups are encrypted from the start, so choose a password first: **Settings > Backups > Set backup password** (at least 8 characters). **No backup is made until you have.**
+
+**Write the password down somewhere safe.** Without it, nobody can open your backups, not even you. If you change it, older backups keep the password they were made with.
+
+You can switch off **Encrypt backups**. Then anyone who gets a backup file can read your health data.
+
+### Destinations
+
+Add as many as you like with **Add destination**.
+
+| Type | What you enter |
+| --- | --- |
+| Folder on this phone | Pick a folder (phone, SD card, or a folder another app syncs, e.g. Syncthing) |
+| Nextcloud / WebDAV | Server address, user name, an app password (Nextcloud: Settings > Security), optional path (e.g. `/backups/Health-y`) |
+| Network share (SMB) | Server name or IP, share, optional path, user name, password, optional domain |
+| SFTP server | Server, port (22), optional path, user name, password. The server's fingerprint is trusted the first time and checked afterwards |
+
+**Test connection** checks a destination. Its password is stored encrypted on the phone and is not part of the backup.
+
+### When backups run
+
+- **Daily backup** at a time you pick (default 03:00).
+- **Back up after changes**, a few minutes after you change something.
+- **Back up now** at any time, to the destinations that take daily backups (to every active one if none does).
+
+Older backups are deleted: by default, the newest 10 daily ones and the newest 5 after changes are kept in each destination.
+
+In a destination you choose which automatic backups go there. For network destinations you also choose the **Connection**: mobile data even when roaming, mobile data but not when roaming (default), or Wi-Fi only. If the connection isn't allowed, the backup waits and runs by itself later.
+
+After every backup, the app fetches the file back and compares it with your data. If everything matches, the destination shows "checked ✓". If not, it says what is wrong.
+
+### Restoring
+
+**Restore** lists the backups in a destination, or lets you pick **A file…**. For an encrypted backup, the app uses your current password, or asks for the one it was made with. The backup is checked first; then all people, readings, medication and settings are replaced by it. Your destinations stay as they are.
+
+## Tips
+
+- **Moving to a new phone:** install Health-y, restore the latest backup with **A file…** and your backup password, then add your destinations again.
+- **After a crash:** the next time Health-y starts, it shows what went wrong. Tap **Copy** and send the details along. Nothing is sent by itself.
