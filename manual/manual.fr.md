@@ -1,0 +1,255 @@
+# Mode d'emploi de Health-y
+
+Health-y est un carnet pour votre santé : tension artérielle, glycémie, température, poids et médicaments avec rappels, pour une ou plusieurs personnes. Tout reste sur votre téléphone et dans les emplacements de sauvegarde que vous choisissez.
+
+Health-y n'est pas un dispositif médical et ne donne pas de conseils médicaux. L'application compare seulement vos chiffres à des limites. Parlez de vos valeurs à votre médecin et, en cas d'urgence, appelez le 112.
+
+Autres langues : [English](manual.en.md) · [Deutsch](manual.de.md) · [Lëtzebuergesch](manual.lb.md) · [Italiano](manual.it.md)
+
+## Pour commencer
+
+### Installation et mises à jour
+
+Health-y n'est pas sur le Play Store. Installez l'APK de la dernière version depuis la [page des versions](https://github.com/yank555-lu/health-y-releases/releases/latest). Android demande une fois si les applications de cette source peuvent être installées.
+
+Ensuite, l'application se met à jour elle-même. Elle cherche une nouvelle version à l'ouverture et une fois par jour, et affiche une notification par version. Touchez-la pour ouvrir **Paramètres > Mises à jour et infos**, où vous la téléchargez et l'installez. Vous pouvez aussi y vérifier vous-même ou désactiver la recherche quotidienne.
+
+### Premier démarrage
+
+Une courte visite guidée (7 pages) explique l'essentiel. Une page montre ce qu'Android doit autoriser pour les rappels, comme les notifications et les alarmes en plein écran : touchez chaque ligne qui n'est pas encore autorisée. Vous la retrouvez à tout moment dans **Paramètres > Mises à jour et infos**.
+
+### Les cinq onglets
+
+| Onglet | À quoi il sert |
+| --- | --- |
+| Aujourd'hui | Cocher les tournées du jour, saisir une nouvelle mesure et voir celles du jour |
+| Mesures | La dernière valeur de chaque type et toutes les précédentes |
+| Tournées | Ce que vous faites ensemble à une heure de la journée, dans l'ordre |
+| Médics | Vos médicaments, avec quantité, tournées et jours |
+| Paramètres | Affichage, personnes, unités, rappels, sauvegardes, mises à jour |
+
+## Saisir des mesures
+
+Dans **Aujourd'hui**, touchez **+** et choisissez ce que vous avez mesuré. Les chiffres partent de votre dernière valeur : faites-les défiler, ou touchez-en un pour le saisir. La date et l'heure enregistrées sont celles du moment où vous touchez **Enregistrer**. Si la mesure est plus ancienne, touchez-les pour en choisir d'autres. **Maintenant** revient à l'heure actuelle. La note est facultative.
+
+| Type | Ce que vous pouvez ajouter |
+| --- | --- |
+| Tension artérielle | Valeur haute et basse, pouls, quel bras ou poignet |
+| Glycémie | Moment : à jeun, avant ou après un repas, au coucher. Mesurée avec : doigt, CGM (un capteur) ou laboratoire ; réglez l'habituel dans **Paramètres > Personnes** |
+| Température | Endroit de la mesure |
+| Poids | |
+
+**Plusieurs mesures de tension à la suite :** touchez **Mesuré à nouveau** et saisissez la suivante. Elles comptent comme une seule mesure, avec leur moyenne.
+
+**Valeurs inhabituelles :** si un chiffre ressemble à une faute de frappe ou à la mauvaise unité, ou si l'heure est dans le futur, Health-y demande **Est-ce correct ?** avant d'enregistrer. Vous pouvez toujours enregistrer quand même.
+
+**Corriger :** touchez une mesure pour la modifier, ou supprimez-la avec la corbeille.
+
+### Alimentation
+
+Avec **+ > Alimentation**, vous notez ce que vous avez mangé ou bu. Le **Repas** (petit-déjeuner, déjeuner, dîner, collation ou boisson) suit l'heure ; choisissez-en un autre s'il ne convient pas. Sous **Quoi**, écrivez-le avec vos propres mots, ou choisissez avec la flèche une saisie récente. Vous pouvez aussi laisser ce champ vide.
+
+Si vous comptez les **glucides**, activez **Noter les glucides** dans **Paramètres > Unités**. Chaque repas a alors un champ pour les grammes, et Aujourd'hui les affiche à droite.
+
+Un repas peut aussi être une étape d'une tournée : dans **Tournées**, touchez **Ajouter**, puis **Alimentation**. Si le moment suivant a un délai, par exemple 2 heures après le repas, il compte à partir de l'heure où vous avez vraiment mangé.
+
+## Graphiques
+
+Dans **Mesures**, chaque carte montre les derniers jours en petit : 7 au départ, un mois pour le poids. Pour la **tension**, la ligne au-dessus des barres est le pouls. Touchez une carte pour ouvrir le grand graphique. En dessous se trouvent les moyennes et toutes les mesures de la période affichée.
+
+- **Période :** 1 semaine, 1, 3, 6 ou 9 mois, 1 an, ou **Tout**. Les flèches permettent de remonter dans le temps et de revenir. Une courte période montre chaque mesure ; une plus longue montre des moyennes, un point par jour, par semaine, ou par 4 semaines quand elle couvre plusieurs années.
+- **Avec les doigts :** écartez deux doigts pour voir moins de temps avec plus de détails, rapprochez-les pour en voir plus. Balayez vers la gauche ou la droite pour parcourir les dates.
+- **Détails :** touchez un point. Ou gardez le doigt sur le graphique et faites-le glisser.
+- **La tension** a un graphique pour chacune des deux valeurs, sur les couleurs de ses niveaux, et un pour le pouls. Un toucher marque la même mesure dans tous.
+- **La glycémie** a deux graphiques, avec un bouton pour chacun. **Jour par jour** suit le temps ; pour les moyennes, un trait va de la valeur la plus basse à la plus haute. **Par heure** superpose tous les jours de 0:00 à 24:00, un point par mesure (ou par heure, avec la moyenne, quand il y en a beaucoup) : vous voyez à quelles heures vos valeurs sont hautes ou basses. Sous le graphique, **14 dernières mesures** montre la moyenne de vos 14 valeurs les plus récentes, et celles du matin (avant 12:00) et du reste de la journée parmi elles, quelle que soit la période affichée.
+- **Les repas** figurent sous le graphique de la glycémie quand il montre une semaine ou moins, jour par jour : sous forme de points, et de couverts dès que vous zoomez sur 3 jours. Touchez-en un pour voir ce que vous avez mangé et comment votre glycémie a changé : la dernière valeur avant, jusqu'à 3 heures, et la plus proche de 2 heures après.
+- **Le poids** montre votre objectif, **la température** la ligne de la fièvre (38 °C). Chaque poids et chaque température indique la différence avec la mesure précédente, p. ex. ↓ 0,4, aussi sous **Aujourd'hui**.
+- **Tournez le téléphone sur le côté** et le graphique remplit l'écran.
+
+Dans **Paramètres > Graphiques**, vous réglez la période pour chaque type de mesure : une fois pour le petit graphique sur la carte, une fois pour le grand à l'ouverture. Les changements faits sur le graphique ne durent que jusqu'à ce que vous quittiez la page.
+
+## Médicaments et tournées
+
+Une **tournée**, c'est ce que vous prenez et mesurez ensemble à un moment de la journée, par exemple Matin, toujours dans le même ordre.
+
+### Mise en place
+
+1. Dans **Tournées**, touchez **Matin, Midi, Soir** pour commencer avec les trois habituelles, ou **+** pour la vôtre.
+2. Dans **Médics**, touchez **+** et saisissez le nom, le dosage et la forme. Avec **Ajouter à une tournée**, choisissez la tournée, le moment (par exemple **Tout d'abord** ou **Avant le repas**) et la quantité. Ajoutez-le à autant de tournées qu'il faut.
+3. Choisissez les **Jours** : tous les jours de la tournée, certains jours de la semaine ou tous les quelques jours, par exemple tous les 2 jours à partir d'une date. S'ils ne sont pas les mêmes dans chaque tournée, cochez **Des jours différents pour chaque tournée**.
+4. De retour dans **Tournées**, touchez une tournée pour tout mettre dans l'ordre et y ajouter ce que vous mesurez avec **Ajouter**. Les médicaments peuvent aussi s'ajouter là.
+
+| Dans une tournée | Ce que ça fait |
+| --- | --- |
+| Heure | Quand elle commence. **Une autre heure le week-end** en fixe une seconde pour samedi et dimanche |
+| Jours de la semaine | Les jours où la tournée a lieu |
+| Rappel | Voir plus bas |
+| Ordre | Faites glisser ≡ pour déplacer un élément, aussi vers un autre moment. Tenu au bord de l'écran, il fait défiler la page. Touchez-le pour changer la quantité et les jours : tous les jours, certains jours de la semaine ou tous les quelques jours. Pour la glycémie, vous réglez aussi le **moment**, par exemple à jeun ; au départ, il suit le moment de la tournée |
+| Moments | Facultatifs : une nouvelle tournée liste simplement ce que vous ajoutez. **Ajouter un moment** la divise. Les trois tournées habituelles commencent avec **Tout d'abord**, **Avant le repas**, **Pendant le repas** et **Après le repas**. Avec ⋮, vous en renommez, déplacez ou retirez un ; ce qu'il contenait passe au moment précédent, du premier, à **Sans moment**. Celui-ci est toujours en haut, pour ce qui n'appartient à aucun moment ; sans autre moment, la tournée est une simple liste. **Ajouter un moment** accepte un nom à vous ou un de la liste |
+| Rappel d'un moment | Avec le moment précédent, ou un certain temps après qu'il est fait, p. ex. 2 heures après le repas. Le délai s'affiche alors derrière son nom, par exemple **(+2 h)** |
+
+Un élément qui a sa propre heure est simplement une tournée avec un seul élément.
+
+Les modifications d'une tournée comptent à partir d'aujourd'hui, même si son heure est passée : ce que vous ajoutez apparaît tout de suite dans **Aujourd'hui**. Les jours passés gardent ce qui était prévu.
+
+### Médicaments
+
+- **Médics** a trois groupes : **Actifs**, ce qui est dans une tournée ; **Au besoin**, ce qui n'est dans aucune (avec un bouton **Prendre**) ; **Inactifs**, ce qui est en pause ou terminé.
+- **Je ne le prends pas en ce moment** met un médicament en pause : il garde ses tournées et ses quantités, mais à partir d'aujourd'hui il n'est plus prévu et ne vous rappelle rien. Décochez pour reprendre. Un éventuel dernier jour ne change pas.
+- Une prise en plus d'un médicament d'une tournée se note avec **+** dans **Aujourd'hui**.
+- Pour noter un médicament pris hors tournée, touchez **+** dans **Aujourd'hui**, puis **Médicaments**. Choisissez ce que vous avez pris, puis **Ajouter un médicament** pour un autre ; la quantité, l'heure et une note peuvent être modifiées. La liste a les mêmes groupes que **Médics**, avec ceux pris au besoin en premier et ceux en pause ou terminés à la fin ; noter une prise ne les rend pas actifs.
+- **Stock** est ce qu'il reste. Il baisse à chaque prise. Health-y prévient une fois quand il reste moins d'une semaine. Laissez le champ vide si vous ne voulez pas compter.
+- **Date de début** et **Pendant … jours** servent à un traitement limité dans le temps. S'il n'est pas pris tous les jours, le nombre compte les prises. S'il est dans plusieurs tournées par jour, **Le premier jour** indique combien de prises il reste ce jour-là (toujours les dernières), et **Compter** si le nombre désigne des jours ou des prises : 6 prises, deux fois par jour à partir de ce soir, se terminent un matin. La fin est affichée en dessous. Sans nombre, il n'y a pas de fin ; **Arrêter après aujourd'hui** y met fin. Après son dernier jour, un médicament passe sous **Inactifs** et garde son passé.
+- Supprimer un médicament le retire aussi de tous les jours passés.
+
+### Au fil de la journée
+
+**Aujourd'hui** montre les tournées du jour. La prochaine chose à faire porte la mention « suivant ». Tout ce qui est en retard est mis en évidence. Touchez une ligne pour la prendre ou la saisir. Une page s'ouvre pour confirmer, puis vous revenez à Aujourd'hui. L'heure enregistrée est toujours celle où vous confirmez, pas l'heure prévue, sauf si vous en choisissez une autre. Une glycémie saisie depuis une tournée sait déjà si elle est à jeun, avant ou après le repas, comme réglé dans la tournée.
+
+Les médicaments d'un même moment de la tournée se confirment ensemble. Décochez ce que vous n'avez pas pris : cela reste ouvert. Touchez une quantité pour la changer juste pour cette fois, et ajoutez une note si vous voulez. **Passer** laisse un élément de côté, **Plus tard** reporte le rappel ; Aujourd'hui montre alors quand il revient.
+
+Ce qui est fait affiche sa valeur ou une coche. Une mesure ajoutée avec **+** ou importée coche la même mesure d'une tournée si elle a été faite à moins de 3 heures de l'heure prévue, la plus proche d'abord. Toutes les autres figurent en dessous, sous **Mesuré aussi**. Il en va de même pour l'alimentation : un déjeuner ajouté avec **+** coche le déjeuner prévu. Une fois que c'est fait, touchez la ligne pour **Changer l'heure** et **Annuler cette saisie**. Un jour avec des éléments passés compte comme en ordre.
+
+Les cercles en haut sont les jours. Faites-les défiler aussi loin que vous voulez, en arrière ou en avant, ou touchez le mois (ou maintenez un jour appuyé) pour choisir une date. **Aujourd'hui**, à côté du mois, vous ramène. Pour les jours passés, l'anneau montre quelle part du plan a été faite ; s'il manque quelque chose, le jour est rempli en rouge (ce que vous avez passé exprès ne compte pas) ; touchez un jour pour le voir ou pour compléter ce qui manque. Les jours à venir montrent ce qui est prévu, à titre d'aperçu seulement.
+
+### Rappels
+
+| Rappel | Ce qu'il fait |
+| --- | --- |
+| Pas de rappel | La tournée apparaît seulement dans Aujourd'hui |
+| Normal | Une notification |
+| Insistant | Revient toutes les 5 minutes jusqu'à votre réponse, pendant une heure au plus (réglage de départ). C'est chaque fois une nouvelle notification : une montre vibre donc aussi à nouveau |
+| Alarme | Comme Insistant, mais sonne comme un réveil et remplit l'écran, même si le téléphone est verrouillé |
+
+Le rappel indique l'heure de son étape : pour un moment avec un délai, c'est sa propre heure, pas celle de la tournée. Répondez avec **Confirmer** (coche tous les médicaments de la liste, pris maintenant), **Plus tard** (revient dans 30 minutes ; modifiable dans **Paramètres > Rappels**) ou **Passer**. S'il n'y a que des mesures, **Saisir** ouvre la page pour la valeur. Touchez la notification pour ouvrir Aujourd'hui.
+
+Dans **Paramètres > Rappels**, vous changez ces durées, choisissez les sons et essayez chaque type. Un essai arrive après un compte à rebours de 10 secondes, le temps de verrouiller le téléphone. Si Android bloque quelque chose, par exemple les notifications, la page le dit : touchez la ligne pour l'autoriser. Sur un téléphone verrouillé, les noms sont masqués, sauf si vous désactivez **Masquer les noms sur l'écran verrouillé**. Pendant que vous utilisez le téléphone, une alarme apparaît comme une notification qui sonne en haut de l'écran ; activez **Alarmes toujours en plein écran** pour qu'elle remplisse l'écran là aussi. Android demande pour cela d'autoriser Health-y à s'afficher par-dessus les autres applis. Si l'interrupteur y est grisé, ouvrez d'abord la page d'Android sur l'app (maintenez l'icône de Health-y, puis **Infos sur l'appli**) et choisissez **Autoriser les paramètres restreints** dans le menu à trois points.
+
+Les rappels continuent tout seuls après un redémarrage, une mise à jour de l'application ou un changement de fuseau horaire.
+
+## Revoir ses mesures
+
+L'onglet **Mesures** montre la dernière valeur de chaque type. Touchez-en une pour voir toutes ses mesures, les plus récentes d'abord, et ajoutez-en une avec **+**.
+
+## Plusieurs personnes
+
+Ajoutez des personnes dans **Paramètres > Personnes**. Chacune a un nom, une couleur, ses propres mesures et ses propres plages cibles. L'**Endroit habituel pour la tension** est prérempli pour chaque nouvelle mesure. **Glycémie habituellement mesurée avec** l'est aussi. Dès qu'il y en a deux, un bouton avec le nom de la personne apparaît en haut : touchez-le pour changer. En modifiant une mesure, vous pouvez aussi l'attribuer à la bonne personne.
+
+Supprimer une personne supprime aussi toutes ses mesures et tous ses médicaments.
+
+## Plages cibles
+
+Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites qu'on vous a données, par exemple votre médecin : pour la tension haute et basse, pour la glycémie et pour la glycémie après un repas. Un champ vide signifie : pas de limite.
+
+- **La glycémie** n'est comparée qu'à vos propres limites. **Dans la cible** n'apparaît que si les deux limites sont définies. La plage après un repas sert aux mesures marquées « après un repas » ; si elle est vide, la plage générale compte. Les limites elles-mêmes sont encore dans la cible.
+- **La tension** a trois limites pour chacun des deux chiffres, ce qui donne quatre niveaux : **Bas** jusqu'à sa limite comprise (≤), **Élevé** et **Haut** au-dessus de la leur (>), et **Normal** entre les deux. Vous pouvez n'en remplir que certaines. Là où vous laissez **Élevé** ou **Haut** vide, ce sont les limites européennes pour les mesures à domicile qui comptent, affichées en gris dans le champ : élevée à partir de 120/70, haute à partir de 135/85. Il n'y en a pas pour les valeurs basses. Le moins bon des deux chiffres compte.
+- **Le poids** peut avoir un objectif ; l'onglet Mesures montre l'écart.
+- **La température** n'est pas évaluée.
+
+## Paramètres
+
+| Paramètre | Ce qu'il fait |
+| --- | --- |
+| Affichage | Thème (clair, sombre, noir), couleurs du fond d'écran ou couleur d'accentuation au choix (toute faite, ou n'importe laquelle avec **Personnalisée…**), langue, format de date, orientation |
+| Personnes | Les personnes et leurs plages cibles |
+| Unités | mg/dL ou mmol/L, °C ou °F, kg ou lb. Vous pouvez changer à tout moment ; les mesures sont converties. C'est aussi ici que vous activez les glucides pour l'alimentation |
+| Graphiques | Pour chaque type de mesure, la période de la carte dans Mesures et celle du grand graphique à l'ouverture, et le graphique de glycémie affiché en premier |
+| Rappels | Comment ils se répètent, ce qu'ils montrent, et un essai |
+| Sauvegardes | Voir plus bas |
+| Exporter | Le rapport pour le médecin (PDF), ou toutes les données dans un fichier pour d'autres programmes. Voir plus bas |
+| Importer et supprimer | Reprend des mesures d'un fichier Excel, ou les supprime toutes. Voir plus bas |
+| Mises à jour et infos | Recherche de mises à jour, notifications, visite guidée, ce mode d'emploi, À propos |
+
+### Exporter
+
+**Paramètres > Exporter** crée un fichier à enregistrer ou à partager. Choisissez d'abord le **Format** : le rapport pour le médecin en PDF, ou toutes les données pour d'autres programmes. Choisissez ensuite la personne, la **Période** et la **Langue**, puis touchez **Enregistrer**, qui demande où mettre le fichier, ou **Partager**, qui le donne à une autre app, par exemple le courrier.
+
+La langue peut être celle de la personne qui reçoit le fichier, comme votre médecin : elle ne change pas celle de l'app. Ce que vous avez écrit vous-même, comme les noms des médicaments, reste tel quel. Vos notes ne figurent dans le fichier que si vous cochez **Inclure mes notes**, et l'alimentation que si vous cochez **Inclure l'alimentation**. L'app retient ces choix.
+
+#### Rapport pour le médecin (PDF)
+
+Le rapport concerne une seule personne. Pour chaque type de mesure de la période, il montre :
+
+- les moyennes, ainsi que la valeur la plus basse et la plus haute ; pour la tension aussi celles du matin et de l'après-midi, pour la glycémie aussi celles de chaque moment, par exemple à jeun
+- combien de mesures sont basses, dans la cible, élevées ou hautes, et les limites auxquelles elles sont comparées
+- les graphiques ; la glycémie aussi par heure de la journée
+
+Si vous l'incluez, ce que vous avez mangé suit, jour par jour. À la fin viennent les médicaments : lesquels, quand et combien, et combien des prises prévues ont été faites pendant cette période.
+
+#### Toutes les données
+
+Les autres formats contiennent les mesures, les médicaments, les tournées, les prises, et les personnes avec leurs plages cibles, pour une personne ou pour **Tout le monde**. La période vaut pour les mesures et les prises :
+
+| Format | Ce que vous obtenez |
+| --- | --- |
+| Excel, LibreOffice | Un fichier avec une feuille par type de données. Les dates, heures et nombres sont de vrais nombres : vous pouvez trier et calculer |
+| CSV | Un zip avec un fichier par type de données, avec virgules et point décimal |
+| JSON | Un seul fichier avec tout, pour les programmeurs ; les noms y sont les mêmes dans toutes les langues |
+
+Les valeurs sont dans les unités réglées dans l'app.
+
+Les fichiers ne sont pas chiffrés : toute personne qui en obtient un peut le lire. Ils ne peuvent pas non plus être restaurés ; pour cela, faites une sauvegarde.
+
+### Importer depuis Excel
+
+**Paramètres > Importer et supprimer** reprend ce que vous avez mesuré jusqu'ici d'un fichier Excel (.xlsx) avec une ligne par date et heure.
+
+1. Touchez **Choisir un fichier**. S'il y a plusieurs personnes, choisissez d'abord à qui sont les valeurs.
+2. Vérifiez les **Colonnes**. Elles sont reconnues à leurs titres ; corrigez ce qui ne va pas. Les colonnes calculées, comme les moyennes, ne sont pas nécessaires. Une **Note** est reprise pour chaque mesure de sa ligne.
+3. Pour la glycémie, vous pouvez choisir ce qui est noté pour les valeurs avant et après midi, par exemple **À jeun**. Sinon, rien n'est noté. Vous pouvez aussi choisir avec quoi elles ont été mesurées.
+4. **Trouvé** montre combien il y a de valeurs de chaque type, de quand à quand, et la plus basse et la plus haute. Les valeurs impossibles sont laissées de côté : touchez la ligne rouge pour voir dans quelles lignes elles se trouvent. Les lignes sans heure comptent comme 12:00 et sont aussi indiquées.
+5. Touchez **Importer**. C'est seulement là que les mesures sont enregistrées.
+
+Vous pouvez réimporter le même fichier à tout moment : ce qui est déjà dans l'app à la même minute est ignoré. Vous pouvez donc corriger dans Excel une valeur laissée de côté et réimporter.
+
+Les unités sont reconnues à la grandeur des valeurs (mg/dL ou mmol/L, °C ou °F). Le poids est pris dans l'unité réglée dans l'app.
+
+### Supprimer toutes les mesures
+
+Sur la même page, **Tout supprimer** enlève toutes les mesures d'une personne : tension, glycémie, température et poids. Par sécurité, il faut taper **oui**. Seule une sauvegarde les ramène. Les tournées et les médicaments restent ; les mesures prévues réapparaissent comme ouvertes.
+
+## Sauvegarder et restaurer
+
+Chaque sauvegarde est un seul fichier avec toutes les personnes, toutes les mesures, tous les médicaments et tous les réglages.
+
+### Chiffrement
+
+Les sauvegardes sont chiffrées dès le départ. Choisissez donc d'abord un mot de passe : **Paramètres > Sauvegardes > Définir le mot de passe** (au moins 8 caractères). **Aucune sauvegarde n'est faite avant.**
+
+**Notez ce mot de passe en lieu sûr.** Sans lui, personne ne peut ouvrir vos sauvegardes, pas même vous. Si vous le changez, les anciennes sauvegardes gardent le mot de passe avec lequel elles ont été faites.
+
+Vous pouvez désactiver **Chiffrer les sauvegardes**. Toute personne qui obtient un fichier de sauvegarde peut alors lire vos données de santé.
+
+### Destinations
+
+Ajoutez-en autant que vous voulez avec **Ajouter une destination**.
+
+| Type | Ce que vous saisissez |
+| --- | --- |
+| Dossier sur ce téléphone | Choisissez un dossier (téléphone, carte SD ou dossier synchronisé par une autre application, p. ex. Syncthing) |
+| Nextcloud / WebDAV | Adresse du serveur, nom d'utilisateur, un mot de passe d'application (Nextcloud : Paramètres > Sécurité), chemin facultatif (p. ex. `/backups/Health-y`) |
+| Partage réseau (SMB) | Nom ou IP du serveur, partage, chemin facultatif, nom d'utilisateur, mot de passe, domaine facultatif |
+| Serveur SFTP | Serveur, port (22), chemin facultatif, nom d'utilisateur, mot de passe. L'empreinte du serveur est acceptée la première fois, puis vérifiée |
+
+**Tester la connexion** vérifie une destination. Son mot de passe est stocké chiffré sur le téléphone et ne fait pas partie de la sauvegarde.
+
+### Quand les sauvegardes ont lieu
+
+- **Sauvegarde quotidienne** à l'heure de votre choix (03:00 par défaut).
+- **Sauvegarder après les modifications**, quelques minutes après une modification.
+- **Sauvegarder maintenant** à tout moment, vers les destinations des sauvegardes quotidiennes (vers toutes les destinations actives s'il n'y en a pas).
+
+Les anciennes sauvegardes sont supprimées : par défaut, chaque destination garde les 10 dernières quotidiennes et les 5 dernières après modifications.
+
+Dans une destination, vous choisissez quelles sauvegardes automatiques y vont. Pour les destinations en réseau, vous choisissez aussi la **Connexion** : données mobiles même en itinérance, données mobiles sauf en itinérance (par défaut) ou Wi-Fi uniquement. Si la connexion n'est pas autorisée, la sauvegarde attend et se fait toute seule plus tard.
+
+Après chaque sauvegarde, l'application récupère le fichier et le compare à vos données. Si tout correspond, la destination affiche « vérifié ✓ ». Sinon, elle indique ce qui ne va pas.
+
+### Restaurer
+
+**Restaurer** montre les sauvegardes d'une destination ou vous laisse choisir **Un fichier…**. Pour une sauvegarde chiffrée, l'application utilise votre mot de passe actuel ou demande celui avec lequel elle a été faite. La sauvegarde est d'abord vérifiée ; ensuite, elle remplace toutes les personnes, les mesures, les médicaments et les réglages. Vos destinations restent inchangées.
+
+## Astuces
+
+- **Changer de téléphone :** installez Health-y, restaurez la dernière sauvegarde avec **Un fichier…** et votre mot de passe de sauvegarde, puis ajoutez à nouveau vos destinations.
+- **Après un plantage :** au prochain démarrage, Health-y montre ce qui s'est passé. Touchez **Copier** et envoyez les détails. Rien n'est envoyé automatiquement.
