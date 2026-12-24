@@ -248,7 +248,7 @@ Du brauchst deinen eigenen Schlüssel von Garmin. Er ist kostenlos, und jede Per
 2. Kopiere ihn und füge ihn bei **Schlüssel** ein. Garmin zeigt ihn nur einmal.
 3. Trage bei **Schlüssel gültig bis** das Datum ein, das Garmin zeigt, und tippe auf **Speichern**.
 
-Der Schlüssel bleibt verschlüsselt auf diesem Handy. Er gilt höchstens ein Jahr. Health-y erinnert dich 14 Tage und 3 Tage, bevor er abläuft (7 und 3 Tage bei einem, der einen Monat gilt), und wenn Garmin ihn nicht mehr annimmt. Erstelle dann einen neuen und gib ihn mit dem Stift ein: Alles, was schon geladen ist, bleibt.
+Der Schlüssel bleibt verschlüsselt, auf diesem Handy und in verschlüsselten Sicherungen. Er gilt höchstens ein Jahr. Health-y erinnert dich 14 Tage und 3 Tage, bevor er abläuft (7 und 3 Tage bei einem, der einen Monat gilt), und wenn Garmin ihn nicht mehr annimmt. Erstelle dann einen neuen und gib ihn mit dem Stift ein: Alles, was schon geladen ist, bleibt.
 
 ### Was geladen wird
 
@@ -283,7 +283,7 @@ Bittet Garmin um eine Pause, wartet Health-y etwas länger als verlangt. Bis dah
 
 ## Sichern und wiederherstellen
 
-Jede Sicherung ist eine Datei mit allen Personen, Messwerten, Medikamenten und Einstellungen. Was von Garmin geladen wurde, ist auch dabei, dein Garmin-Schlüssel aber nicht: Gib ihn auf einem neuen Handy wieder ein.
+Jede Sicherung ist eine Datei mit allen Personen, Messwerten, Medikamenten und Einstellungen. Was von Garmin geladen wurde, ist auch dabei, ebenso deine Speicherorte. Verschlüsselte Sicherungen enthalten auch die Passwörter der Speicherorte und deinen Garmin-Schlüssel.
 
 ### Verschlüsselung
 
@@ -291,7 +291,7 @@ Sicherungen sind von Anfang an verschlüsselt, also lege zuerst ein Passwort fes
 
 **Schreib das Passwort an einem sicheren Ort auf.** Ohne es kann niemand deine Sicherungen öffnen, auch du nicht. Wenn du es änderst, behalten ältere Sicherungen das Passwort, mit dem sie gemacht wurden.
 
-Du kannst **Sicherungen verschlüsseln** ausschalten. Dann kann jeder, der eine Sicherungsdatei bekommt, deine Gesundheitsdaten lesen.
+Du kannst **Sicherungen verschlüsseln** ausschalten. Dann kann jeder, der eine Sicherungsdatei bekommt, deine Gesundheitsdaten lesen. Passwörter und der Garmin-Schlüssel sind in offenen Sicherungen nicht enthalten.
 
 ### Speicherorte
 
@@ -304,7 +304,7 @@ Füge mit **Speicherort hinzufügen** so viele hinzu, wie du möchtest.
 | Netzwerkfreigabe (SMB) | Servername oder IP, Freigabe, optionaler Pfad, Benutzername, Passwort, optionale Domäne |
 | SFTP-Server | Server, Port (22), optionaler Pfad, Benutzername, Passwort. Dem Fingerabdruck des Servers wird beim ersten Mal vertraut, danach wird er geprüft |
 
-**Verbindung testen** prüft einen Speicherort. Sein Passwort liegt verschlüsselt auf dem Handy und ist nicht in der Sicherung.
+**Verbindung testen** prüft einen Speicherort. Sein Passwort liegt verschlüsselt auf dem Handy und ist nur in verschlüsselten Sicherungen enthalten.
 
 ### Wann gesichert wird
 
@@ -322,9 +322,9 @@ Schlägt eine automatische Sicherung auch nach ein paar Versuchen fehl, sagt ein
 
 ### Wiederherstellen
 
-**Wiederherstellen** zeigt die Sicherungen eines Speicherorts, oder du wählst mit **Einer Datei…** selbst eine aus. Bei einer verschlüsselten Sicherung nimmt die App dein aktuelles Passwort oder fragt nach dem, mit dem sie gemacht wurde. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle Personen, Messwerte, Medikamente und Einstellungen. Deine Speicherorte bleiben, wie sie sind.
+**Wiederherstellen** zeigt die Sicherungen eines Speicherorts, oder du wählst mit **Einer Datei…** selbst eine aus. Bei einer verschlüsselten Sicherung nimmt die App dein aktuelles Passwort oder fragt nach dem, mit dem sie gemacht wurde. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle Personen, Messwerte, Medikamente und Einstellungen. Speicherorte und Garmin-Schlüssel, die es auf diesem Handy noch nicht gibt, kommen dazu; die anderen bleiben, wie sie sind. Ein neu dazugekommener Speicherort ist ausgeschaltet, damit nicht zwei Handys versehentlich an denselben Ort schreiben: Schalte ihn ein, wenn du ihn willst. Einen Ordner auf dem Handy musst du neu wählen, und ein Passwort, das nicht in der Sicherung war, eingeben: Tippe dafür auf den Speicherort.
 
 ## Tipps
 
-- **Umzug auf ein neues Handy:** Installiere Health-y, stelle die letzte Sicherung mit **Einer Datei…** und deinem Sicherungspasswort wieder her und füge dann deine Speicherorte neu hinzu.
+- **Umzug auf ein neues Handy:** Installiere Health-y, stelle die letzte Sicherung mit **Einer Datei…** und deinem Sicherungspasswort wieder her und schalte dann deine Speicherorte ein. Der Garmin-Schlüssel kommt auch mit.
 - **Nach einem Absturz:** Beim nächsten Start zeigt Health-y, was schiefging. Tippe auf **Kopieren** und schick die Angaben weiter. Von selbst wird nichts gesendet.
