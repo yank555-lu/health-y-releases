@@ -171,11 +171,20 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 | Unità | mg/dL o mmol/L, °C o °F, kg o lb. Puoi cambiare in qualsiasi momento; i valori vengono convertiti. Qui attivi anche i carboidrati per il cibo |
 | Grafici | Per ogni tipo di misurazione, il periodo della scheda in Misurazioni e quello con cui si apre il grafico grande, e quale grafico della glicemia viene per primo |
 | Promemoria | Come si ripetono, cosa mostrano, e una prova |
+| Blocco e widget | Chi può aprire l'app, e cosa mostra la schermata Home. Vedi sotto |
 | Backup | Vedi sotto |
 | Garmin | Riprende ciò che misurano il tuo orologio e la tua bilancia Garmin. Vedi sotto |
 | Esportare | Il rapporto per il medico (PDF), o tutti i dati in un file per altri programmi. Vedi sotto |
 | Importare ed eliminare | Riprende misurazioni da un file Excel, o le elimina tutte. Vedi sotto |
 | Aggiornamenti e info | Ricerca aggiornamenti, notifiche, visita guidata, questo manuale, Informazioni |
+
+### Blocco dell'app e widget
+
+Con **Blocca l'app**, Health-y si apre solo con il tuo dito, il tuo viso o il PIN del telefono, chiesti da Android. Quando esci dall'app, si blocca di nuovo dopo il tempo scelto, all'inizio 1 minuto. Ciò che stavi scrivendo è ancora lì dopo lo sblocco. Anche l'elenco delle app recenti non ne mostra l'immagine (prima di Android 13, allora non sono possibili nemmeno gli screenshot). Il telefono deve avere un proprio blocco schermo. I promemoria e i loro pulsanti continuano a funzionare senza sbloccare.
+
+Il **widget** sulla schermata Home esiste in tre stili: con un anello che mostra quanto è fatto oggi, come linea con tutti i giri del giorno, o con l'ora in grande sul tuo colore. Ognuno mostra il prossimo giro di oggi, il suo contenuto, ciò che è stato saltato per errore e ciò che viene dopo. Ingrandiscilo per vedere di più. Toccalo per aprire **Oggi**. Aggiungilo con **Aggiungi alla schermata Home** e lo stile che preferisci, o tenendo il dito sulla schermata Home. Con più persone, mostra di chi è il giro.
+
+Senza **Mostra il contenuto del giro**, il widget mostra solo l'ora, il giro e quanto resta. Attivando il blocco si disattiva anche questo; puoi riattivarlo.
 
 ### Esportare
 
@@ -306,6 +315,8 @@ I backup più vecchi vengono eliminati: in ogni destinazione restano, se non cam
 In una destinazione scegli quali backup automatici riceve. Per le destinazioni di rete scegli anche la **Connessione**: dati mobili anche in roaming, dati mobili ma non in roaming (predefinita) o solo Wi-Fi. Se la connessione non è permessa, il backup aspetta e parte da solo più tardi.
 
 Dopo ogni backup l'app riprende il file e lo confronta con i tuoi dati. Se tutto corrisponde, la destinazione mostra "verificato ✓". Altrimenti dice cosa non va.
+
+Se un backup automatico non riesce nemmeno dopo alcuni tentativi, una notifica dice dove e perché. Toccala per aprire i backup. Scompare quando tutto funziona di nuovo. Anche **Impostazioni** mostra cosa non è riuscito.
 
 ### Ripristinare
 
