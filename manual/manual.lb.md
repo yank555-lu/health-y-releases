@@ -74,7 +74,7 @@ Mat **Upassen** um Enn vun der Säit wiels de d'Kaarten aus: − hëlt eng ewech
 - **Bluttzocker** huet zwou Grafiken, mat engem Knäppchen fir all eenzel. **Dag fir Dag** geet der Zäit no; bei Duerchschnëtter weist e Stréch vum niddregsten bis zum héchste Wäert. **No Auerzäit** leet all d'Deeg iwwerteneen, vun 0:00 bis 24:00, ee Punkt pro Miesswäert (oder pro Stonn, mam Duerchschnëtt, wann et ganz vill sinn). Sou gesäis de, zu wéi engen Zäiten deng Wäerter héich oder niddreg sinn. Ënner der Grafik weist **Lescht 14 Miesswäerter** den Duerchschnëtt vun dengen 14 neiste Wäerter, an dovun deen vun de Wäerter vu moies (virun 12:00) a vum Rescht vum Dag, egal wéi eng Zäit d'Grafik weist.
 - **Iessen** steet ënner der Bluttzocker-Grafik, wann se eng Woch oder manner weist, Dag fir Dag: als Punkten, an als Besteck, wann's de op 3 Deeg eran zooms. Tipp drop, fir ze gesinn, wat's de giess hues a wéi däi Bluttzocker sech geännert huet: de leschte Wäert virdrun, bis zu 3 Stonnen, an deen, deen am nootsten un 2 Stonnen duerno ass.
 - **Gewiicht** weist däin Zil, **Temperatur** d'Linn fir Féiwer (38 °C). Bei all Gewiicht an all Temperatur steet den Ënnerscheed zum Wäert virdrun, z. B. ↓ 0.4, och ënner **Haut**.
-- **Vu Garmin** gëtt et ee Wäert pro Dag. **Schlof** ass ee Balken pro Nuecht mat der Zäit an all Phas (déif, liicht, REM, wakreg); drënner weisen zwou Reie Kachelen d'Duerchschnëtter, d'Zäit am Bett, de Score an d'Zäit vun all Phas. **Stress** huet d'Faarwe vu senge Stufen, a Kachele fir d'Zäit an all eenzelner. Bei Body Battery a Pulse Ox geet e Stréch bis zum niddregste Wäert vum Dag. Schrëtt, Stäck a Gedronk weisen d'Zil, dat bei Garmin agestallt ass. Op de Säite vu **Body Battery** a **Roupuls** weist eng zweet Grafik, wéi d'Body Battery oder de Puls am Laf vum Dag war. Tipp op en Dag, op der Grafik driwwer oder an der Lëscht, fir seng Kurv ze gesinn; bei enger méi laanger Zäit ass et den Duerchschnëtt vun deene Deeg. Tipp op d'Kurv fir de Wäert zu där Auerzäit.
+- **Vu Garmin** gëtt et ee Wäert pro Dag. **Schlof** ass ee Balken pro Nuecht mat der Zäit an all Phas (déif, liicht, REM, wakreg); drënner weisen zwou Reie Kachelen d'Duerchschnëtter, d'Zäit am Bett, de Score an d'Zäit vun all Phas. D'Linn iwwer de Balken ass däin Zil fir all Nuecht; d'Zäit, wou's de wakreg waars, ganz uewen, zielt net dozou. **Stress** huet d'Faarwe vu senge Stufen, a Kachele fir d'Zäit an all eenzelner. Bei Body Battery a Pulse Ox geet e Stréch bis zum niddregste Wäert vum Dag. Schrëtt, Stäck a Gedronk weisen d'Zil, dat bei Garmin agestallt ass. Op de Säite vu **Body Battery** a **Roupuls** weist eng zweet Grafik, wéi d'Body Battery oder de Puls am Laf vum Dag war. Tipp op en Dag, op der Grafik driwwer oder an der Lëscht, fir seng Kurv ze gesinn; bei enger méi laanger Zäit ass et den Duerchschnëtt vun deene Deeg. Tipp op d'Kurv fir de Wäert zu där Auerzäit.
 - **Dréi den Handy op d'Säit**, an d'Grafik fëllt den Ecran.
 
 Ënner **Astellungen > Grafiken** stells de d'Zäit fir all Zort Miesswäert an: eemol fir déi kleng Grafik op der Kaart, eemol fir déi grouss beim Opmaachen. Ännerungen op der Grafik selwer gëllen just, bis's de d'Säit verléisst.
@@ -115,7 +115,7 @@ Eppes mat enger eegener Auerzäit ass einfach eng Ronn mat nëmmen enger Saach d
 
 ### Duerch den Dag
 
-**Haut** weist d'Ronnen vum Dag. Beim Nächste steet "als nächst". Alles, wou's de spéit drun bass, ass ervirgehuewen. Tipp op eng Zeil, fir se ze huelen oder anzedroen. Et geet eng Säit op, fir ze bestätegen, an duerno bass de erëm an Haut. Gespäichert gëtt ëmmer de Moment, wou's de bestätegs, net déi geplangten Zäit, ausser du wiels eng aner. E Bluttzockerwäert aus enger Ronn weess schonn, ob e niichter, virum oder nom Iessen ass, esou wéi et an der Ronn agestallt ass.
+**Haut** weist d'Ronnen vum Dag. Beim Nächste steet "als nächst". Alles, wou's de spéit drun bass, ass ervirgehuewen, an no 4 Stonne rout als "verpasst"; androe kanns de et dann ëmmer nach. D'Stonnen änners de ënner **Astellungen > Erënnerungen**. Tipp op eng Zeil, fir se ze huelen oder anzedroen. Et geet eng Säit op, fir ze bestätegen, an duerno bass de erëm an Haut. Gespäichert gëtt ëmmer de Moment, wou's de bestätegs, net déi geplangten Zäit, ausser du wiels eng aner. E Bluttzockerwäert aus enger Ronn weess schonn, ob e niichter, virum oder nom Iessen ass, esou wéi et an der Ronn agestallt ass.
 
 Medikamenter aus deemselwechten Moment vun enger Ronn ginn zesummen bestätegt. Huel den Hoken ewech bei deem, wat's de net geholl hues: et bleift op. Tipp op eng Quantitéit, fir se just fir dës Kéier z'änneren, a setz eng Notiz derbäi, wann's de wëlls. **Iwwersprangen** léisst eppes aus, **Méi spéit** réckelt d'Erënnerung no hannen; an Haut steet dann, wéini se erëmkënnt.
 
@@ -159,6 +159,7 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 - **Bluttzocker** gëtt just mat dengen eegene Grenze verglach. **Am Zilberäich** steet just do, wann déi zwou Grenze gesat sinn. De Beräich nom Iessen zielt fir Miesswäerter mat „nom Iessen“; ass en eidel, zielt deen allgemengen. D'Grenze selwer zielen nach zum Zilberäich.
 - **Bluttdrock** huet dräi Grenze fir jiddereng vun den zwou Zuelen, dat gëtt véier Stufen: **Niddreg** bis a mat senger Grenz (≤), **Erhéicht** an **Héich** iwwer hirer (>), an **Normal** dertëscht. Du kanns der och nëmmen e puer androen. Wou's de **Erhéicht** oder **Héich** eidel léiss, zielen d'europäesch Grenze fir doheem ze moossen, déi gro am Feld stinn: erhéicht vun 120/70 un, héich vun 135/85 un. Fir niddreg Wäerter gëtt et keng. Déi méi schlecht vun den zwou Zuelen zielt.
 - **Gewiicht** kann en Zil hunn; den Tab Miesswäerter weist, wéi wäit et nach ass.
+- **Schlofzil** gëtt et mat [Garmin](#garmin). **Vu Garmin** ass dat, wat et fir all Nuecht ausrechent, meeschtens 7 bis 9 Stonnen. Oder wiel eng Zäit, déi fir all Nuecht d'selwecht ass; déi vu Garmin steet dann als klenge Punkt op all Balken.
 - **Temperatur** gëtt net bewäert.
 
 ## Astellungen
@@ -244,7 +245,7 @@ Kräiz un, wat's de wëlls, all Zort fir sech:
 
 | Zort | Wat's de gesäis |
 | --- | --- |
-| Schlof | Wéi laang's de geschlof hues, d'Zäit an all Phas, vu wéini bis wéini am Bett, an de Score |
+| Schlof | Wéi laang's de geschlof hues, d'Zäit an all Phas, vu wéini bis wéini am Bett, de Score a wéi vill Schlof's de gebraucht hues |
 | Stress | Den Duerchschnëtt vum Dag, den héchste Wäert an d'Zäit an all Stuf |
 | Body Battery | Den héchsten an den niddregste Wäert, opgelueden a verbraucht, a wéi et am Laf vum Dag war |
 | Roupuls | Och den niddregsten an den héchste Puls vum Dag, a wéi de Puls am Laf vum Dag war |
