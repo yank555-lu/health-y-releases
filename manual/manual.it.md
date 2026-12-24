@@ -23,7 +23,7 @@ Una breve visita guidata (7 pagine) spiega le cose principali. Una pagina mostra
 | Scheda | A cosa serve |
 | --- | --- |
 | Oggi | Spuntare i giri del giorno, inserire una nuova misurazione e vedere quelle di oggi |
-| Misurazioni | L'ultimo valore di ogni tipo e tutti i precedenti |
+| Misurazioni | L'ultimo valore di ogni tipo e tutti i precedenti, e gli ultimi 7 giorni di ogni farmaco |
 | Giri | Ciò che fai insieme a una certa ora del giorno, in ordine |
 | Farmaci | I tuoi farmaci, con quantità, giri e giorni |
 | Impostazioni | Visualizzazione, persone, unità, promemoria, backup, aggiornamenti |
@@ -53,9 +53,17 @@ Se conti i **carboidrati**, attiva **Annota i carboidrati** in **Impostazioni > 
 
 Un pasto può anche essere un passo di un giro: in **Giri** tocca **Aggiungi** e poi **Cibo**. Se il momento successivo ha un ritardo, ad es. 2 ore dopo il pasto, conta dall'ora in cui hai davvero mangiato.
 
+## Le schede in Misurazioni
+
+**Misurazioni** ha una scheda per tutto ciò che misuri e per ogni farmaco che prendi. Ciò che usi per la prima volta riceve la sua scheda alla fine.
+
+La scheda di un farmaco mostra gli ultimi 7 giorni, con la quantità presa sotto ogni giorno: un segno di spunta per preso, ✕ per saltato di proposito, rosso per saltato, un cerchio vuoto se oggi è ancora da prendere, e un puntino quando non c'era niente da prendere. Se non lo prendi da una settimana, la scheda dice solo quando è stata l'ultima volta. Toccala per l'elenco di quando l'hai preso, saltato di proposito o saltato, per mese. Lì tocca una riga per correggerla, o la matita in alto per modificare il farmaco.
+
+Con **Personalizza**, in fondo alla pagina, scegli le schede: − ne toglie una, + la rimette, e con ≡ le trascini nel tuo ordine. Non viene eliminato nulla. Ogni persona ha le proprie schede.
+
 ## Grafici
 
-In **Misurazioni** ogni scheda mostra in piccolo gli ultimi giorni: 7 all'inizio, un mese per il peso. Per la **pressione**, la linea sopra le barre è il polso. Tocca una scheda per il grafico grande. Sotto trovi le medie e tutte le misurazioni del periodo mostrato.
+In **Misurazioni** la scheda di ogni tipo di misurazione mostra in piccolo gli ultimi giorni: 7 all'inizio, un mese per il peso. Per la **pressione**, la linea sopra le barre è il polso. Tocca una scheda per il grafico grande. Sotto trovi le medie e tutte le misurazioni del periodo mostrato.
 
 - **Periodo:** 1 settimana, 1, 3, 6 o 9 mesi, 1 anno, oppure **Tutto**. Con le frecce vai indietro nel tempo e di nuovo avanti. Un periodo breve mostra ogni misurazione; uno più lungo mostra le medie, un punto al giorno, a settimana, oppure ogni 4 settimane quando copre più anni.
 - **Con le dita:** allontana due dita per vedere meno tempo con più dettagli, avvicinale per vederne di più. Scorri a sinistra o a destra per passare da una data all'altra.
@@ -126,6 +134,10 @@ Il promemoria mostra quando tocca al suo passo: per un momento con un ritardo è
 In **Impostazioni > Promemoria** cambi questi tempi, scegli i suoni e provi ogni tipo. Una prova arriva dopo un conto alla rovescia di 10 secondi, il tempo di bloccare il telefono. Se Android blocca qualcosa, per esempio le notifiche, la pagina lo dice: tocca la riga per consentirlo. A telefono bloccato i nomi sono nascosti, a meno che tu non disattivi **Nascondi i nomi sulla schermata di blocco**. Mentre usi il telefono, un allarme appare come notifica che suona in alto; attiva **Allarmi sempre a tutto schermo** perché riempia lo schermo anche allora. Per questo Android chiede di consentire a Health-y di mostrarsi sopra le altre app. Se l'interruttore lì è grigio, apri prima la pagina di Android sull'app (tieni premuta l'icona di Health-y, poi **Informazioni app**) e scegli **Consenti impostazioni con limitazioni** nel menu con i tre puntini.
 
 I promemoria continuano da soli dopo un riavvio, un aggiornamento dell'app o un cambio di fuso orario.
+
+### Farmaci per un viaggio
+
+**Farmaci per un viaggio** è una scheda in **Misurazioni**, e la valigia in alto in **Farmaci**. Scegli il giorno della partenza e quello del ritorno: l'elenco mostra tutti i farmaci che ti servono e quanto di ciascuno, compresi quei due giorni. Ciò che hai già spuntato oggi non viene contato. Se tieni la scorta di un farmaco, l'app dice anche quando non basterà, tenendo conto di ciò che prenderai ancora prima di partire. I farmaci al bisogno sono elencati senza quantità, perché solo tu sai quanto portarne. La scheda si può togliere con **Personalizza**.
 
 ## Rivedere i valori
 
