@@ -74,7 +74,7 @@ Unter **Messwerte** zeigt die Karte jeder Messwertart die letzten Tage im Kleine
 - **Blutzucker** hat zwei Grafiken, mit einem Knopf für jede. **Tag für Tag** folgt der Zeit; bei Durchschnitten reicht ein Strich vom niedrigsten bis zum höchsten Wert. **Nach Uhrzeit** legt alle Tage übereinander, von 0:00 bis 24:00, ein Punkt pro Messwert (oder pro Stunde, mit dem Durchschnitt, wenn es sehr viele sind). So siehst du, zu welchen Zeiten deine Werte hoch oder niedrig sind. Unter der Grafik zeigt **Letzte 14 Messwerte** den Durchschnitt deiner 14 neuesten Werte und davon den der Werte vom Morgen (vor 12:00) und vom Rest des Tages, egal welche Zeit die Grafik zeigt.
 - **Essen** steht unter der Blutzucker-Grafik, wenn sie eine Woche oder weniger zeigt, Tag für Tag: als Punkte, und als Besteck, sobald du auf 3 Tage hineinzoomst. Tippe darauf, um zu sehen, was du gegessen hast und wie sich dein Blutzucker geändert hat: der letzte Wert davor, bis zu 3 Stunden, und der, der 2 Stunden danach am nächsten ist.
 - **Gewicht** zeigt dein Ziel, **Temperatur** die Linie für Fieber (38 °C). Bei jedem Gewicht und jeder Temperatur steht der Unterschied zum vorigen Wert, z. B. ↓ 0,4, auch unter **Heute**.
-- **Von Garmin** gibt es einen Wert pro Tag. **Schlaf** ist ein Balken pro Nacht mit der Zeit in jeder Phase (tief, leicht, REM, wach); darunter zeigen zwei Reihen Kacheln die Durchschnitte, die Zeit im Bett, den Score und die Zeit jeder Phase. **Stress** hat die Farben seiner Stufen und Kacheln für die Zeit in jeder. Bei Body Battery und Pulse Ox geht ein Strich bis zum niedrigsten Wert des Tages. Schritte, Etagen und Getrunkenes zeigen das Ziel, das bei Garmin eingestellt ist. Auf den Seiten von **Body Battery** und **Ruhepuls** zeigt eine zweite Grafik, wie die Body Battery oder der Puls im Lauf des Tages war. Tippe auf einen Tag, in der Grafik darüber oder in der Liste, um seine Kurve zu sehen; bei einer längeren Zeit ist es der Durchschnitt dieser Tage. Tippe auf die Kurve für den Wert zu dieser Uhrzeit.
+- **Von Garmin** gibt es einen Wert pro Tag. **Schlaf** ist ein Balken pro Nacht mit der Zeit in jeder Phase (tief, leicht, REM, wach); darunter zeigen zwei Reihen Kacheln die Durchschnitte, die Zeit im Bett, den Score und die Zeit jeder Phase. Die Linie über den Balken ist dein Ziel für jede Nacht; die Zeit im Wachen ganz oben zählt nicht dazu. **Stress** hat die Farben seiner Stufen und Kacheln für die Zeit in jeder. Bei Body Battery und Pulse Ox geht ein Strich bis zum niedrigsten Wert des Tages. Schritte, Etagen und Getrunkenes zeigen das Ziel, das bei Garmin eingestellt ist. Auf den Seiten von **Body Battery** und **Ruhepuls** zeigt eine zweite Grafik, wie die Body Battery oder der Puls im Lauf des Tages war. Tippe auf einen Tag, in der Grafik darüber oder in der Liste, um seine Kurve zu sehen; bei einer längeren Zeit ist es der Durchschnitt dieser Tage. Tippe auf die Kurve für den Wert zu dieser Uhrzeit.
 - **Drehe das Handy auf die Seite**, und die Grafik füllt den Bildschirm.
 
 Unter **Einstellungen > Grafiken** stellst du die Zeit für jede Art von Messwert ein: einmal für die kleine Grafik auf der Karte, einmal für die große beim Öffnen. Änderungen in der Grafik selbst gelten nur, bis du die Seite verlässt.
@@ -115,7 +115,7 @@ Etwas mit eigener Uhrzeit ist einfach eine Runde mit nur einem Eintrag.
 
 ### Durch den Tag
 
-**Heute** zeigt die Runden des Tages. Beim Nächsten steht „als Nächstes“. Alles, womit du spät dran bist, ist hervorgehoben. Tippe auf eine Zeile, um sie zu nehmen oder einzutragen. Es öffnet sich eine Seite zum Bestätigen, danach bist du wieder in Heute. Gespeichert wird immer der Moment, in dem du bestätigst, nicht die geplante Zeit, außer du wählst eine andere. Ein Blutzuckerwert aus einer Runde weiß schon, ob er nüchtern, vor oder nach dem Essen ist, so wie in der Runde eingestellt.
+**Heute** zeigt die Runden des Tages. Beim Nächsten steht „als Nächstes“. Alles, womit du spät dran bist, ist hervorgehoben, und nach 4 Stunden rot als „verpasst“; eintragen kannst du es dann trotzdem noch. Die Stunden änderst du unter **Einstellungen > Erinnerungen**. Tippe auf eine Zeile, um sie zu nehmen oder einzutragen. Es öffnet sich eine Seite zum Bestätigen, danach bist du wieder in Heute. Gespeichert wird immer der Moment, in dem du bestätigst, nicht die geplante Zeit, außer du wählst eine andere. Ein Blutzuckerwert aus einer Runde weiß schon, ob er nüchtern, vor oder nach dem Essen ist, so wie in der Runde eingestellt.
 
 Medikamente aus demselben Moment einer Runde werden zusammen bestätigt. Entferne den Haken bei dem, was du nicht genommen hast: Es bleibt offen. Tippe auf eine Menge, um sie nur für dieses Mal zu ändern, und füge auf Wunsch eine Notiz hinzu. **Überspringen** lässt etwas aus, **Später** verschiebt die Erinnerung; in Heute steht dann, wann sie wiederkommt.
 
@@ -159,6 +159,7 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 - **Blutzucker** wird nur mit deinen eigenen Grenzen verglichen. **Im Zielbereich** erscheint nur, wenn beide Grenzen gesetzt sind. Der Bereich nach dem Essen gilt für Messwerte mit „nach dem Essen“; ist er leer, zählt der allgemeine. Die Grenzwerte selbst zählen noch zum Zielbereich.
 - **Blutdruck** hat drei Grenzen für jede der beiden Zahlen, das ergibt vier Stufen: **Niedrig** bis einschließlich seiner Grenze (≤), **Erhöht** und **Hoch** über ihrer (>), und **Normal** dazwischen. Du kannst auch nur einige eintragen. Wo du **Erhöht** oder **Hoch** leer lässt, gelten die europäischen Grenzen für Messungen zu Hause, die grau im Feld stehen: erhöht ab 120/70, hoch ab 135/85. Für niedrige Werte gibt es keine. Es zählt die schlechtere der beiden Zahlen.
 - **Gewicht** kann ein Ziel haben; der Tab Messwerte zeigt den Abstand dazu.
+- **Schlafziel** gibt es mit [Garmin](#garmin). **Von Garmin** ist, was es für jede Nacht berechnet, meist 7 bis 9 Stunden. Oder wähle eine Zeit, die für alle Nächte gleich ist; die von Garmin steht dann als kleiner Punkt auf jedem Balken.
 - **Temperatur** wird nicht bewertet.
 
 ## Einstellungen
@@ -244,7 +245,7 @@ Kreuze an, was du willst, jede Art für sich:
 
 | Art | Was du siehst |
 | --- | --- |
-| Schlaf | Wie lange du geschlafen hast, die Zeit in jeder Phase, von wann bis wann im Bett, und der Score |
+| Schlaf | Wie lange du geschlafen hast, die Zeit in jeder Phase, von wann bis wann im Bett, der Score und wie viel Schlaf du gebraucht hast |
 | Stress | Der Durchschnitt des Tages, der höchste Wert und die Zeit in jeder Stufe |
 | Body Battery | Der höchste und der niedrigste Wert, aufgeladen und verbraucht, und der Verlauf über den Tag |
 | Ruhepuls | Auch der niedrigste und der höchste Puls des Tages, und der Verlauf des Pulses über den Tag |
