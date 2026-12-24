@@ -23,7 +23,7 @@ A short tour (7 pages) explains the main things. One page lists what Android has
 | Tab | What for |
 | --- | --- |
 | Today | Tick off the rounds of the day, enter a new reading, and see what was measured |
-| Readings | The latest value of each kind, and all earlier ones |
+| Readings | The latest value of each kind and all earlier ones, and the last 7 days of each medicine |
 | Rounds | What you do together at one time of the day, in order |
 | Meds | Your medicines, with quantity, rounds and days |
 | Settings | Display, people, units, reminders, backups, updates |
@@ -53,9 +53,17 @@ If you count **carbohydrates**, switch on **Note carbohydrates** in **Settings >
 
 A meal can also be a step of a round: in **Rounds**, tap **Add** and then **Food**. If the next moment has a delay, such as 2 hours after the meal, it counts from the time you really ate.
 
+## The cards in Readings
+
+**Readings** has a card for everything you measure and every medicine you take. Whatever you use for the first time gets its card at the end.
+
+The card of a medicine shows the last 7 days, with the quantity taken under each day: a check mark for taken, ✕ for skipped, red for missed, an empty circle for still open today, and a small dot when there was nothing to take. If you haven't taken it for a week, the card only says when you last did. Tap it for the list of every time you took, skipped or missed it, by month. Tap a line there to correct it, or the pencil at the top to change the medicine itself.
+
+**Personalize**, at the end of the page, lets you choose the cards: − takes one off the page, + puts it back, and ≡ is for dragging them into your order. Nothing is deleted by this. Each person has their own cards.
+
 ## Graphs
 
-In **Readings**, each card shows the last days in small: 7 at first, a month for weight. On **Blood pressure**, the pulse is the line above the bars. Tap a card for the big graph. Under it are the averages and all readings of the time shown.
+In **Readings**, the card of each kind of reading shows the last days in small: 7 at first, a month for weight. On **Blood pressure**, the pulse is the line above the bars. Tap a card for the big graph. Under it are the averages and all readings of the time shown.
 
 - **Time:** 1 week, 1, 3, 6 or 9 months, 1 year, or **All**. The arrows go back in time and forward again. A short time shows every reading; a longer one shows averages, one point per day, per week, or per 4 weeks when it covers several years.
 - **With your fingers:** pull two fingers apart to see less time in more detail, or together to see more. Swipe left or right to go through the dates.
@@ -126,6 +134,10 @@ The reminder shows when its step is due: for a moment with a delay, that's its o
 In **Settings > Reminders** you change these times, pick sounds, and try each kind out. A test comes after a 10-second countdown, time enough to lock the phone. If Android holds something back, for example notifications, the page says so: tap the line to allow it. On a locked phone, names are hidden unless you switch **Hide names on the lock screen** off. While you're using the phone, an alarm shows as a ringing notification at the top; switch **Alarms always on the whole screen** on to have it fill the screen then too. Android asks to allow Health-y to display over other apps for that. If the switch there is grey, first open Android's page about the app (hold the Health-y icon, then **App info**) and pick **Allow restricted settings** in the menu with the three dots.
 
 Reminders continue by themselves after a restart, an app update or a change of time zone.
+
+### Meds for a trip
+
+**Meds for a trip** is a card in **Readings**, and the suitcase at the top of **Meds**. Pick the day you leave and the day you come back: the list shows every medicine you'll need and how much of each, both days included. What you've already ticked off today isn't counted. If you keep the stock of a medicine, the app also says when it won't be enough, taking into account what you'll still use before you leave. Medicines on demand are listed without a quantity, because only you know how much to pack. The card can be removed with **Personalize**.
 
 ## Looking back
 
