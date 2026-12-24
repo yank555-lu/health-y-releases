@@ -1,0 +1,255 @@
+# Bedienungsanleitung für Health-y
+
+Health-y ist ein Notizbuch für deine Gesundheit: Blutdruck, Blutzucker, Temperatur, Gewicht und Medikamente mit Erinnerungen, für eine oder mehrere Personen. Alles bleibt auf deinem Handy und an den Speicherorten, die du auswählst.
+
+Health-y ist kein Medizinprodukt und gibt keinen medizinischen Rat. Die App vergleicht deine Zahlen nur mit Grenzen. Sprich mit deinem Arzt über deine Werte, und wähle im Notfall die 112.
+
+Andere Sprachen: [English](manual.en.md) · [Français](manual.fr.md) · [Lëtzebuergesch](manual.lb.md) · [Italiano](manual.it.md)
+
+## Erste Schritte
+
+### Installieren und aktualisieren
+
+Health-y ist nicht im Play Store. Installiere die APK der neuesten Version von der [Release-Seite](https://github.com/yank555-lu/health-y-releases/releases/latest). Android fragt einmal, ob Apps aus dieser Quelle installiert werden dürfen.
+
+Danach aktualisiert sich die App selbst. Sie sucht beim Öffnen und einmal am Tag nach einer neuen Version und zeigt pro Version eine Benachrichtigung. Tippe darauf, um **Einstellungen > Updates & Info** zu öffnen, wo du sie herunterlädst und installierst. Dort kannst du auch selbst suchen oder die tägliche Suche ausschalten.
+
+### Der erste Start
+
+Ein kurzer Rundgang (7 Seiten) erklärt das Wichtigste. Eine Seite zeigt, was Android für die Erinnerungen erlauben muss, etwa Benachrichtigungen und Alarme auf dem ganzen Bildschirm: Tippe auf jede Zeile, die noch nicht erlaubt ist. Du findest ihn jederzeit wieder unter **Einstellungen > Updates & Info**.
+
+### Die fünf Tabs
+
+| Tab | Wofür |
+| --- | --- |
+| Heute | Die Runden des Tages abhaken, neuen Messwert eintragen und sehen, was gemessen wurde |
+| Messwerte | Der letzte Wert jeder Art und alle früheren |
+| Runden | Was du zu einer Uhrzeit zusammen machst, in der richtigen Reihenfolge |
+| Medis | Deine Medikamente mit Menge, Runden und Tagen |
+| Einstellungen | Ansicht, Personen, Einheiten, Erinnerungen, Sicherungen, Updates |
+
+## Messwerte eintragen
+
+Tippe in **Heute** auf **+** und wähle, was du gemessen hast. Die Zahlen beginnen bei deinem letzten Wert: Drehe sie oder tippe auf eine, um sie einzutippen. Gespeichert werden Datum und Uhrzeit des Moments, in dem du auf **Speichern** tippst. Hast du früher gemessen, tippe darauf und wähle andere. **Jetzt** bringt dich zurück zur aktuellen Zeit. Eine Notiz ist freiwillig.
+
+| Art | Was du dazu angeben kannst |
+| --- | --- |
+| Blutdruck | Oberer und unterer Wert, Puls, welcher Arm oder welches Handgelenk |
+| Blutzucker | Zeitpunkt: nüchtern, vor oder nach dem Essen, vor dem Schlafen. Gemessen mit: Finger, CGM (ein Sensor) oder Labor; was du meistens benutzt, stellst du unter **Einstellungen > Personen** ein |
+| Temperatur | Wo gemessen wurde |
+| Gewicht | |
+
+**Mehrere Blutdruckmessungen hintereinander:** tippe auf **Nochmals gemessen** und trage die nächste ein. Sie zählen als eine Messung, mit ihrem Mittelwert.
+
+**Ungewöhnliche Werte:** Wenn eine Zahl nach einem Tippfehler oder der falschen Einheit aussieht oder die Zeit in der Zukunft liegt, fragt Health-y vor dem Speichern **Stimmt das?** Du kannst immer trotzdem speichern.
+
+**Korrigieren:** Tippe auf einen Messwert, um ihn zu ändern, oder lösche ihn mit dem Papierkorb.
+
+### Essen
+
+Mit **+ > Essen** notierst du, was du gegessen oder getrunken hast. Die **Mahlzeit** (Frühstück, Mittagessen, Abendessen, Snack oder Getränk) richtet sich nach der Uhrzeit; wähle eine andere, wenn sie nicht stimmt. Unter **Was** schreibst du es in deinen eigenen Worten oder wählst mit dem Pfeil etwas, das du zuletzt eingetragen hast. Du kannst es auch leer lassen.
+
+Wenn du **Kohlenhydrate** zählst, schalte unter **Einstellungen > Einheiten** **Kohlenhydrate notieren** ein. Jede Mahlzeit hat dann ein Feld für die Gramm, und Heute zeigt sie rechts.
+
+Eine Mahlzeit kann auch ein Schritt einer Runde sein: Tippe unter **Runden** auf **Hinzufügen** und dann auf **Essen**. Hat der nächste Moment eine Wartezeit, z. B. 2 Stunden nach dem Essen, zählt sie ab der Zeit, zu der du wirklich gegessen hast.
+
+## Grafiken
+
+Unter **Messwerte** zeigt jede Karte die letzten Tage im Kleinen: am Anfang 7, beim Gewicht einen Monat. Beim **Blutdruck** ist die Linie über den Balken der Puls. Tippe auf eine Karte für die große Grafik. Darunter stehen die Durchschnitte und alle Messwerte dieser Zeit.
+
+- **Zeit:** 1 Woche, 1, 3, 6 oder 9 Monate, 1 Jahr oder **Alles**. Mit den Pfeilen gehst du in der Zeit zurück und wieder vor. Eine kurze Zeit zeigt jeden Messwert, eine längere Durchschnitte: ein Punkt pro Tag, pro Woche, oder pro 4 Wochen, wenn es mehrere Jahre sind.
+- **Mit den Fingern:** Zieh zwei Finger auseinander, um weniger Zeit genauer zu sehen, oder zusammen, um mehr zu sehen. Wische nach links oder rechts, um durch die Tage zu gehen.
+- **Details:** Tippe auf einen Punkt. Oder halte den Finger auf die Grafik und schiebe ihn darüber.
+- **Blutdruck** hat eine Grafik für jede der beiden Zahlen, auf den Farben ihrer Stufen, und eine für den Puls. Ein Tippen markiert denselben Messwert in allen.
+- **Blutzucker** hat zwei Grafiken, mit einem Knopf für jede. **Tag für Tag** folgt der Zeit; bei Durchschnitten reicht ein Strich vom niedrigsten bis zum höchsten Wert. **Nach Uhrzeit** legt alle Tage übereinander, von 0:00 bis 24:00, ein Punkt pro Messwert (oder pro Stunde, mit dem Durchschnitt, wenn es sehr viele sind). So siehst du, zu welchen Zeiten deine Werte hoch oder niedrig sind. Unter der Grafik zeigt **Letzte 14 Messwerte** den Durchschnitt deiner 14 neuesten Werte und davon den der Werte vom Morgen (vor 12:00) und vom Rest des Tages, egal welche Zeit die Grafik zeigt.
+- **Essen** steht unter der Blutzucker-Grafik, wenn sie eine Woche oder weniger zeigt, Tag für Tag: als Punkte, und als Besteck, sobald du auf 3 Tage hineinzoomst. Tippe darauf, um zu sehen, was du gegessen hast und wie sich dein Blutzucker geändert hat: der letzte Wert davor, bis zu 3 Stunden, und der, der 2 Stunden danach am nächsten ist.
+- **Gewicht** zeigt dein Ziel, **Temperatur** die Linie für Fieber (38 °C). Bei jedem Gewicht und jeder Temperatur steht der Unterschied zum vorigen Wert, z. B. ↓ 0,4, auch unter **Heute**.
+- **Drehe das Handy auf die Seite**, und die Grafik füllt den Bildschirm.
+
+Unter **Einstellungen > Grafiken** stellst du die Zeit für jede Art von Messwert ein: einmal für die kleine Grafik auf der Karte, einmal für die große beim Öffnen. Änderungen in der Grafik selbst gelten nur, bis du die Seite verlässt.
+
+## Medikamente und Runden
+
+Eine **Runde** ist, was du zu einer Tageszeit zusammen nimmst und misst, zum Beispiel Morgen, immer in derselben Reihenfolge.
+
+### Einrichten
+
+1. Tippe unter **Runden** auf **Morgen, Mittag, Abend**, um mit den üblichen drei anzufangen, oder auf **+** für eine eigene.
+2. Tippe unter **Medis** auf **+** und trage Name, Stärke und Form ein. Mit **In eine Runde legen** wählst du die Runde, den Moment (zum Beispiel **Als Erstes** oder **Vor dem Essen**) und die Menge. Du kannst es in so viele Runden legen, wie du brauchst.
+3. Wähle die **Tage**: jeden Tag der Runde, bestimmte Wochentage oder alle paar Tage, zum Beispiel alle 2 Tage ab einem Datum. Sind sie nicht in jeder Runde gleich, hake **Andere Tage für jede Runde** an.
+4. Tippe unter **Runden** auf eine Runde, um alles in die richtige Reihenfolge zu bringen und mit **Hinzufügen** dazuzulegen, was du misst. Auch Medikamente lassen sich dort hinzufügen.
+
+| In einer Runde | Was es macht |
+| --- | --- |
+| Uhrzeit | Wann sie anfängt. **Andere Uhrzeit am Wochenende** setzt eine zweite für Samstag und Sonntag |
+| Wochentage | Die Tage, an denen die Runde stattfindet |
+| Erinnerung | Siehe unten |
+| Reihenfolge | Ziehe an ≡, um etwas zu verschieben, auch zu einem anderen Moment. Am Rand des Bildschirms gehalten, scrollt die Seite mit. Tippe darauf, um Menge und Tage zu ändern: jeden Tag, bestimmte Wochentage oder alle paar Tage. Beim Blutzucker stellst du auch ein, **wann** das ist, zum Beispiel nüchtern; anfangs richtet es sich nach dem Moment |
+| Momente | Freiwillig: Eine neue Runde listet einfach auf, was du hinzufügst. **Moment hinzufügen** teilt sie auf. Die üblichen drei Runden beginnen mit **Als Erstes**, **Vor dem Essen**, **Beim Essen** und **Nach dem Essen**. Mit ⋮ benennst du einen um, verschiebst oder entfernst ihn; was darin war, kommt zum Moment davor, vom ersten nach **Ohne Moment**. Das steht immer ganz oben, für alles, was zu keinem Moment gehört; ohne andere ist die Runde eine einfache Liste. **Moment hinzufügen** nimmt einen eigenen Namen oder einen aus der Liste |
+| Erinnerung eines Moments | Zusammen mit dem Moment davor oder einige Zeit, nachdem er erledigt ist, z. B. 2 Stunden nach dem Essen. Die Wartezeit steht dann hinter dem Namen, z. B. **(+2 h)** |
+
+Etwas mit eigener Uhrzeit ist einfach eine Runde mit nur einem Eintrag.
+
+Änderungen an einer Runde gelten ab heute, auch wenn ihre Zeit schon vorbei ist: Was du hinzufügst, steht sofort in **Heute**. Vergangene Tage behalten, was damals geplant war.
+
+### Medikamente
+
+- **Medis** hat drei Gruppen: **Aktiv** ist, was in einer Runde ist, **Bei Bedarf**, was in keiner ist (mit einem Knopf **Nehmen**), und **Inaktiv**, was pausiert oder beendet ist.
+- **Nehme ich zurzeit nicht** pausiert ein Medikament: Es behält Runden und Mengen, wird aber ab heute nicht geplant und erinnert dich nicht. Nimm das Häkchen weg, um weiterzumachen. Ein letzter Tag bleibt, wie er ist.
+- Eine zusätzliche Einnahme eines Medikaments aus einer Runde notierst du mit **+** in **Heute**.
+- Um ein Medikament außerhalb einer Runde zu notieren, tippe in **Heute** auf **+** und dann auf **Medikamente**. Wähle, was du genommen hast, und **Medikament hinzufügen** für ein weiteres; Menge, Zeit und eine Notiz lassen sich ändern. Die Liste hat dieselben Gruppen wie **Medis**, die bei Bedarf zuerst, pausierte und beendete am Ende; eine notierte Einnahme macht sie nicht wieder aktiv.
+- **Vorrat** ist, was noch da ist. Er sinkt mit jeder Einnahme. Health-y meldet sich einmal, wenn es für weniger als eine Woche reicht. Lass das Feld leer, wenn du nicht zählen willst.
+- **Startdatum** und **Für … Tage** sind für etwas, das du eine begrenzte Zeit nimmst. Nimmst du es nicht jeden Tag, zählt die Zahl die Einnahmen. Ist es in mehreren Runden am Tag, legt **Am ersten Tag** fest, wie viele du an dem Tag noch nimmst (immer die letzten), und **Gezählt werden**, ob die Zahl Tage oder Einnahmen meint: 6 Einnahmen, zweimal am Tag ab heute Abend, enden mit einem Morgen. Das Ende steht darunter. Ohne Zahl gibt es kein Ende; **Nach heute absetzen** beendet es. Nach dem letzten Tag steht ein Medikament unter **Inaktiv** und behält seine Vergangenheit.
+- Wenn du ein Medikament löschst, verschwindet es auch aus allen vergangenen Tagen.
+
+### Durch den Tag
+
+**Heute** zeigt die Runden des Tages. Beim Nächsten steht „als Nächstes“. Alles, womit du spät dran bist, ist hervorgehoben. Tippe auf eine Zeile, um sie zu nehmen oder einzutragen. Es öffnet sich eine Seite zum Bestätigen, danach bist du wieder in Heute. Gespeichert wird immer der Moment, in dem du bestätigst, nicht die geplante Zeit, außer du wählst eine andere. Ein Blutzuckerwert aus einer Runde weiß schon, ob er nüchtern, vor oder nach dem Essen ist, so wie in der Runde eingestellt.
+
+Medikamente aus demselben Moment einer Runde werden zusammen bestätigt. Entferne den Haken bei dem, was du nicht genommen hast: Es bleibt offen. Tippe auf eine Menge, um sie nur für dieses Mal zu ändern, und füge auf Wunsch eine Notiz hinzu. **Überspringen** lässt etwas aus, **Später** verschiebt die Erinnerung; in Heute steht dann, wann sie wiederkommt.
+
+Was erledigt ist, zeigt seinen Wert oder einen Haken. Ein Messwert, den du mit **+** eingibst oder importierst, hakt dieselbe Messung einer Runde ab, wenn er höchstens 3 Stunden von der geplanten Zeit entfernt ist; der nächstgelegene zählt zuerst. Alle anderen stehen darunter bei **Auch gemessen**. Beim Essen ist es genauso: Ein Mittagessen, das du mit **+** einträgst, hakt das geplante ab. Ist etwas erledigt, tippe auf seine Zeile für **Uhrzeit ändern** und **Rückgängig machen**. Ein Tag mit Übersprungenem gilt als in Ordnung.
+
+Die Kreise oben sind die Tage. Wische so weit zurück oder voraus, wie du willst, oder tippe auf den Monat (oder halte einen Tag gedrückt), um ein Datum zu wählen. **Heute** neben dem Monat bringt dich zurück. Bei vergangenen Tagen zeigt der Ring, wie viel vom Plan erledigt wurde; fehlt etwas, ist der Tag rot ausgefüllt (bewusst Übersprungenes zählt nicht); tippe auf einen Tag, um ihn anzusehen oder Fehlendes nachzutragen. Kommende Tage zeigen, was ansteht, und lassen sich nur ansehen.
+
+### Erinnerungen
+
+| Erinnerung | Was sie macht |
+| --- | --- |
+| Keine Erinnerung | Die Runde steht nur unter Heute |
+| Normal | Eine Benachrichtigung |
+| Hartnäckig | Kommt alle 5 Minuten wieder, bis du antwortest, bis zu eine Stunde lang (Starteinstellung). Es ist jedes Mal eine neue Benachrichtigung, so vibriert auch eine Uhr wieder |
+| Alarm | Wie Hartnäckig, klingelt aber wie ein Wecker und füllt den Bildschirm, auch bei gesperrtem Handy |
+
+Die Erinnerung zeigt, wann ihr Schritt dran ist: Bei einem Moment mit Verzögerung ist das seine eigene Zeit, nicht die der Runde. Antworte mit **Bestätigen** (hakt alle aufgeführten Medikamente ab, als jetzt genommen), **Später** (kommt in 30 Minuten wieder; änderbar unter **Einstellungen > Erinnerungen**) oder **Überspringen**. Gibt es nur etwas zu messen, öffnet **Eintragen** die Seite für den Wert. Tippe auf die Benachrichtigung, um Heute zu öffnen.
+
+Unter **Einstellungen > Erinnerungen** änderst du diese Zeiten, wählst Töne und probierst jede Art aus. Ein Test kommt nach einem Countdown von 10 Sekunden, so kannst du das Handy noch sperren. Hält Android etwas zurück, zum Beispiel Benachrichtigungen, steht es dort: Tippe auf die Zeile, um es zu erlauben. Bei gesperrtem Handy sind die Namen verborgen, außer du schaltest **Namen auf dem Sperrbildschirm verbergen** aus. Während du das Handy benutzt, erscheint ein Alarm als klingelnde Benachrichtigung am oberen Rand; schalte **Alarme immer auf dem ganzen Bildschirm** ein, damit er auch dann den Bildschirm füllt. Android will dafür, dass du Health-y das Einblenden über anderen Apps erlaubst. Ist der Schalter dort grau, öffne zuerst Androids Seite über die App (halte das Symbol von Health-y gedrückt, dann **App-Info**) und wähle im Menü mit den drei Punkten **Eingeschränkte Einstellungen zulassen**.
+
+Nach einem Neustart, einem App-Update oder einem Wechsel der Zeitzone laufen die Erinnerungen von selbst weiter.
+
+## Zurückblicken
+
+Der Tab **Messwerte** zeigt den letzten Wert jeder Art. Tippe auf einen, um alle zu sehen, die neuesten zuerst, und trage mit **+** einen neuen ein.
+
+## Mehrere Personen
+
+Füge Personen unter **Einstellungen > Personen** hinzu. Jede hat einen Namen, eine Farbe, eigene Messwerte und eigene Zielbereiche. **Übliche Stelle für den Blutdruck** wird bei jeder neuen Messung vorausgefüllt. **Blutzucker meist gemessen mit** ebenso. Sobald es zwei gibt, erscheint oben ein Knopf mit dem Namen der Person: Tippe darauf, um zu wechseln. Beim Ändern eines Messwerts kannst du ihn auch der richtigen Person zuordnen.
+
+Wenn du eine Person löschst, werden auch alle ihre Messwerte und Medikamente gelöscht.
+
+## Zielbereiche
+
+Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen ein, die du bekommen hast, zum Beispiel vom Arzt: für oberen und unteren Blutdruck, für Blutzucker und für Blutzucker nach dem Essen. Ein leeres Feld heißt: keine Grenze.
+
+- **Blutzucker** wird nur mit deinen eigenen Grenzen verglichen. **Im Zielbereich** erscheint nur, wenn beide Grenzen gesetzt sind. Der Bereich nach dem Essen gilt für Messwerte mit „nach dem Essen“; ist er leer, zählt der allgemeine. Die Grenzwerte selbst zählen noch zum Zielbereich.
+- **Blutdruck** hat drei Grenzen für jede der beiden Zahlen, das ergibt vier Stufen: **Niedrig** bis einschließlich seiner Grenze (≤), **Erhöht** und **Hoch** über ihrer (>), und **Normal** dazwischen. Du kannst auch nur einige eintragen. Wo du **Erhöht** oder **Hoch** leer lässt, gelten die europäischen Grenzen für Messungen zu Hause, die grau im Feld stehen: erhöht ab 120/70, hoch ab 135/85. Für niedrige Werte gibt es keine. Es zählt die schlechtere der beiden Zahlen.
+- **Gewicht** kann ein Ziel haben; der Tab Messwerte zeigt den Abstand dazu.
+- **Temperatur** wird nicht bewertet.
+
+## Einstellungen
+
+| Einstellung | Was sie macht |
+| --- | --- |
+| Ansicht | Design (hell, dunkel, schwarz), Farben vom Hintergrundbild oder eine Akzentfarbe nach Wahl (fertige, oder jede andere mit **Eigene…**), Sprache, Datumsformat, Ausrichtung |
+| Personen | Personen und ihre Zielbereiche |
+| Einheiten | mg/dL oder mmol/L, °C oder °F, kg oder lb. Du kannst jederzeit wechseln; die Werte werden umgerechnet. Hier schaltest du auch die Kohlenhydrate beim Essen ein |
+| Grafiken | Für jede Art von Messwert: welche Zeit die Karte unter Messwerte zeigt und mit welcher die große Grafik öffnet, und welche Blutzucker-Grafik zuerst kommt |
+| Erinnerungen | Wie sie sich wiederholen, was sie zeigen, und ein Test |
+| Sicherungen | Siehe unten |
+| Exportieren | Der Bericht für den Arzt (PDF), oder alle Daten als Datei für andere Programme. Siehe unten |
+| Importieren & löschen | Übernimmt Messwerte aus einer Excel-Datei oder löscht alle. Siehe unten |
+| Updates & Info | Suche nach Updates, Benachrichtigungen, Rundgang, diese Anleitung, Über |
+
+### Exportieren
+
+**Einstellungen > Exportieren** macht eine Datei zum Speichern oder Teilen. Wähle zuerst das **Format**: den Bericht für den Arzt als PDF, oder alle Daten für andere Programme. Wähle dann die Person, den **Zeitraum** und die **Sprache** und tippe auf **Speichern**, das fragt, wohin die Datei soll, oder auf **Teilen**, das sie an eine andere App weitergibt, etwa Mail.
+
+Die Sprache kann die des Empfängers sein, etwa deines Arztes: Sie ändert nichts an der Sprache der App. Was du selbst geschrieben hast, etwa die Namen der Medikamente, bleibt, wie es ist. Deine Notizen stehen nur in der Datei, wenn du **Meine Notizen aufnehmen** ankreuzt, das Essen nur mit **Essen aufnehmen**. Die App merkt sich das.
+
+#### Bericht für den Arzt (PDF)
+
+Der Bericht ist über eine Person. Für jede Art von Messwerten aus dem Zeitraum zeigt er:
+
+- die Durchschnitte und den niedrigsten und höchsten Wert; beim Blutdruck auch für den Morgen und ab Mittag, beim Blutzucker auch für jeden Zeitpunkt, etwa nüchtern
+- wie viele Messwerte niedrig, im Zielbereich, erhöht oder hoch sind, und mit welchen Grenzen sie verglichen werden
+- die Grafiken; den Blutzucker auch nach Uhrzeit
+
+Wenn du es ankreuzt, folgt, was du gegessen hast, Tag für Tag. Am Ende stehen die Medikamente: was, wann und wie viel, und wie viele der geplanten Einnahmen in dieser Zeit genommen wurden.
+
+#### Alle Daten
+
+Die anderen Formate enthalten Messwerte, Medikamente, Runden, Einnahmen und die Personen mit ihren Zielbereichen, von einer Person oder von **Alle**. Der Zeitraum gilt für Messwerte und Einnahmen:
+
+| Format | Was du bekommst |
+| --- | --- |
+| Excel, LibreOffice | Eine Datei mit einem Blatt für jede Art von Daten. Datum, Uhrzeit und Zahlen sind echte Werte, du kannst also sortieren und rechnen |
+| CSV | Ein Zip mit einer Datei für jede Art von Daten, mit Kommas und Dezimalpunkt |
+| JSON | Eine Datei mit allem, für Programmierer; die Namen darin sind in jeder Sprache gleich |
+
+Die Werte stehen in den Einheiten, die in der App eingestellt sind.
+
+Die Dateien sind nicht verschlüsselt: Wer eine bekommt, kann sie lesen. Sie lassen sich auch nicht wiederherstellen; dafür gibt es die Sicherung.
+
+### Aus Excel importieren
+
+**Einstellungen > Importieren & löschen** übernimmt, was du bisher gemessen hast, aus einer Excel-Datei (.xlsx) mit einer Zeile pro Datum und Uhrzeit.
+
+1. Tippe auf **Datei wählen**. Bei mehreren Personen wählst du zuerst, wem die Werte gehören.
+2. Prüfe die **Spalten**. Sie werden an den Überschriften erkannt; ändere, was nicht stimmt. Berechnete Spalten wie Durchschnitte werden nicht gebraucht. Eine **Notiz** kommt zu jedem Messwert ihrer Zeile.
+3. Beim Blutzucker kannst du wählen, was bei den Werten vor und nach Mittag vermerkt wird, zum Beispiel **Nüchtern**. Sonst wird nichts vermerkt. Du kannst auch wählen, womit sie gemessen wurden.
+4. **Gefunden** zeigt, wie viele Werte es von jeder Art gibt, von wann bis wann, und den niedrigsten und höchsten. Werte, die nicht stimmen können, werden ausgelassen: Tippe auf die rote Zeile, um zu sehen, in welchen Zeilen sie stehen. Zeilen ohne Uhrzeit zählen als 12:00 und werden auch genannt.
+5. Tippe auf **importieren**. Erst jetzt werden die Messwerte gespeichert.
+
+Du kannst dieselbe Datei jederzeit noch einmal importieren: Was zur selben Minute schon in der App ist, wird übersprungen. So kannst du einen ausgelassenen Wert in Excel korrigieren und noch einmal importieren.
+
+Die Einheiten werden an der Größe der Werte erkannt (mg/dL oder mmol/L, °C oder °F). Das Gewicht gilt in der Einheit, die in der App eingestellt ist.
+
+### Alle Messwerte löschen
+
+Auf derselben Seite entfernt **Alle löschen** alle Messwerte einer Person: Blutdruck, Blutzucker, Temperatur und Gewicht. Zur Sicherheit musst du **ja** eintippen. Nur eine Sicherung bringt sie zurück. Runden und Medikamente bleiben; geplante Messungen sind wieder offen.
+
+## Sichern und wiederherstellen
+
+Jede Sicherung ist eine Datei mit allen Personen, Messwerten, Medikamenten und Einstellungen.
+
+### Verschlüsselung
+
+Sicherungen sind von Anfang an verschlüsselt, also lege zuerst ein Passwort fest: **Einstellungen > Sicherungen > Sicherungspasswort festlegen** (mindestens 8 Zeichen). **Vorher wird keine Sicherung gemacht.**
+
+**Schreib das Passwort an einem sicheren Ort auf.** Ohne es kann niemand deine Sicherungen öffnen, auch du nicht. Wenn du es änderst, behalten ältere Sicherungen das Passwort, mit dem sie gemacht wurden.
+
+Du kannst **Sicherungen verschlüsseln** ausschalten. Dann kann jeder, der eine Sicherungsdatei bekommt, deine Gesundheitsdaten lesen.
+
+### Speicherorte
+
+Füge mit **Speicherort hinzufügen** so viele hinzu, wie du möchtest.
+
+| Art | Was du eingibst |
+| --- | --- |
+| Ordner auf diesem Handy | Wähle einen Ordner (Handy, SD-Karte oder ein Ordner, den eine andere App synchronisiert, z. B. Syncthing) |
+| Nextcloud / WebDAV | Serveradresse, Benutzername, ein App-Passwort (Nextcloud: Einstellungen > Sicherheit), optionaler Pfad (z. B. `/backups/Health-y`) |
+| Netzwerkfreigabe (SMB) | Servername oder IP, Freigabe, optionaler Pfad, Benutzername, Passwort, optionale Domäne |
+| SFTP-Server | Server, Port (22), optionaler Pfad, Benutzername, Passwort. Dem Fingerabdruck des Servers wird beim ersten Mal vertraut, danach wird er geprüft |
+
+**Verbindung testen** prüft einen Speicherort. Sein Passwort liegt verschlüsselt auf dem Handy und ist nicht in der Sicherung.
+
+### Wann gesichert wird
+
+- **Tägliche Sicherung** zu einer Uhrzeit deiner Wahl (Standard 03:00).
+- **Nach Änderungen sichern**, einige Minuten nachdem du etwas geändert hast.
+- **Jetzt sichern** jederzeit, an die Speicherorte für tägliche Sicherungen (an alle aktiven, wenn es keinen solchen gibt).
+
+Ältere Sicherungen werden gelöscht: An jedem Speicherort bleiben standardmäßig die 10 neuesten täglichen und die 5 neuesten nach Änderungen.
+
+In einem Speicherort wählst du, welche automatischen Sicherungen dorthin gehen. Bei Speicherorten im Netz wählst du auch die **Verbindung**: mobile Daten auch beim Roaming, mobile Daten außer beim Roaming (Standard) oder nur im WLAN. Ist die Verbindung nicht erlaubt, wartet die Sicherung und läuft später von selbst.
+
+Nach jeder Sicherung holt die App die Datei zurück und vergleicht sie mit deinen Daten. Stimmt alles, zeigt der Speicherort „geprüft ✓“. Wenn nicht, steht dort, was nicht stimmt.
+
+### Wiederherstellen
+
+**Wiederherstellen** zeigt die Sicherungen eines Speicherorts, oder du wählst mit **Einer Datei…** selbst eine aus. Bei einer verschlüsselten Sicherung nimmt die App dein aktuelles Passwort oder fragt nach dem, mit dem sie gemacht wurde. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle Personen, Messwerte, Medikamente und Einstellungen. Deine Speicherorte bleiben, wie sie sind.
+
+## Tipps
+
+- **Umzug auf ein neues Handy:** Installiere Health-y, stelle die letzte Sicherung mit **Einer Datei…** und deinem Sicherungspasswort wieder her und füge dann deine Speicherorte neu hinzu.
+- **Nach einem Absturz:** Beim nächsten Start zeigt Health-y, was schiefging. Tippe auf **Kopieren** und schick die Angaben weiter. Von selbst wird nichts gesendet.
