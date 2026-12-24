@@ -59,6 +59,8 @@ Eine Mahlzeit kann auch ein Schritt einer Runde sein: Tippe unter **Runden** auf
 
 Die Karte eines Medikaments zeigt die letzten 7 Tage, mit der genommenen Menge unter jedem Tag: ein Haken für genommen, ✕ für übersprungen, rot für verpasst, ein leerer Kreis für heute noch offen, und ein kleiner Punkt, wenn nichts zu nehmen war. Hast du es eine Woche lang nicht genommen, steht dort nur, wann zuletzt. Tippe darauf für die Liste, wann du es genommen, übersprungen oder verpasst hast, nach Monaten. Tippe dort auf eine Zeile, um sie zu korrigieren, oder oben auf den Stift, um das Medikament zu ändern.
 
+Was deine Garmin-Uhr und -Waage messen, etwa Schlaf, Stress oder Schritte, bekommt auch Karten, sobald es geladen ist. Siehe [Garmin](#garmin).
+
 Mit **Anpassen** am Ende der Seite wählst du die Karten: − nimmt eine weg, + holt sie zurück, und an ≡ ziehst du sie in deine Reihenfolge. Gelöscht wird dabei nichts. Jede Person hat ihre eigenen Karten.
 
 ## Grafiken
@@ -72,6 +74,7 @@ Unter **Messwerte** zeigt die Karte jeder Messwertart die letzten Tage im Kleine
 - **Blutzucker** hat zwei Grafiken, mit einem Knopf für jede. **Tag für Tag** folgt der Zeit; bei Durchschnitten reicht ein Strich vom niedrigsten bis zum höchsten Wert. **Nach Uhrzeit** legt alle Tage übereinander, von 0:00 bis 24:00, ein Punkt pro Messwert (oder pro Stunde, mit dem Durchschnitt, wenn es sehr viele sind). So siehst du, zu welchen Zeiten deine Werte hoch oder niedrig sind. Unter der Grafik zeigt **Letzte 14 Messwerte** den Durchschnitt deiner 14 neuesten Werte und davon den der Werte vom Morgen (vor 12:00) und vom Rest des Tages, egal welche Zeit die Grafik zeigt.
 - **Essen** steht unter der Blutzucker-Grafik, wenn sie eine Woche oder weniger zeigt, Tag für Tag: als Punkte, und als Besteck, sobald du auf 3 Tage hineinzoomst. Tippe darauf, um zu sehen, was du gegessen hast und wie sich dein Blutzucker geändert hat: der letzte Wert davor, bis zu 3 Stunden, und der, der 2 Stunden danach am nächsten ist.
 - **Gewicht** zeigt dein Ziel, **Temperatur** die Linie für Fieber (38 °C). Bei jedem Gewicht und jeder Temperatur steht der Unterschied zum vorigen Wert, z. B. ↓ 0,4, auch unter **Heute**.
+- **Von Garmin** gibt es einen Wert pro Tag. **Schlaf** ist ein Balken pro Nacht mit der Zeit in jeder Phase (tief, leicht, REM, wach); darunter zeigen zwei Reihen Kacheln die Durchschnitte, die Zeit im Bett, den Score und die Zeit jeder Phase. **Stress** hat die Farben seiner Stufen und Kacheln für die Zeit in jeder. Bei Body Battery und Pulse Ox geht ein Strich bis zum niedrigsten Wert des Tages. Schritte, Etagen und Getrunkenes zeigen das Ziel, das bei Garmin eingestellt ist. Auf den Seiten von **Body Battery** und **Ruhepuls** zeigt eine zweite Grafik, wie die Body Battery oder der Puls im Lauf des Tages war. Tippe auf einen Tag, in der Grafik darüber oder in der Liste, um seine Kurve zu sehen; bei einer längeren Zeit ist es der Durchschnitt dieser Tage. Tippe auf die Kurve für den Wert zu dieser Uhrzeit.
 - **Drehe das Handy auf die Seite**, und die Grafik füllt den Bildschirm.
 
 Unter **Einstellungen > Grafiken** stellst du die Zeit für jede Art von Messwert ein: einmal für die kleine Grafik auf der Karte, einmal für die große beim Öffnen. Änderungen in der Grafik selbst gelten nur, bis du die Seite verlässt.
@@ -168,6 +171,7 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 | Grafiken | Für jede Art von Messwert: welche Zeit die Karte unter Messwerte zeigt und mit welcher die große Grafik öffnet, und welche Blutzucker-Grafik zuerst kommt |
 | Erinnerungen | Wie sie sich wiederholen, was sie zeigen, und ein Test |
 | Sicherungen | Siehe unten |
+| Garmin | Übernimmt, was deine Garmin-Uhr und -Waage messen. Siehe unten |
 | Exportieren | Der Bericht für den Arzt (PDF), oder alle Daten als Datei für andere Programme. Siehe unten |
 | Importieren & löschen | Übernimmt Messwerte aus einer Excel-Datei oder löscht alle. Siehe unten |
 | Updates & Info | Suche nach Updates, Benachrichtigungen, Rundgang, diese Anleitung, Über |
@@ -176,7 +180,7 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 
 **Einstellungen > Exportieren** macht eine Datei zum Speichern oder Teilen. Wähle zuerst das **Format**: den Bericht für den Arzt als PDF, oder alle Daten für andere Programme. Wähle dann die Person, den **Zeitraum** und die **Sprache** und tippe auf **Speichern**, das fragt, wohin die Datei soll, oder auf **Teilen**, das sie an eine andere App weitergibt, etwa Mail.
 
-Die Sprache kann die des Empfängers sein, etwa deines Arztes: Sie ändert nichts an der Sprache der App. Was du selbst geschrieben hast, etwa die Namen der Medikamente, bleibt, wie es ist. Deine Notizen stehen nur in der Datei, wenn du **Meine Notizen aufnehmen** ankreuzt, das Essen nur mit **Essen aufnehmen**. Die App merkt sich das.
+Die Sprache kann die des Empfängers sein, etwa deines Arztes: Sie ändert nichts an der Sprache der App. Was du selbst geschrieben hast, etwa die Namen der Medikamente, bleibt, wie es ist. Deine Notizen stehen nur in der Datei, wenn du **Meine Notizen aufnehmen** ankreuzt, das Essen nur mit **Essen aufnehmen**. Was von Garmin kommt, hat für jede Art ein eigenes Kästchen, etwa **Schlaf** oder **Stress**, sobald etwas da ist. Für Puls und Body Battery enthalten die Dateien für andere Programme auch den Durchschnitt jeder Stunde. Die App merkt sich das.
 
 #### Bericht für den Arzt (PDF)
 
@@ -186,7 +190,7 @@ Der Bericht ist über eine Person. Für jede Art von Messwerten aus dem Zeitraum
 - wie viele Messwerte niedrig, im Zielbereich, erhöht oder hoch sind, und mit welchen Grenzen sie verglichen werden
 - die Grafiken; den Blutzucker auch nach Uhrzeit
 
-Wenn du es ankreuzt, folgt, was du gegessen hast, Tag für Tag. Am Ende stehen die Medikamente: was, wann und wie viel, und wie viele der geplanten Einnahmen in dieser Zeit genommen wurden.
+Danach kommt, was du von Garmin mit ausgibst: für jede Art der Durchschnitt, der niedrigste und der höchste Wert und die Grafik. Wenn du es ankreuzt, folgt, was du gegessen hast, Tag für Tag. Am Ende stehen die Medikamente: was, wann und wie viel, und wie viele der geplanten Einnahmen in dieser Zeit genommen wurden.
 
 #### Alle Daten
 
@@ -218,11 +222,56 @@ Die Einheiten werden an der Größe der Werte erkannt (mg/dL oder mmol/L, °C od
 
 ### Alle Messwerte löschen
 
-Auf derselben Seite entfernt **Alle löschen** alle Messwerte einer Person: Blutdruck, Blutzucker, Temperatur und Gewicht. Zur Sicherheit musst du **ja** eintippen. Nur eine Sicherung bringt sie zurück. Runden und Medikamente bleiben; geplante Messungen sind wieder offen.
+Auf derselben Seite entfernt **Alle löschen** alle Messwerte einer Person: Blutdruck, Blutzucker, Temperatur und Gewicht. Zur Sicherheit musst du **ja** eintippen. Nur eine Sicherung bringt sie zurück. Gewichte von Garmin werden wieder geladen, solange das eingeschaltet ist. Runden und Medikamente bleiben; geplante Messungen sind wieder offen.
+
+## Garmin
+
+Wenn du eine Garmin-Uhr oder -Waage hast, kann Health-y übernehmen, was sie messen, und es als deine eigene Kopie behalten, auf dem Handy und in deinen Sicherungen. Es liest nur und ändert nichts bei Garmin.
+
+### Der Schlüssel
+
+Du brauchst deinen eigenen Schlüssel von Garmin. Er ist kostenlos, und jede Person braucht ihren eigenen.
+
+1. Tippe unter **Einstellungen > Garmin** auf **Schlüssel bei Garmin erstellen**. Dein Browser öffnet die richtige Seite. Melde dich dort an und erstelle einen Schlüssel.
+2. Kopiere ihn und füge ihn bei **Schlüssel** ein. Garmin zeigt ihn nur einmal.
+3. Trage bei **Schlüssel gültig bis** das Datum ein, das Garmin zeigt, und tippe auf **Speichern**.
+
+Der Schlüssel bleibt verschlüsselt auf diesem Handy. Er gilt höchstens ein Jahr. Health-y erinnert dich 14 Tage und 3 Tage, bevor er abläuft (7 und 3 Tage bei einem, der einen Monat gilt), und wenn Garmin ihn nicht mehr annimmt. Erstelle dann einen neuen und gib ihn mit dem Stift ein: Alles, was schon geladen ist, bleibt.
+
+### Was geladen wird
+
+Kreuze an, was du willst, jede Art für sich:
+
+| Art | Was du siehst |
+| --- | --- |
+| Schlaf | Wie lange du geschlafen hast, die Zeit in jeder Phase, von wann bis wann im Bett, und der Score |
+| Stress | Der Durchschnitt des Tages, der höchste Wert und die Zeit in jeder Stufe |
+| Body Battery | Der höchste und der niedrigste Wert, aufgeladen und verbraucht, und der Verlauf über den Tag |
+| Ruhepuls | Auch der niedrigste und der höchste Puls des Tages, und der Verlauf des Pulses über den Tag |
+| Herzfrequenzvariabilität (HRV) | Der Durchschnitt der Nacht, der von 7 Tagen und dein üblicher Bereich |
+| Sauerstoff im Blut (Pulse Ox) | Der Durchschnitt und der niedrigste Wert |
+| Atmung | Atemzüge pro Minute, mit dem niedrigsten und dem höchsten Wert |
+| Getrunken | Was du bei Garmin eingetragen hast, und dein Ziel |
+| Schritte | Auch die Strecke, aktive Kalorien und Minuten mit Anstrengung |
+| Etagen hinauf | Auch die Etagen hinunter und dein Ziel |
+| Körperfett | Von einer Garmin-Waage, auch Wasser, Muskeln und Knochen |
+| Gewicht | Von einer Garmin-Waage. Es kommt zu deinen anderen Gewichten; eins mit dem gleichen Wert an dem Tag wird nicht doppelt eingetragen |
+
+Es gibt einen Wert pro Tag. Nur Puls und Body Battery haben auch eine Kurve über den Tag, mit einem Punkt alle 5 und alle 15 Minuten; für Stress gibt Garmin keine her. Außer bei Schlaf und HRV wird ein Tag geladen, sobald er vorbei ist. Da sein kann nur, was deine Uhr oder Waage misst. Aktivitäten wie Läufe werden nicht geladen.
+
+Wählst du eine Art ab, wird sie nicht mehr geladen; was schon da ist, bleibt.
+
+### Wann geladen wird
+
+**Jeden Tag neue Daten abrufen** macht es einmal am Tag, am Anfang um 11:00, damit die Nacht schon dabei ist. **Jetzt abrufen** macht es sofort. Die letzten Tage werden jedes Mal wieder abgefragt, weil Garmin sie manchmal noch berichtigt.
+
+Ältere Daten folgen nach und nach im Hintergrund, von den neuesten zu den ältesten, bis nichts Älteres mehr da ist. Bei vielen Jahren kann das ein paar Stunden dauern. Die Kurven vom Puls kommen zuletzt und langsam, 8 Tage alle 2 Stunden, weil Garmin nach jedem Tag einzeln gefragt werden muss: Ein Jahr dauert etwa 4 Tage.
+
+Bittet Garmin um eine Pause, wartet Health-y etwas länger als verlangt. Bis dahin ist **Jetzt abrufen** ausgeschaltet, und die Seite sagt, ab wann es wieder geht.
 
 ## Sichern und wiederherstellen
 
-Jede Sicherung ist eine Datei mit allen Personen, Messwerten, Medikamenten und Einstellungen.
+Jede Sicherung ist eine Datei mit allen Personen, Messwerten, Medikamenten und Einstellungen. Was von Garmin geladen wurde, ist auch dabei, dein Garmin-Schlüssel aber nicht: Gib ihn auf einem neuen Handy wieder ein.
 
 ### Verschlüsselung
 
