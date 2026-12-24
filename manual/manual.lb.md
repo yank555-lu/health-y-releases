@@ -23,9 +23,9 @@ E kuerze Rondgang (7 Säiten) erkläert dat Wichtegst. Eng Säit weist, wat Andr
 | Tab | Fir wat |
 | --- | --- |
 | Haut | D'Ronnen vum Dag ofhaken, en neie Miesswäert androen a kucken, wat gemooss gouf |
-| Miesswäerter | De leschte Wäert vun all Zort an all déi virdrun |
+| Miesswäerter | De leschte Wäert vun all Zort an all déi virdrun, an déi lescht 7 Deeg vun all Medikament |
 | Ronnen | Wat's de zu enger Auerzäit zesummen méchs, an der richteger Reiefolleg |
-| Medis | Deng Medikamenter mat Quantitéit, Ronnen an Deeg |
+| Medikamenter | Wat's de hëls, mat Quantitéit, Ronnen an Deeg |
 | Astellungen | Usiicht, Persounen, Eenheeten, Erënnerungen, Backupen, Updaten |
 
 ## Miesswäerter androen
@@ -53,9 +53,17 @@ Wann's de **Kuelenhydrater** ziels, da schalt ënner **Astellungen > Eenheeten**
 
 Eng Moolzecht kann och e Schrëtt an enger Ronn sinn: tipp ënner **Ronnen** op **Derbäisetzen** an dann op **Iessen**. Wann de Moment duerno eng Zäit waart, z. B. 2 Stonnen nom Iessen, dann zielt dat vun do un, wou's de wierklech giess hues.
 
+## D'Kaarten ënner Miesswäerter
+
+**Miesswäerter** huet eng Kaart fir alles, wat gemooss gëtt, an fir all Medikament, dat geholl gëtt. Wat's de fir d'éischt benotz, kritt seng Kaart um Enn.
+
+D'Kaart vun engem Medikament weist déi lescht 7 Deeg, mat der Quantitéit ënner all Dag: en Hook fir geholl, ✕ fir iwwersprongen, rout fir verpasst, en eidele Krees fir haut nach oppen, an e klenge Punkt, wann näischt ze huele war. Gouf et eng Woch laang net geholl, steet do just, wéini d'lescht Kéier war. Tipp drop fir d'Lëscht, wéini et geholl, iwwersprongen oder verpasst gouf, no Méint. Tipp do op eng Linn, fir se ze korrigéieren, oder uewen op de Bläistëft, fir d'Medikament z'änneren.
+
+Mat **Upassen** um Enn vun der Säit wiels de d'Kaarten aus: − hëlt eng ewech, + bréngt se zréck, an un ≡ zitts de se an deng Reiefolleg. Geläscht gëtt dobäi näischt. All Persoun huet hir eege Kaarten.
+
 ## Grafiken
 
-Ënner **Miesswäerter** weist all Kaart déi lescht Deeg am Klengen: am Ufank 7, beim Gewiicht ee Mount. Beim **Bluttdrock** ass d'Linn iwwer de Balken de Puls. Tipp op eng Kaart fir déi grouss Grafik. Drënner stinn d'Duerchschnëtter an all d'Miesswäerter vun där Zäit.
+Ënner **Miesswäerter** weist d'Kaart vun all Zort Miesswäert déi lescht Deeg am Klengen: am Ufank 7, beim Gewiicht ee Mount. Beim **Bluttdrock** ass d'Linn iwwer de Balken de Puls. Tipp op eng Kaart fir déi grouss Grafik. Drënner stinn d'Duerchschnëtter an all d'Miesswäerter vun där Zäit.
 
 - **Zäit:** 1 Woch, 1, 3, 6 oder 9 Méint, 1 Joer, oder **Alles**. Mat de Feiler gees de an der Zäit zréck an erëm no vir. Eng kuerz Zäit weist all Miesswäert, eng méi laang weist Duerchschnëtter: ee Punkt pro Dag, pro Woch, oder pro 4 Wochen, wann et e puer Joer sinn.
 - **Mat de Fanger:** zéi zwee Fanger auserneen, fir manner Zäit méi genee ze gesinn, oder zesummen, fir méi ze gesinn. Wësch no lénks oder riets, fir duerch d'Deeg ze goen.
@@ -75,7 +83,7 @@ Eng **Ronn** ass dat, wat's de zu enger Auerzäit zesummen hëls a mëss, zum Be
 ### Ariichten
 
 1. Tipp ënner **Ronnen** op **Moien, Mëtteg, Owend**, fir mat den üblechen dräi unzefänken, oder op **+** fir eng eegen.
-2. Tipp ënner **Medis** op **+** an dro Numm, Stäerkt a Form an. Mat **An eng Ronn leeën** wiels de d'Ronn, de Moment (zum Beispill **Als éischt** oder **Virum Iessen**) an d'Quantitéit. Du kanns et an esou vill Ronnen leeën, wéi's de brauchs.
+2. Tipp ënner **Medikamenter** op **+** an dro Numm, Stäerkt a Form an. Mat **An eng Ronn leeën** wiels de d'Ronn, de Moment (zum Beispill **Als éischt** oder **Virum Iessen**) an d'Quantitéit. Du kanns et an esou vill Ronnen leeën, wéi's de brauchs.
 3. Wiel d'**Deeg**: all Dag vun der Ronn, bestëmmten Wochendeeg oder all puer Deeg, zum Beispill all 2 Deeg vun engem Datum un. Wann se net an all Ronn d'selwecht sinn, da maach en Hokën bei **Aner Deeg fir all Ronn**.
 4. Tipp duerno ënner **Ronnen** op eng Ronn, fir alles an déi richteg Reiefolleg ze bréngen a mat **Derbäisetzen** derbäizeleeën, wat's de mëss. Och Medikamenter kanns de do derbäisetzen.
 
@@ -94,10 +102,10 @@ Eppes mat enger eegener Auerzäit ass einfach eng Ronn mat nëmmen enger Saach d
 
 ### Medikamenter
 
-- **Medis** huet dräi Gruppen: **Aktiv** ass, wat an enger Ronn ass, **Bei Bedarf**, wat a kenger ass (mat engem Knäppchen **Huelen**), an **Inaktiv**, wat pauséiert oder eriwwer ass.
+- **Medikamenter** huet dräi Gruppen: **Aktiv** ass, wat an enger Ronn ass, **Bei Bedarf**, wat a kenger ass (mat engem Knäppchen **Huelen**), an **Inaktiv**, wat pauséiert oder eriwwer ass.
 - **Huelen ech de Moment net** pauséiert e Medikament: et behält seng Ronnen a Quantitéiten, gëtt awer vun haut un net geplangt an erënnert dech net. Huel den Zeechen ewech, fir weiderzemaachen. E leschten Dag bleift, wéi en ass.
 - Eng extra Dosis vun engem Medikament aus enger Ronn notéiers de mat **+** an **Haut**.
-- Fir e Medikament ausserhalb vun enger Ronn ze notéieren, tipp an **Haut** op **+** an dann op **Medikamenter**. Wiel, wat's de geholl hues, an **Medikament derbäisetzen** fir nach een; Quantitéit, Zäit an eng Notiz kanns de änneren. D'Lëscht huet déi selwecht Gruppen ewéi **Medis**, déi bei Bedarf als éischt, pauséiert an eriwwer Medikamenter um Enn; wann's de eng Dosis notéiers, ginn se dovun net erëm aktiv.
+- Fir e Medikament ausserhalb vun enger Ronn ze notéieren, tipp an **Haut** op **+** an dann op **Medikamenter**. Wiel, wat's de geholl hues, an **Medikament derbäisetzen** fir nach een; Quantitéit, Zäit an eng Notiz kanns de änneren. D'Lëscht huet déi selwecht Gruppen ewéi **Medikamenter**, déi bei Bedarf als éischt, pauséiert an eriwwer Medikamenter um Enn; wann's de eng Dosis notéiers, ginn se dovun net erëm aktiv.
 - **Virrot** ass, wat nach do ass. E gëtt mat all Dosis manner. Health-y seet eemol Bescheed, wann et fir manner wéi eng Woch duergeet. Looss d'Feld eidel, wann's de net ziele wëlls.
 - **Startdatum** a **Fir … Deeg** si fir eppes, wat's de eng begrenzten Zäit hëls. Wann's de et net all Dag hëls, zielt d'Zuel d'Mol, déi's de et hëls. Wann et an e puer Ronnen den Dag ass, seet **Um éischten Dag**, wéivill's de deen Dag nach hëls (ëmmer déi lescht vum Dag), a **Gezielt ginn**, ob d'Zuel Deeg oder Kéieren mengt: 6 Kéieren, zweemol den Dag vun haut den Owend un, halen mat engem Moien op. D'Enn steet drënner. Ouni Zuel gëtt et keen Enn; mat **No haut ophalen** hält et op. Nom leschten Dag steet e Medikament ënner **Inaktiv** a behält seng Vergaangenheet.
 - Wann's de e Medikament läschs, verschwënnt et och aus all de vergaangenen Deeg.
@@ -126,6 +134,10 @@ D'Erënnerung weist, wéini hire Schrëtt un der Rei ass: bei engem Moment mat e
 Ënner **Astellungen > Erënnerungen** änners de dës Zäiten, wiels Téin a probéiers all Zort aus. En Test kënnt no engem Countdown vun 10 Sekonnen, esou kanns de den Handy nach spären. Wann Android eppes zeréckhält, zum Beispill Benoriichtegungen, steet et do: tipp op d'Zeil, fir et z'erlaben. Um gespaarten Handy sinn d'Nimm verstoppt, ausser du schalts **Nimm um gespaarten Ecran verstoppen** aus. Wann's de den Handy benotz, kënnt en Alarm als Benoriichtegung uewen um Ecran, déi schellt; schalt **Alarmer ëmmer um ganzen Ecran** un, fir datt en och dann den Ecran fëllt. Android freet dofir, datt's de Health-y erlaabs, iwwer aneren Appen ze stoen. Wann de Schalter do gro ass, maach fir d'éischt dem Android seng Säit iwwer d'App op (hal d'Symbol vun Health-y gedréckt, dann **App-Info**) a wiel am Menü mat den dräi Punkten, fir déi ageschränkt Astellungen z'erlaben.
 
 No engem Neistart, engem Update vun der App oder engem Wiessel vun der Zäitzon lafen d'Erënnerungen vu selwer weider.
+
+### Medikamenter fir op d'Rees
+
+**Medikamenter fir op d'Rees** ass eng Kaart ënner **Miesswäerter**, an de Koffer uewen bei **Medikamenter**. Wiel den Dag, wou's de fortfiers, an deen, wou's de zréckkënns: d'Lëscht weist all d'Medikamenter, déi's de brauchs, a wéi vill vun all eenzelem, déi zwee Deeg matgezielt. Wat haut schonn ofgehaakt ass, zielt net mat. Wann's de de Virrot vun engem Medikament opschreifs, seet d'App och, wann en net duergeet; wat virun der Rees nach geholl gëtt, ass dobäi schonn ofgezunn. Medikamenter bei Bedarf stinn ouni Quantitéit do, well nëmmen du weess, wéi vill's de dovun apake wëlls. D'Kaart kann een mat **Upassen** ewechhuelen.
 
 ## Zeréckkucken
 
