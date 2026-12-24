@@ -74,7 +74,7 @@ In **Misurazioni** la scheda di ogni tipo di misurazione mostra in piccolo gli u
 - **La glicemia** ha due grafici, con un pulsante per ciascuno. **Giorno per giorno** segue il tempo; per le medie, una barra va dal valore più basso al più alto. **Per ora** sovrappone tutti i giorni dalle 0:00 alle 24:00, un punto per misurazione (o per ora, con la media, quando sono moltissime): così vedi a quali ore i tuoi valori sono alti o bassi. Sotto il grafico, **Ultime 14 misurazioni** mostra la media dei tuoi 14 valori più recenti e, tra questi, quella del mattino (prima delle 12:00) e del resto della giornata, qualunque sia il periodo mostrato.
 - **Il cibo** è sotto il grafico della glicemia quando mostra una settimana o meno, giorno per giorno: come punti, e come posate quando ingrandisci fino a 3 giorni. Toccane uno per vedere cosa hai mangiato e come è cambiata la glicemia: l'ultimo valore prima, fino a 3 ore, e quello più vicino a 2 ore dopo.
 - **Il peso** mostra il tuo obiettivo, **la temperatura** la linea della febbre (38 °C). Ogni peso e ogni temperatura mostra la differenza dalla misura precedente, ad es. ↓ 0,4, anche in **Oggi**.
-- **Da Garmin** arriva un valore al giorno. **Il sonno** è una barra per notte con il tempo di ogni fase (profondo, leggero, REM, sveglio); sotto, due file di riquadri mostrano le medie, le ore a letto, il punteggio e il tempo di ogni fase. **Lo stress** ha i colori dei suoi livelli, e riquadri per il tempo in ognuno. Per Body Battery e Pulse Ox una linea scende fino al valore più basso del giorno. Passi, piani e idratazione mostrano l'obiettivo impostato in Garmin. Nelle pagine di **Body Battery** e **Polso a riposo** un secondo grafico mostra l'andamento della Body Battery o del polso durante la giornata. Tocca un giorno, nel grafico sopra o nell'elenco, per vedere la sua curva; per un periodo più lungo è la media di quei giorni. Tocca la curva per il valore a quell'ora.
+- **Da Garmin** arriva un valore al giorno. **Il sonno** è una barra per notte con il tempo di ogni fase (profondo, leggero, REM, sveglio); sotto, due file di riquadri mostrano le medie, le ore a letto, il punteggio e il tempo di ogni fase. La linea sulle barre è il tuo obiettivo per ogni notte; il tempo da sveglio, in cima, non conta. **Lo stress** ha i colori dei suoi livelli, e riquadri per il tempo in ognuno. Per Body Battery e Pulse Ox una linea scende fino al valore più basso del giorno. Passi, piani e idratazione mostrano l'obiettivo impostato in Garmin. Nelle pagine di **Body Battery** e **Polso a riposo** un secondo grafico mostra l'andamento della Body Battery o del polso durante la giornata. Tocca un giorno, nel grafico sopra o nell'elenco, per vedere la sua curva; per un periodo più lungo è la media di quei giorni. Tocca la curva per il valore a quell'ora.
 - **Gira il telefono di lato** e il grafico riempie lo schermo.
 
 In **Impostazioni > Grafici** scegli il periodo per ogni tipo di misurazione: uno per il grafico piccolo sulla scheda, uno per quello grande quando lo apri. Le modifiche fatte sul grafico valgono solo finché non lasci la pagina.
@@ -115,7 +115,7 @@ Le modifiche a un giro valgono da oggi, anche se la sua ora è già passata: ci�
 
 ### Durante la giornata
 
-**Oggi** mostra i giri del giorno. La prossima cosa da fare è segnata con "prossimo". Tutto ciò che è in ritardo è evidenziato. Tocca una riga per prenderla o inserirla. Si apre una pagina per confermare, poi torni a Oggi. L'ora salvata è sempre quella in cui confermi, non quella prevista, a meno che tu ne scelga un'altra. Una glicemia inserita da un giro sa già se è a digiuno, prima o dopo il pasto, come impostato nel giro.
+**Oggi** mostra i giri del giorno. La prossima cosa da fare è segnata con "prossimo". Tutto ciò che è in ritardo è evidenziato, e dopo 4 ore diventa rosso come "saltato"; puoi ancora inserirlo. Le ore si cambiano in **Impostazioni > Promemoria**. Tocca una riga per prenderla o inserirla. Si apre una pagina per confermare, poi torni a Oggi. L'ora salvata è sempre quella in cui confermi, non quella prevista, a meno che tu ne scelga un'altra. Una glicemia inserita da un giro sa già se è a digiuno, prima o dopo il pasto, come impostato nel giro.
 
 I farmaci dello stesso momento di un giro si confermano insieme. Togli la spunta a ciò che non hai preso: resta aperto. Tocca una quantità per cambiarla solo per questa volta, e aggiungi una nota se vuoi. **Salta** tralascia qualcosa, **Più tardi** rimanda il promemoria; Oggi mostra allora quando torna.
 
@@ -159,6 +159,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 - **La glicemia** viene confrontata solo con i tuoi limiti. **Nell'intervallo** appare solo se sono impostati entrambi i limiti. L'intervallo dopo il pasto vale per le misurazioni segnate "dopo il pasto"; se è vuoto, conta quello generale. I limiti stessi contano ancora come nell'intervallo.
 - **La pressione** ha tre limiti per ciascuno dei due numeri, che danno quattro livelli: **Basso** fino al suo limite compreso (≤), **Elevato** e **Alto** sopra il loro (>), e **Normale** nel mezzo. Puoi inserirne anche solo alcuni. Dove lasci vuoto **Elevato** o **Alto** valgono i limiti europei per le misurazioni a casa, mostrati in grigio nel campo: elevata da 120/70, alta da 135/85. Per i valori bassi non ce ne sono. Conta il peggiore dei due numeri.
 - **Il peso** può avere un obiettivo; la scheda Misurazioni mostra quanto manca.
+- **Obiettivo di sonno** c'è con [Garmin](#garmin). **Da Garmin** è ciò che calcola per ogni notte, di solito da 7 a 9 ore. Oppure scegli un tempo uguale per tutte le notti; quello di Garmin appare allora come un puntino su ogni barra.
 - **La temperatura** non viene valutata.
 
 ## Impostazioni
@@ -244,7 +245,7 @@ Spunta ciò che vuoi, ogni tipo per conto suo:
 
 | Tipo | Cosa vedi |
 | --- | --- |
-| Sonno | Quanto hai dormito, il tempo di ogni fase, a letto da quando a quando, e il punteggio |
+| Sonno | Quanto hai dormito, il tempo di ogni fase, a letto da quando a quando, il punteggio e quanto sonno ti serviva |
 | Stress | La media del giorno, il valore più alto e il tempo in ogni livello |
 | Body Battery | Il valore più alto e più basso, caricato e usato, e l'andamento durante la giornata |
 | Polso a riposo | Anche il polso più basso e più alto del giorno, e l'andamento del polso durante la giornata |
