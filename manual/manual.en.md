@@ -57,7 +57,9 @@ A meal can also be a step of a round: in **Rounds**, tap **Add** and then **Food
 
 **Readings** has a card for everything you measure and every medicine you take. Whatever you use for the first time gets its card at the end.
 
-The card of a medicine shows the last 7 days, with the quantity taken under each day: a check mark for taken, ✕ for skipped, a red **?** for missed, an empty circle for still open today, and a small dot when there was nothing to take. If you haven't taken it for a week, the card only says when you last did. Tap it for the list of every time you took, skipped or missed it, by month. Tap a line there to correct it, or the pencil at the top to change the medicine itself.
+In the small graphs of blood sugar, temperature and weight, a green stripe behind the line shows the range to be in: your target range for blood sugar, 36.1 to 37.2 °C for temperature (usual for a healthy adult), and up to 1 kg above or below your target weight. If you're still far from your target weight, the stripe is left out.
+
+The card of a medicine in a round shows the last 7 days, with the quantity taken under each day: a check mark for taken, ✕ for skipped, a red **?** for missed, an empty circle for still open today, and a small dot when there was nothing to take. If you haven't taken it for a week, the card only says when you last did. For a medicine on demand, the card shows the last 6 months instead, with the total you took in each, and when you last took it. If you prefer the days there too, change it in **Settings > Graphs**. Tap a card for the list of every time you took, skipped or missed it, by month. Tap a line there to correct it, or the pencil at the top to change the medicine itself.
 
 What your Garmin watch and scale measure, such as sleep, stress or steps, gets cards too once it's loaded. See [Garmin](#garmin).
 
@@ -169,7 +171,7 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 | Display | Theme (light, dark, black), colors from the wallpaper or an accent color of your choice (ready-made, or any with **Custom…**), language, date format, orientation |
 | People | People and their target ranges |
 | Units | mg/dL or mmol/L, °C or °F, kg or lb. You can switch at any time; readings are converted. Here you also switch on carbohydrates for food |
-| Graphs | For every kind of reading, the time the card in Readings shows and the time the large graph opens with, and which blood sugar graph comes first |
+| Graphs | For every kind of reading, the time the card in Readings shows and the time the large graph opens with, which blood sugar graph comes first, and whether medicines on demand show weekdays or months |
 | Reminders | How reminders repeat, what they show, and a test |
 | App lock & widget | Who can open the app, and what the home screen shows. See below |
 | Backups | See below |
