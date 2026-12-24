@@ -23,7 +23,7 @@ Ein kurzer Rundgang (7 Seiten) erklärt das Wichtigste. Eine Seite zeigt, was An
 | Tab | Wofür |
 | --- | --- |
 | Heute | Die Runden des Tages abhaken, neuen Messwert eintragen und sehen, was gemessen wurde |
-| Messwerte | Der letzte Wert jeder Art und alle früheren |
+| Messwerte | Der letzte Wert jeder Art und alle früheren, und die letzten 7 Tage jedes Medikaments |
 | Runden | Was du zu einer Uhrzeit zusammen machst, in der richtigen Reihenfolge |
 | Medis | Deine Medikamente mit Menge, Runden und Tagen |
 | Einstellungen | Ansicht, Personen, Einheiten, Erinnerungen, Sicherungen, Updates |
@@ -53,9 +53,17 @@ Wenn du **Kohlenhydrate** zählst, schalte unter **Einstellungen > Einheiten** *
 
 Eine Mahlzeit kann auch ein Schritt einer Runde sein: Tippe unter **Runden** auf **Hinzufügen** und dann auf **Essen**. Hat der nächste Moment eine Wartezeit, z. B. 2 Stunden nach dem Essen, zählt sie ab der Zeit, zu der du wirklich gegessen hast.
 
+## Die Karten unter Messwerte
+
+**Messwerte** hat eine Karte für alles, was du misst, und für jedes Medikament, das du nimmst. Was du zum ersten Mal benutzt, bekommt seine Karte am Ende.
+
+Die Karte eines Medikaments zeigt die letzten 7 Tage, mit der genommenen Menge unter jedem Tag: ein Haken für genommen, ✕ für übersprungen, rot für verpasst, ein leerer Kreis für heute noch offen, und ein kleiner Punkt, wenn nichts zu nehmen war. Hast du es eine Woche lang nicht genommen, steht dort nur, wann zuletzt. Tippe darauf für die Liste, wann du es genommen, übersprungen oder verpasst hast, nach Monaten. Tippe dort auf eine Zeile, um sie zu korrigieren, oder oben auf den Stift, um das Medikament zu ändern.
+
+Mit **Anpassen** am Ende der Seite wählst du die Karten: − nimmt eine weg, + holt sie zurück, und an ≡ ziehst du sie in deine Reihenfolge. Gelöscht wird dabei nichts. Jede Person hat ihre eigenen Karten.
+
 ## Grafiken
 
-Unter **Messwerte** zeigt jede Karte die letzten Tage im Kleinen: am Anfang 7, beim Gewicht einen Monat. Beim **Blutdruck** ist die Linie über den Balken der Puls. Tippe auf eine Karte für die große Grafik. Darunter stehen die Durchschnitte und alle Messwerte dieser Zeit.
+Unter **Messwerte** zeigt die Karte jeder Messwertart die letzten Tage im Kleinen: am Anfang 7, beim Gewicht einen Monat. Beim **Blutdruck** ist die Linie über den Balken der Puls. Tippe auf eine Karte für die große Grafik. Darunter stehen die Durchschnitte und alle Messwerte dieser Zeit.
 
 - **Zeit:** 1 Woche, 1, 3, 6 oder 9 Monate, 1 Jahr oder **Alles**. Mit den Pfeilen gehst du in der Zeit zurück und wieder vor. Eine kurze Zeit zeigt jeden Messwert, eine längere Durchschnitte: ein Punkt pro Tag, pro Woche, oder pro 4 Wochen, wenn es mehrere Jahre sind.
 - **Mit den Fingern:** Zieh zwei Finger auseinander, um weniger Zeit genauer zu sehen, oder zusammen, um mehr zu sehen. Wische nach links oder rechts, um durch die Tage zu gehen.
@@ -126,6 +134,10 @@ Die Erinnerung zeigt, wann ihr Schritt dran ist: Bei einem Moment mit Verzögeru
 Unter **Einstellungen > Erinnerungen** änderst du diese Zeiten, wählst Töne und probierst jede Art aus. Ein Test kommt nach einem Countdown von 10 Sekunden, so kannst du das Handy noch sperren. Hält Android etwas zurück, zum Beispiel Benachrichtigungen, steht es dort: Tippe auf die Zeile, um es zu erlauben. Bei gesperrtem Handy sind die Namen verborgen, außer du schaltest **Namen auf dem Sperrbildschirm verbergen** aus. Während du das Handy benutzt, erscheint ein Alarm als klingelnde Benachrichtigung am oberen Rand; schalte **Alarme immer auf dem ganzen Bildschirm** ein, damit er auch dann den Bildschirm füllt. Android will dafür, dass du Health-y das Einblenden über anderen Apps erlaubst. Ist der Schalter dort grau, öffne zuerst Androids Seite über die App (halte das Symbol von Health-y gedrückt, dann **App-Info**) und wähle im Menü mit den drei Punkten **Eingeschränkte Einstellungen zulassen**.
 
 Nach einem Neustart, einem App-Update oder einem Wechsel der Zeitzone laufen die Erinnerungen von selbst weiter.
+
+### Medis für eine Reise
+
+**Medis für eine Reise** ist eine Karte unter **Messwerte** und der Koffer oben bei **Medis**. Wähle den Tag der Abreise und den der Rückkehr: Die Liste zeigt alle Medikamente, die du brauchst, und wie viel von jedem, beide Tage mitgezählt. Was du heute schon abgehakt hast, zählt nicht mit. Führst du den Vorrat eines Medikaments, sagt die App auch, wenn er nicht reicht; was du vor der Abreise noch nimmst, ist dabei schon abgezogen. Medikamente bei Bedarf stehen ohne Menge da, denn wie viel du davon einpackst, weißt nur du. Die Karte lässt sich mit **Anpassen** entfernen.
 
 ## Zurückblicken
 
