@@ -57,7 +57,9 @@ Un pasto può anche essere un passo di un giro: in **Giri** tocca **Aggiungi** e
 
 **Misurazioni** ha una scheda per tutto ciò che misuri e per ogni farmaco che prendi. Ciò che usi per la prima volta riceve la sua scheda alla fine.
 
-La scheda di un farmaco mostra gli ultimi 7 giorni, con la quantità presa sotto ogni giorno: un segno di spunta per preso, ✕ per saltato di proposito, un **?** rosso per saltato, un cerchio vuoto se oggi è ancora da prendere, e un puntino quando non c'era niente da prendere. Se non lo prendi da una settimana, la scheda dice solo quando è stata l'ultima volta. Toccala per l'elenco di quando l'hai preso, saltato di proposito o saltato, per mese. Lì tocca una riga per correggerla, o la matita in alto per modificare il farmaco.
+Nei piccoli grafici di glicemia, temperatura e peso, una fascia verde dietro la linea mostra l'intervallo in cui stare: il tuo intervallo obiettivo per la glicemia, da 36,1 a 37,2 °C per la temperatura (abituale per un adulto sano) e fino a 1 kg sopra o sotto il tuo peso obiettivo. Se sei ancora lontano dal peso obiettivo, la fascia non c'è.
+
+La scheda di un farmaco che è in un giro mostra gli ultimi 7 giorni, con la quantità presa sotto ogni giorno: un segno di spunta per preso, ✕ per saltato di proposito, un **?** rosso per saltato, un cerchio vuoto se oggi è ancora da prendere, e un puntino quando non c'era niente da prendere. Se non lo prendi da una settimana, la scheda dice solo quando è stata l'ultima volta. Per un farmaco al bisogno la scheda mostra invece gli ultimi 6 mesi, con il totale preso in ogni mese, e quando l'hai preso l'ultima volta. Se anche lì preferisci i giorni, cambialo in **Impostazioni > Grafici**. Tocca una scheda per l'elenco di quando l'hai preso, saltato di proposito o saltato, per mese. Lì tocca una riga per correggerla, o la matita in alto per modificare il farmaco.
 
 Anche ciò che misurano il tuo orologio e la tua bilancia Garmin, come sonno, stress o passi, riceve le sue schede una volta caricato. Vedi [Garmin](#garmin).
 
@@ -169,7 +171,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 | Visualizzazione | Tema (chiaro, scuro, nero), colori dallo sfondo o un colore principale a scelta (già pronto, o qualsiasi altro con **Personalizzato…**), lingua, formato data, orientamento |
 | Persone | Le persone e i loro intervalli obiettivo |
 | Unità | mg/dL o mmol/L, °C o °F, kg o lb. Puoi cambiare in qualsiasi momento; i valori vengono convertiti. Qui attivi anche i carboidrati per il cibo |
-| Grafici | Per ogni tipo di misurazione, il periodo della scheda in Misurazioni e quello con cui si apre il grafico grande, e quale grafico della glicemia viene per primo |
+| Grafici | Per ogni tipo di misurazione, il periodo della scheda in Misurazioni e quello con cui si apre il grafico grande, quale grafico della glicemia viene per primo, e se i farmaci al bisogno mostrano i giorni o i mesi |
 | Promemoria | Come si ripetono, cosa mostrano, e una prova |
 | Blocco e widget | Chi può aprire l'app, e cosa mostra la schermata Home. Vedi sotto |
 | Backup | Vedi sotto |
