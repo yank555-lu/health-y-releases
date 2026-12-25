@@ -279,6 +279,8 @@ Wählst du eine Art ab, wird sie nicht mehr geladen; was schon da ist, bleibt.
 
 **Jeden Tag neue Daten abrufen** macht es einmal am Tag, am Anfang um 11:00, damit die Nacht schon dabei ist. **Jetzt abrufen** macht es sofort. Die letzten Tage werden jedes Mal wieder abgefragt, weil Garmin sie manchmal noch berichtigt.
 
+Gerade auf der Waage gestanden? Wenn du ein Gewicht einträgst, auch aus einer Runde, fragt **Von Garmin abrufen** sofort nach dem Gewicht von heute und füllt es mit der Zeit des Wiegens aus. Prüfe es und tippe dann auf **Speichern**. Den Knopf gibt es, solange **Gewicht** angehakt ist und Garmin deinen Schlüssel annimmt. Hat Garmin noch nichts von heute, warte, bis die Waage es an Garmin Connect geschickt hat.
+
 Ältere Daten folgen nach und nach im Hintergrund, von den neuesten zu den ältesten, bis nichts Älteres mehr da ist. Bei vielen Jahren kann das ein paar Stunden dauern. Die Kurven vom Puls kommen zuletzt und langsam, 8 Tage alle 2 Stunden, weil Garmin nach jedem Tag einzeln gefragt werden muss: Ein Jahr dauert etwa 4 Tage.
 
 Bittet Garmin um eine Pause, wartet Health-y etwas länger als verlangt. Bis dahin ist **Jetzt abrufen** ausgeschaltet, und die Seite sagt, ab wann es wieder geht.
