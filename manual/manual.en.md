@@ -90,7 +90,9 @@ A **round** is what you take and measure together at one time of the day, such a
 1. In **Rounds**, tap **Morning, Noon, Evening** to start with the usual three, or **+** for your own.
 2. In **Meds**, tap **+** and enter the name, strength and form. With **Add to a round** you choose the round, the moment (such as **First thing** or **Before the meal**) and the quantity. Add it to as many rounds as you need.
 3. Choose the **Days**: every day of the round, certain weekdays, or every few days, for example every 2 days from a date. If they aren't the same in each round, tick **Different days for each round**.
-4. Back in **Rounds**, tap a round to put everything in order and to add what you measure with **Add**. Medicines can be added there too.
+4. Back in **Rounds**, tap the pencil of a round to put everything in order and to add what you measure with **Add**. Medicines can be added there too.
+
+The **Rounds** page shows your rounds folded up, with how much is planned in each. Tap one to see what's in it. Medicines that are paused or over aren't listed; with **Show stopped** at the top they are, in grey and without a number.
 
 | In a round | What it does |
 | --- | --- |
