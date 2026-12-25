@@ -125,7 +125,7 @@ Medicines of the same moment of a round are confirmed together. Untick what you 
 
 What's done shows its value or a check mark, what's skipped a ✕ and what's missed a red **?**. A reading you add with **+** or import ticks off the same measurement of a round if it was made within 3 hours of its planned time, the closest one first. All others are listed below, under **Also measured**. The same goes for food: a lunch you add with **+** ticks off the planned lunch. Once something is done, tap its line for **Change the time** and **Undo**. A day with skipped things counts as in order.
 
-The circles at the top are the days. Scroll them as far back or ahead as you like, or tap the month (or hold a day) to pick a date. **Today** beside the month brings you back. On past days, the ring shows how much of the plan was done; if something was missed, the day is filled in red (what you skipped on purpose doesn't count); tap a day to look at it or to fill in what's missing. Days to come show what will be on, and can only be looked at.
+The circles at the top are the days. Scroll them as far back or ahead as you like, or tap the month (or hold a day) to pick a date. **Today** beside the month brings you back. On past days, the ring shows how much of the plan was done; a complete day is filled in green, and one with something missed in red (what you skipped on purpose doesn't count); tap a day to look at it or to fill in what's missing. Days to come show what will be on, and can only be looked at.
 
 ### Reminders
 
