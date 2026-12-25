@@ -279,6 +279,8 @@ Se togli la spunta a un tipo, non viene più caricato; ciò che c'è già resta.
 
 **Recupera i nuovi dati ogni giorno** lo fa una volta al giorno, all'inizio alle 11:00, così la notte c'è già. **Recupera ora** lo fa subito. Gli ultimi giorni vengono chiesti di nuovo ogni volta, perché a volte Garmin li corregge.
 
+Sei appena salito sulla bilancia? Quando inserisci un peso, anche da un giro, **Recupera da Garmin** chiede subito il peso di oggi e lo compila con l'ora della pesata. Controllalo, poi tocca **Salva**. Il pulsante c'è finché **Peso** è spuntato e Garmin accetta la tua chiave. Se Garmin non ha ancora niente di oggi, aspetta che la bilancia l'abbia inviato a Garmin Connect.
+
 I dati più vecchi arrivano un po' alla volta in background, dai più recenti ai più vecchi, finché non c'è più niente. Per molti anni può volerci qualche ora. Le curve del polso arrivano per ultime e lentamente, 8 giorni ogni 2 ore, perché Garmin va interrogato per ogni giorno separatamente: un anno richiede circa 4 giorni.
 
 Se Garmin chiede una pausa, Health-y aspetta un po' più a lungo del richiesto. Fino ad allora **Recupera ora** è disattivato, e la pagina dice da quando funziona di nuovo.
