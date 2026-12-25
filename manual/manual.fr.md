@@ -90,7 +90,9 @@ Une **tournée**, c'est ce que vous prenez et mesurez ensemble à un moment de l
 1. Dans **Tournées**, touchez **Matin, Midi, Soir** pour commencer avec les trois habituelles, ou **+** pour la vôtre.
 2. Dans **Médics**, touchez **+** et saisissez le nom, le dosage et la forme. Avec **Ajouter à une tournée**, choisissez la tournée, le moment (par exemple **Tout d'abord** ou **Avant le repas**) et la quantité. Ajoutez-le à autant de tournées qu'il faut.
 3. Choisissez les **Jours** : tous les jours de la tournée, certains jours de la semaine ou tous les quelques jours, par exemple tous les 2 jours à partir d'une date. S'ils ne sont pas les mêmes dans chaque tournée, cochez **Des jours différents pour chaque tournée**.
-4. De retour dans **Tournées**, touchez une tournée pour tout mettre dans l'ordre et y ajouter ce que vous mesurez avec **Ajouter**. Les médicaments peuvent aussi s'ajouter là.
+4. De retour dans **Tournées**, touchez le crayon d'une tournée pour tout mettre dans l'ordre et y ajouter ce que vous mesurez avec **Ajouter**. Les médicaments peuvent aussi s'ajouter là.
+
+La page **Tournées** montre vos tournées repliées, avec ce qui est au programme dans chacune. Touchez-en une pour voir son contenu. Les médicaments en pause ou terminés n'y figurent pas ; avec **Afficher les arrêtés** en haut, ils apparaissent en gris et sans numéro.
 
 | Dans une tournée | Ce que ça fait |
 | --- | --- |
