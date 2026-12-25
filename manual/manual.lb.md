@@ -279,6 +279,8 @@ Wann's du eng Zort deaktivéiers, gëtt se net méi gelueden; wat schonn do ass,
 
 **All Dag nei Donnéeën ofruffen** mécht dat eemol am Dag, am Ufank um 11:00, fir datt d'Nuecht schonn dobäi ass. **Elo ofruffen** mécht et direkt. Déi lescht Deeg ginn all Kéier nei gefrot, well Garmin se heiansdo nach verbessert.
 
+Grad op der Wo gestan? Wann's de e Gewiicht andréis, och aus enger Ronn, freet **Vu Garmin ofruffen** direkt no dem Gewiicht vun haut a fëllt et mat der Zäit vum Weien aus. Kuck et no an tipp dann op **Späicheren**. De Knäppchen ass do, soulaang **Gewiicht** ugekräizt ass a Garmin däi Schlëssel unhëlt. Huet Garmin nach näischt vun haut, waart, bis d'Wo et u Garmin Connect geschéckt huet.
+
 Eeler Donnéeë kommen no an no am Hannergrond, vun den neisten bis zu den eelsten, bis näischt Eeleres méi do ass. Bei ville Joer kann dat e puer Stonnen daueren. D'Kurve vum Puls komme fir d'lescht a lues, 8 Deeg all 2 Stonnen, well Garmin no all Dag eenzel gefrot muss ginn: ee Joer dauert ongeféier 4 Deeg.
 
 Wann Garmin eng Paus freet, waart Health-y e bësse méi laang ewéi gefrot. Bis dohin ass **Elo ofruffen** ausgeschalt, an d'Säit seet, vu wéini un et nees geet.
