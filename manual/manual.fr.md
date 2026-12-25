@@ -177,7 +177,7 @@ Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites 
 | Unités | mg/dL ou mmol/L, °C ou °F, kg ou lb. Vous pouvez changer à tout moment ; les mesures sont converties. C'est aussi ici que vous activez les glucides pour l'alimentation |
 | Graphiques | Pour chaque type de mesure, la période de la carte dans Mesures et celle du grand graphique à l'ouverture, le graphique de glycémie affiché en premier, et si les médicaments au besoin montrent les jours ou les mois |
 | Rappels | Comment ils se répètent, ce qu'ils montrent, et un essai |
-| Verrouillage et widget | Qui peut ouvrir l'app, et ce que montre l'écran d'accueil. Voir plus bas |
+| Verrouillage et widget | Qui peut ouvrir l'app, ce qu'on peut y modifier, et ce que montre l'écran d'accueil. Voir plus bas |
 | Sauvegardes | Voir plus bas |
 | Garmin | Reprend ce que mesurent votre montre et votre balance Garmin. Voir plus bas |
 | Exporter | Le rapport pour le médecin (PDF), ou toutes les données dans un fichier pour d'autres programmes. Voir plus bas |
@@ -187,6 +187,8 @@ Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites 
 ### Verrouillage et widget
 
 Avec **Verrouiller l'app**, Health-y ne s'ouvre qu'avec votre doigt, votre visage ou le code du téléphone, demandés par Android. Quand vous quittez l'app, elle se reverrouille après le temps choisi, 1 minute au départ. Ce que vous étiez en train de saisir est toujours là après le déverrouillage. La liste des apps récentes n'en montre pas d'image non plus (avant Android 13, les captures d'écran sont alors impossibles aussi). Le téléphone doit avoir son propre verrouillage d'écran. Les rappels et leurs boutons continuent de fonctionner sans déverrouiller.
+
+Avec **Seulement Aujourd'hui et Mesures**, Health-y est en **mode verrouillé**. Il est fait pour un téléphone où tout est réglé et où personne ne doit rien changer par accident. Vous pouvez toujours cocher, saisir et corriger dans **Aujourd'hui** et **Mesures**, mais les tournées, les médicaments, les voyages et **Personnaliser** ont disparu. Les paramètres sont derrière le cadenas en haut à droite : maintenez-le jusqu'à ce qu'il devienne l'icône des paramètres, puis touchez-le dans les 3 secondes. C'est aussi là que vous désactivez le mode verrouillé. Toucher la notification d'une nouvelle version ouvre toujours la mise à jour ; celles des sauvegardes et de Garmin n'ouvrent qu'**Aujourd'hui**. Contrairement au verrouillage de l'app, ce mode ne demande pas de code : il protège des accidents, pas des autres personnes.
 
 Le **widget** sur l'écran d'accueil existe en trois styles : avec un anneau qui montre ce qui est déjà fait, en ligne avec toutes les tournées du jour, ou avec l'heure en grand sur votre couleur. Chacun montre la prochaine tournée du jour, son contenu, ce qui a été manqué et ce qui vient ensuite. Agrandissez-le pour en voir plus. Touchez-le pour ouvrir **Aujourd'hui**. Ajoutez-le avec **Ajouter à l'écran d'accueil** et le style de votre choix, ou en gardant le doigt sur l'écran d'accueil. S'il y a plusieurs personnes, il montre à qui est la tournée.
 
