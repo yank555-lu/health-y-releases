@@ -90,7 +90,9 @@ Eng **Ronn** ass dat, wat's de zu enger Auerzäit zesummen hëls a mëss, zum Be
 1. Tipp ënner **Ronnen** op **Moien, Mëtteg, Owend**, fir mat den üblechen dräi unzefänken, oder op **+** fir eng eegen.
 2. Tipp ënner **Medikamenter** op **+** an dro Numm, Stäerkt a Form an. Mat **An eng Ronn leeën** wiels de d'Ronn, de Moment (zum Beispill **Als éischt** oder **Virum Iessen**) an d'Quantitéit. Du kanns et an esou vill Ronnen leeën, wéi's de brauchs.
 3. Wiel d'**Deeg**: all Dag vun der Ronn, bestëmmten Wochendeeg oder all puer Deeg, zum Beispill all 2 Deeg vun engem Datum un. Wann se net an all Ronn d'selwecht sinn, da maach en Hokën bei **Aner Deeg fir all Ronn**.
-4. Tipp duerno ënner **Ronnen** op eng Ronn, fir alles an déi richteg Reiefolleg ze bréngen a mat **Derbäisetzen** derbäizeleeën, wat's de mëss. Och Medikamenter kanns de do derbäisetzen.
+4. Tipp duerno ënner **Ronnen** op de Bläistëft vun enger Ronn, fir alles an déi richteg Reiefolleg ze bréngen a mat **Derbäisetzen** derbäizeleeën, wat's de mëss. Och Medikamenter kanns de do derbäisetzen.
+
+D'Säit **Ronnen** weist deng Ronnen zougeklappt, mat der Zuel vun deem, wat geplangt ass. Tipp op eng, fir ze gesinn, wat dran ass. Medikamenter, déi pauséiert oder eriwwer sinn, stinn net dobäi; mat **Gestoppter weisen** ganz uewen erschéngen se a Gro an ouni Nummer.
 
 | An enger Ronn | Wat et mécht |
 | --- | --- |
