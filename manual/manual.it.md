@@ -90,7 +90,9 @@ Un **giro** è ciò che prendi e misuri insieme in un momento della giornata, pe
 1. In **Giri** tocca **Mattina, Mezzogiorno, Sera** per iniziare con i tre soliti, o **+** per uno tuo.
 2. In **Farmaci** tocca **+** e inserisci nome, dosaggio e forma. Con **Aggiungi a un giro** scegli il giro, il momento (per esempio **Per prima cosa** o **Prima del pasto**) e la quantità. Aggiungilo a tutti i giri che servono.
 3. Scegli i **Giorni**: tutti i giorni del giro, certi giorni della settimana o ogni tot giorni, per esempio ogni 2 giorni da una data. Se non sono gli stessi in ogni giro, spunta **Giorni diversi per ogni giro**.
-4. Di nuovo in **Giri**, tocca un giro per mettere tutto in ordine e aggiungere ciò che misuri con **Aggiungi**. Anche i farmaci si possono aggiungere lì.
+4. Di nuovo in **Giri**, tocca la matita di un giro per mettere tutto in ordine e aggiungere ciò che misuri con **Aggiungi**. Anche i farmaci si possono aggiungere lì.
+
+La pagina **Giri** mostra i tuoi giri chiusi, con quanto è in programma in ciascuno. Toccane uno per vedere cosa contiene. I farmaci in pausa o terminati non ci sono; con **Mostra i sospesi** in alto appaiono in grigio e senza numero.
 
 | In un giro | Cosa fa |
 | --- | --- |
