@@ -177,7 +177,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 | Unità | mg/dL o mmol/L, °C o °F, kg o lb. Puoi cambiare in qualsiasi momento; i valori vengono convertiti. Qui attivi anche i carboidrati per il cibo |
 | Grafici | Per ogni tipo di misurazione, il periodo della scheda in Misurazioni e quello con cui si apre il grafico grande, quale grafico della glicemia viene per primo, e se i farmaci al bisogno mostrano i giorni o i mesi |
 | Promemoria | Come si ripetono, cosa mostrano, e una prova |
-| Blocco e widget | Chi può aprire l'app, e cosa mostra la schermata Home. Vedi sotto |
+| Blocco e widget | Chi può aprire l'app, cosa si può modificare, e cosa mostra la schermata Home. Vedi sotto |
 | Backup | Vedi sotto |
 | Garmin | Riprende ciò che misurano il tuo orologio e la tua bilancia Garmin. Vedi sotto |
 | Esportare | Il rapporto per il medico (PDF), o tutti i dati in un file per altri programmi. Vedi sotto |
@@ -187,6 +187,8 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 ### Blocco dell'app e widget
 
 Con **Blocca l'app**, Health-y si apre solo con il tuo dito, il tuo viso o il PIN del telefono, chiesti da Android. Quando esci dall'app, si blocca di nuovo dopo il tempo scelto, all'inizio 1 minuto. Ciò che stavi scrivendo è ancora lì dopo lo sblocco. Anche l'elenco delle app recenti non ne mostra l'immagine (prima di Android 13, allora non sono possibili nemmeno gli screenshot). Il telefono deve avere un proprio blocco schermo. I promemoria e i loro pulsanti continuano a funzionare senza sbloccare.
+
+Con **Solo Oggi e Misurazioni**, Health-y è in **modalità bloccata**. È pensata per un telefono dove tutto è già impostato e nessuno deve cambiare qualcosa per sbaglio. In **Oggi** e **Misurazioni** puoi ancora spuntare, inserire e correggere tutto, ma giri, farmaci, viaggi e **Personalizza** non ci sono più. Le impostazioni sono dietro il lucchetto in alto a destra: tienilo premuto finché diventa l'icona delle impostazioni, poi toccalo entro 3 secondi. Lì puoi anche disattivare di nuovo la modalità bloccata. La notifica di una nuova versione apre ancora l'aggiornamento; quelle su backup e Garmin aprono solo **Oggi**. A differenza del blocco dell'app, questa modalità non chiede alcun PIN: protegge dagli errori, non dalle altre persone.
 
 Il **widget** sulla schermata Home esiste in tre stili: con un anello che mostra quanto è fatto oggi, come linea con tutti i giri del giorno, o con l'ora in grande sul tuo colore. Ognuno mostra il prossimo giro di oggi, il suo contenuto, ciò che è stato saltato per errore e ciò che viene dopo. Ingrandiscilo per vedere di più. Toccalo per aprire **Oggi**. Aggiungilo con **Aggiungi alla schermata Home** e lo stile che preferisci, o tenendo il dito sulla schermata Home. Con più persone, mostra di chi è il giro.
 
