@@ -90,7 +90,9 @@ Eine **Runde** ist, was du zu einer Tageszeit zusammen nimmst und misst, zum Bei
 1. Tippe unter **Runden** auf **Morgen, Mittag, Abend**, um mit den üblichen drei anzufangen, oder auf **+** für eine eigene.
 2. Tippe unter **Medis** auf **+** und trage Name, Stärke und Form ein. Mit **In eine Runde legen** wählst du die Runde, den Moment (zum Beispiel **Als Erstes** oder **Vor dem Essen**) und die Menge. Du kannst es in so viele Runden legen, wie du brauchst.
 3. Wähle die **Tage**: jeden Tag der Runde, bestimmte Wochentage oder alle paar Tage, zum Beispiel alle 2 Tage ab einem Datum. Sind sie nicht in jeder Runde gleich, hake **Andere Tage für jede Runde** an.
-4. Tippe unter **Runden** auf eine Runde, um alles in die richtige Reihenfolge zu bringen und mit **Hinzufügen** dazuzulegen, was du misst. Auch Medikamente lassen sich dort hinzufügen.
+4. Tippe unter **Runden** auf den Stift einer Runde, um alles in die richtige Reihenfolge zu bringen und mit **Hinzufügen** dazuzulegen, was du misst. Auch Medikamente lassen sich dort hinzufügen.
+
+Die Seite **Runden** zeigt deine Runden zugeklappt, mit der Zahl dessen, was geplant ist. Tippe auf eine, um zu sehen, was dazugehört. Pausierte und beendete Medikamente stehen nicht dabei; mit **Gestoppte anzeigen** ganz oben erscheinen sie in Grau und ohne Nummer.
 
 | In einer Runde | Was es macht |
 | --- | --- |
