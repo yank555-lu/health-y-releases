@@ -125,7 +125,7 @@ Medikamenter aus deemselwechten Moment vun enger Ronn ginn zesummen bestätegt. 
 
 Wat gemaach ass, weist säi Wäert oder en Hoken, wat iwwersprongen ass en ✕ a wat verpasst ass e rout **?**. E Miesswäert, deen's de mat **+** aginn oder importéiert hues, haakt déi selwecht Miessung an enger Ronn of, wann en net méi wéi 3 Stonnen vun der geplangter Zäit ewech ass; deen, deen am nootsten drun ass, zielt fir d'éischt. All déi aner stinn drënner bei **Och gemooss**. Beim Iessen ass et d'selwecht: e Mëttegiessen, dat's de mat **+** andréis, haakt dat geplangt of. Wann eppes gemaach ass, tipp op seng Zeil fir **Auerzäit änneren** a **Réckgängeg maachen**. En Dag mat iwwersprongene Saachen zielt als an der Rei.
 
-D'Kreesser uewen sinn d'Deeg. Scroll se esou wäit zeréck oder no vir, wéi's de wëlls, oder tipp op de Mount (oder hal en Dag gedréckt), fir en Datum ze wielen. **Haut** niewent dem Mount bréngt dech zeréck. Bei vergaangenen Deeg weist de Rank, wéi vill vum Plang gemaach gouf; feelt eppes, ass den Dag rout ausgefëllt (wat's de extra iwwersprongen hues, zielt net); tipp op en Dag, fir en ze kucken oder nozedroen, wat feelt. Deeg, déi nach kommen, weisen, wat ustoe wäert, a kënne just gekuckt ginn.
+D'Kreesser uewen sinn d'Deeg. Scroll se esou wäit zeréck oder no vir, wéi's de wëlls, oder tipp op de Mount (oder hal en Dag gedréckt), fir en Datum ze wielen. **Haut** niewent dem Mount bréngt dech zeréck. Bei vergaangenen Deeg weist de Rank, wéi vill vum Plang gemaach gouf; e kompletten Dag ass gréng ausgefëllt, a feelt eppes, rout (wat's de extra iwwersprongen hues, zielt net); tipp op en Dag, fir en ze kucken oder nozedroen, wat feelt. Deeg, déi nach kommen, weisen, wat ustoe wäert, a kënne just gekuckt ginn.
 
 ### Erënnerungen
 
