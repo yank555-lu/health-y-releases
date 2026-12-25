@@ -177,7 +177,7 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 | Units | mg/dL or mmol/L, °C or °F, kg or lb. You can switch at any time; readings are converted. Here you also switch on carbohydrates for food |
 | Graphs | For every kind of reading, the time the card in Readings shows and the time the large graph opens with, which blood sugar graph comes first, and whether medicines on demand show weekdays or months |
 | Reminders | How reminders repeat, what they show, and a test |
-| App lock & widget | Who can open the app, and what the home screen shows. See below |
+| App lock & widget | Who can open the app, what can be changed in it, and what the home screen shows. See below |
 | Backups | See below |
 | Garmin | Takes over what your Garmin watch and scale measure. See below |
 | Export | The doctor's report (PDF), or all data as a file for other programs. See below |
@@ -187,6 +187,8 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 ### App lock and widget
 
 With **Lock the app**, Health-y only opens with your finger, your face or the phone's PIN, as Android asks for them. When you leave the app, it locks again after the time you choose, 1 minute at first. What you were typing is still there after unlocking. The list of recent apps shows no picture of it either (before Android 13, that also means no screenshots). The phone needs a screen lock of its own for this. Reminders and their buttons keep working without unlocking.
+
+With **Only Today and Readings**, Health-y is in the **locked mode**. It's for a phone where everything is set up and nobody should change it by accident. You can still tick off, enter and correct everything in **Today** and **Readings**, but rounds, medicines, trips and **Personalize** are gone. The settings are behind the padlock at the top right: hold it until it turns into the settings icon, then tap it within 3 seconds. There you can also turn the locked mode off again. A tapped notification about a new version still opens the update; those about backups and Garmin only open **Today**. Unlike the app lock, the locked mode asks for no PIN: it protects from accidents, not from other people.
 
 The **widget** on the home screen comes in three looks: with a ring that shows how much of today is done, as a timeline with all rounds of the day, or with a large time on your accent color. Each shows the next round of today, what's in it, what was missed and what comes after. Make it larger to see more. Tap it to open **Today**. Add it with **Add to the home screen** and the look you like, or by holding your finger on the home screen. With several people, it shows whose round it is.
 
