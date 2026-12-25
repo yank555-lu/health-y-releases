@@ -178,17 +178,19 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 | Graphs | For every kind of reading, the time the card in Readings shows and the time the large graph opens with, which blood sugar graph comes first, and whether medicines on demand show weekdays or months |
 | Reminders | How reminders repeat, what they show, and a test |
 | App lock & widget | Who can open the app, what can be changed in it, and what the home screen shows. See below |
-| Backups | See below |
 | Garmin | Takes over what your Garmin watch and scale measure. See below |
 | Export | The doctor's report (PDF), or all data as a file for other programs. See below |
 | Import & delete | Takes over readings from an Excel file, or deletes them all. See below |
+| Backups | See below |
 | Updates & about | Update check, notifications, tour, this manual, About |
 
 ### App lock and widget
 
 With **Lock the app**, Health-y only opens with your finger, your face or the phone's PIN, as Android asks for them. When you leave the app, it locks again after the time you choose, 1 minute at first. What you were typing is still there after unlocking. The list of recent apps shows no picture of it either (before Android 13, that also means no screenshots). The phone needs a screen lock of its own for this. Reminders and their buttons keep working without unlocking.
 
-With **Only Today and Readings**, Health-y is in the **locked mode**. It's for a phone where everything is set up and nobody should change it by accident. You can still tick off, enter and correct everything in **Today** and **Readings**, but rounds, medicines, trips and **Personalize** are gone. The settings are behind the padlock at the top right: hold it until it turns into the settings icon, then tap it within 3 seconds. There you can also turn the locked mode off again. A tapped notification about a new version still opens the update; those about backups and Garmin only open **Today**. Unlike the app lock, the locked mode asks for no PIN: it protects from accidents, not from other people.
+With **Only Today and Readings**, Health-y is in the **locked mode**. It's for a phone where everything is set up and nobody should change it by accident. You can still tick off, enter and correct everything in **Today** and **Readings**, but rounds, medicines, trips and **Personalize** are gone. The rest is behind the padlock at the top right: hold it until it opens, then tap it within 3 seconds. Now the whole app is there, settings included, and the padlock stays open. Tap it to lock again. It also locks by itself: together with the app lock, or without one after 5 minutes away from the app, and always after a restart. A value you're entering stays. To turn the locked mode off, open the padlock and go to **Settings**. A tapped notification about a new version still opens the update; those about backups and Garmin only open **Today**. Unlike the app lock, the locked mode asks for no PIN: it protects from accidents, not from other people.
+
+The **easy mode** goes further, for someone who isn't at home with apps. It includes the locked mode and shows a single page: what's to do now, in large letters. For medicines there's **All taken**, or **Not all taken** to tick off which ones were; the others stay open, or you choose **Skip the rest**. Values are typed with large keys, and a meal takes one tap on **Eaten**. The next thing follows by itself. What was missed comes first, in red. **Undo** takes the last answer back for 5 minutes. When there's nothing to do, the page says so, with the time of the next round. **Do it now already** opens that one before its time, and **What was today?** shows the day to look at. Medicines on demand and measurements outside the rounds can't be entered in the easy mode. For anything else, open the padlock: the whole app shows, and the easy page comes back when it locks.
 
 The **widget** on the home screen comes in three looks: with a ring that shows how much of today is done, as a timeline with all rounds of the day, or with a large time on your accent color. Each shows the next round of today, what's in it, what was missed and what comes after. Make it larger to see more. Tap it to open **Today**. Add it with **Add to the home screen** and the look you like, or by holding your finger on the home screen. With several people, it shows whose round it is.
 
@@ -330,7 +332,7 @@ If an automatic backup still fails after a few tries, a notification says where 
 
 ### Restoring
 
-**Restore** lists the backups in a destination, or lets you pick **A file…**. For an encrypted backup, the app uses your current password, or asks for the one it was made with. The backup is checked first; then all people, readings, medication and settings are replaced by it. Destinations and Garmin keys that aren't on this phone yet are added; those that are stay as they are. An added destination is switched off, so that two phones don't write to the same place by accident: switch it on when you want it. A folder on the phone has to be chosen again, and a password that wasn't in the backup entered: tap the destination for that.
+**Restore** lists the backups in a destination, or lets you pick **A file…**. The encrypted ones have a lock. For an encrypted backup, the app uses your current password, or asks for the one it was made with. The backup is checked first; then all people, readings, medication and settings are replaced by it. Destinations and Garmin keys that aren't on this phone yet are added; those that are stay as they are. An added destination is switched off, so that two phones don't write to the same place by accident: switch it on when you want it. A folder on the phone has to be chosen again, and a password that wasn't in the backup entered: tap the destination for that.
 
 ## Tips
 
