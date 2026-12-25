@@ -125,7 +125,7 @@ I farmaci dello stesso momento di un giro si confermano insieme. Togli la spunta
 
 Ciò che è fatto mostra il valore o una spunta, ciò che è saltato di proposito una ✕ e ciò che è saltato un **?** rosso. Una misurazione aggiunta con **+** o importata spunta la stessa misurazione di un giro se è stata fatta entro 3 ore dall'ora prevista, la più vicina per prima. Tutte le altre sono elencate sotto, in **Misurato anche**. Lo stesso vale per il cibo: un pranzo aggiunto con **+** spunta il pranzo previsto. Quando qualcosa è fatto, tocca la sua riga per **Cambia l'ora** e **Annulla**. Un giorno con cose saltate vale come in ordine.
 
-I cerchi in alto sono i giorni. Scorrili indietro o avanti quanto vuoi, o tocca il mese (o tieni premuto un giorno) per scegliere una data. **Oggi** accanto al mese ti riporta indietro. Nei giorni passati l'anello mostra quanto del piano è stato fatto; se manca qualcosa, il giorno è riempito di rosso (ciò che hai saltato apposta non conta); tocca un giorno per vederlo o per completare ciò che manca. I giorni futuri mostrano cosa è in programma e si possono solo guardare.
+I cerchi in alto sono i giorni. Scorrili indietro o avanti quanto vuoi, o tocca il mese (o tieni premuto un giorno) per scegliere una data. **Oggi** accanto al mese ti riporta indietro. Nei giorni passati l'anello mostra quanto del piano è stato fatto; un giorno completo è riempito di verde, e se manca qualcosa, di rosso (ciò che hai saltato apposta non conta); tocca un giorno per vederlo o per completare ciò che manca. I giorni futuri mostrano cosa è in programma e si possono solo guardare.
 
 ### Promemoria
 
