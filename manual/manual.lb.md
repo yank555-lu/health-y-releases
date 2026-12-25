@@ -177,7 +177,7 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 | Eenheeten | mg/dL oder mmol/L, °C oder °F, kg oder lb. Du kanns zu all Moment wiesselen; d'Wäerter ginn ëmgerechent. Hei schalts de och d'Kuelenhydrater beim Iessen un |
 | Grafiken | Fir all Zort Miesswäert: wéi eng Zäit d'Kaart ënner Miesswäerter weist a mat wéi enger déi grouss Grafik opgeet, wéi eng Bluttzocker-Grafik als éischt kënnt, an ob Medikamenter bei Bedarf Wochendeeg oder Méint weisen |
 | Erënnerungen | Wéi se sech widderhuelen, wat se weisen, an en Test |
-| App-Spär & Widget | Wien d'App opmaache kann, a wat de Startecran weist. Kuck hei drënner |
+| App-Spär & Widget | Wien d'App opmaache kann, wat een dran ännere kann, a wat de Startecran weist. Kuck hei drënner |
 | Backupen | Kuck hei drënner |
 | Garmin | Iwwerhëlt, wat deng Garmin-Auer an -Wo moossen. Kuck hei drënner |
 | Exportéieren | De Rapport fir den Dokter (PDF), oder all Donnéeën als Datei fir aner Programmer. Kuck hei drënner |
@@ -187,6 +187,8 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 ### App-Spär a Widget
 
 Mat **App spären** geet Health-y just mat dengem Fanger, dengem Gesiicht oder dem PIN vum Handy op, esou wéi Android dono freet. Wann's de d'App verléiss, späert se sech no der gewielter Zäit nees, am Ufank 1 Minutt. Wat's de grad agetippt hues, ass nom Entspären nach do. Och d'Lëscht vun de leschten Appe weist kee Bild dovun (virun Android 13 sinn dann och keng Screenshots méiglech). Den Handy brauch dofir eng eegen Ecranspär. Erënnerungen an hir Knäppercher funktionéiere weider, ouni ze entspären.
+
+Mat **Just Haut a Miesswäerter** ass Health-y am **gespaarte Modus**. Dee ass fir en Handy geduecht, wou alles ageriicht ass a keen aus Versinn eppes ännere soll. An **Haut** a **Miesswäerter** kanns de weider alles ofhaken, androen a verbesseren, mee Ronnen, Medikamenter, Reesen an **Upassen** si fort. D'Astellunge sinn hannert dem Schlass uewe riets: hal et gedréckt, bis dat d'Symbol vun den Astellungen doraus gëtt, an tipp et dann bannent 3 Sekonnen un. Do schalts de de gespaarte Modus och nees aus. D'Benoriichtegung iwwer eng nei Versioun mécht weider den Update op; déi iwwer Backupen a Garmin maachen just **Haut** op. Anescht wéi d'App-Spär freet dëse Modus no kengem PIN: e schützt virun engem Versinn, net virun anere Leit.
 
 De **Widget** um Startecran gëtt et an dräi Zorten: mat engem Rank, dee weist, wéi vill vun haut gemaach ass, als Linn mat all de Ronne vum Dag, oder mat enger grousser Auerzäit op denger Akzentfaarf. All eenzele weist déi nächst Ronn vun haut, wat dran ass, wat verpasst gouf a wat duerno kënnt. Maach en méi grouss, fir méi ze gesinn. Tipp drop, fir **Haut** opzemaachen. Lee en mat **Op de Startecran leeën** an der Zort, déi s de wëlls, dohin, oder andeems de de Fanger um Startecran häls. Bei méi Persoune weist en, wiem seng Ronn et ass.
 
