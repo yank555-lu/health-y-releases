@@ -279,6 +279,8 @@ If you take a tick away, that kind is no longer loaded; what's already there sta
 
 **Get new data every day** does it once a day, at 11:00 at first, so that the night is there. **Get now** does it at once. The last few days are asked for again each time, as Garmin sometimes corrects them.
 
+Just stepped on the scale? When you enter a weight, also from a round, **Get from Garmin** asks for today's weight at once and fills it in with the time you were weighed. Check it, then tap **Save**. The button is there as long as **Weight** is ticked and Garmin takes your key. If Garmin has nothing from today yet, wait until the scale has sent it to Garmin Connect.
+
 Older data follows bit by bit in the background, from the newest to the oldest, until there is nothing older. That can take a few hours for many years. The curves of the pulse come last and slowly, 8 days every 2 hours, as Garmin has to be asked for each day on its own: a year takes about 4 days.
 
 If Garmin asks for a pause, Health-y waits a little longer than asked. Until then **Get now** is off, and the page says from when it works again.
