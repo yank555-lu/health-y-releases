@@ -177,7 +177,7 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 | Einheiten | mg/dL oder mmol/L, °C oder °F, kg oder lb. Du kannst jederzeit wechseln; die Werte werden umgerechnet. Hier schaltest du auch die Kohlenhydrate beim Essen ein |
 | Grafiken | Für jede Art von Messwert: welche Zeit die Karte unter Messwerte zeigt und mit welcher die große Grafik öffnet, welche Blutzucker-Grafik zuerst kommt, und ob Medikamente bei Bedarf Wochentage oder Monate zeigen |
 | Erinnerungen | Wie sie sich wiederholen, was sie zeigen, und ein Test |
-| App-Sperre & Widget | Wer die App öffnen kann, und was der Startbildschirm zeigt. Siehe unten |
+| App-Sperre & Widget | Wer die App öffnen kann, was man darin ändern kann, und was der Startbildschirm zeigt. Siehe unten |
 | Sicherungen | Siehe unten |
 | Garmin | Übernimmt, was deine Garmin-Uhr und -Waage messen. Siehe unten |
 | Exportieren | Der Bericht für den Arzt (PDF), oder alle Daten als Datei für andere Programme. Siehe unten |
@@ -187,6 +187,8 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 ### App-Sperre und Widget
 
 Mit **App sperren** öffnet sich Health-y nur mit deinem Finger, deinem Gesicht oder der PIN des Handys, so wie Android danach fragt. Wenn du die App verlässt, sperrt sie sich nach der gewählten Zeit wieder, am Anfang 1 Minute. Was du gerade eingegeben hast, ist nach dem Entsperren noch da. Auch die Liste der letzten Apps zeigt kein Bild davon (vor Android 13 sind dann auch keine Screenshots möglich). Das Handy braucht dafür eine eigene Bildschirmsperre. Erinnerungen und ihre Knöpfe funktionieren weiter, ohne zu entsperren.
+
+Mit **Nur Heute und Messwerte** ist Health-y im **gesperrten Modus**. Er ist für ein Handy gedacht, auf dem alles eingerichtet ist und niemand aus Versehen etwas ändern soll. In **Heute** und **Messwerte** kannst du weiter alles abhaken, eintragen und korrigieren, aber Runden, Medikamente, Reisen und **Anpassen** sind weg. Die Einstellungen sind hinter dem Schloss oben rechts: Halte es, bis daraus das Symbol der Einstellungen wird, und tippe es dann innerhalb von 3 Sekunden an. Dort schaltest du den gesperrten Modus auch wieder aus. Die Benachrichtigung über eine neue Version öffnet weiterhin das Update; die über Backups und Garmin öffnen nur **Heute**. Anders als die App-Sperre fragt dieser Modus nach keiner PIN: Er schützt vor Versehen, nicht vor anderen Personen.
 
 Das **Widget** auf dem Startbildschirm gibt es in drei Arten: mit einem Ring, der zeigt, wie viel von heute erledigt ist, als Linie mit allen Runden des Tages, oder mit großer Uhrzeit auf deiner Akzentfarbe. Jedes zeigt die nächste Runde von heute, was dazugehört, was verpasst wurde und was danach kommt. Mach es größer, um mehr zu sehen. Tippe darauf, um **Heute** zu öffnen. Füge es mit **Zum Startbildschirm hinzufügen** und der Art deiner Wahl hinzu, oder indem du den Finger auf dem Startbildschirm hältst. Bei mehreren Personen zeigt es, wessen Runde es ist.
 
