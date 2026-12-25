@@ -279,6 +279,8 @@ Si vous décochez un type, il n'est plus chargé ; ce qui est déjà là reste.
 
 **Récupérer les nouvelles données chaque jour** le fait une fois par jour, à 11:00 au départ, pour que la nuit y soit. **Récupérer maintenant** le fait tout de suite. Les derniers jours sont redemandés à chaque fois, car Garmin les corrige parfois.
 
+Vous venez de vous peser ? Quand vous saisissez un poids, aussi depuis une tournée, **Récupérer de Garmin** demande tout de suite le poids d'aujourd'hui et le remplit avec l'heure de la pesée. Vérifiez-le, puis touchez **Enregistrer**. Le bouton est là tant que **Poids** est coché et que Garmin accepte votre clé. Si Garmin n'a encore rien d'aujourd'hui, attendez que la balance l'ait envoyé à Garmin Connect.
+
 Les données plus anciennes suivent petit à petit en arrière-plan, des plus récentes aux plus anciennes, jusqu'à ce qu'il n'y en ait plus. Pour de nombreuses années, cela peut prendre quelques heures. Les courbes du pouls viennent en dernier et lentement, 8 jours toutes les 2 heures, car il faut demander chaque jour séparément à Garmin : une année prend environ 4 jours.
 
 Si Garmin demande une pause, Health-y attend un peu plus longtemps que demandé. Jusque-là, **Récupérer maintenant** est désactivé, et la page indique à partir de quand il fonctionne à nouveau.
