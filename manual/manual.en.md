@@ -40,7 +40,7 @@ In **Today**, tap **+** and choose what you measured. The numbers start at your 
 | Weight | |
 | Blood oxygen | The pulse, if you know it |
 
-**Several readings in a row**, for blood pressure or temperature (in both ears, for example): tap **Measured again** and enter the next one. They count as one reading, with their average. For temperature, each one has its own place: the first two are suggested as right and left ear. In **Settings > Units** you choose the other order, or always the same place.
+**Several readings in a row**, for blood pressure or temperature (in both ears, for example): tap **Measured again** and enter the next one. They count as one reading, with their average. For temperature, each one has its own place: the right ear is suggested for the first one, the left ear for the second. In **Settings > Units** you choose the other order, or always the same place (then nothing is suggested for the first one).
 
 **With a Bluetooth blood pressure monitor, thermometer or oximeter**, the numbers come by themselves. See [Measuring devices](#measuring-devices).
 
@@ -317,7 +317,7 @@ From then on, open the page to enter a blood pressure, a temperature or your blo
 
 **Measured without the phone?** Only the reading taken just now is filled in. Older ones that the device has stored are left out, even if it sends them along; enter those by hand. If its clock is off by more than 5 minutes, Health-y asks whether the reading was just now (not in the easy mode); set the clock then (Health-y does that itself for the PO 60).
 
-**Which device was it?** Health-y notes it with each reading that comes from a device, and with the weights from Garmin; it's in the exports too. When you type a value, choose the **Device** yourself on the reading's page, now or later. For one that has no Bluetooth, such as the monitor at your office, tap **Add without Bluetooth** in **Settings > Measuring devices** and give it a name. If you remove a device, its readings keep the name.
+**Which device was it?** Health-y notes it with each reading that comes from a device, and with the weights from Garmin; it's in the list under the graph and in the exports too. When you type a value, choose the **Device** yourself on the reading's page, now or later. For one that has no Bluetooth, such as the monitor at your office, tap **Add without Bluetooth** in **Settings > Measuring devices** and give it a name. If you remove a device, its readings keep the name.
 
 **Good to know:** many devices send a reading to one app only and then delete it. So close the device's own app. After changing the batteries, connect a blood pressure monitor again. The list of devices is in backups, with their names and Bluetooth addresses, but not the connection itself: on a new phone, connect them once more. Health-y then knows them again, or asks whether it's one of the old ones.
 
