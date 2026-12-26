@@ -1,6 +1,6 @@
 # Bedienungsanleitung für Health-y
 
-Health-y ist ein Notizbuch für deine Gesundheit: Blutdruck, Blutzucker, Temperatur, Gewicht und Medikamente mit Erinnerungen, für eine oder mehrere Personen. Alles bleibt auf deinem Handy und an den Speicherorten, die du auswählst.
+Health-y ist ein Notizbuch für deine Gesundheit: Blutdruck, Blutzucker, Temperatur, Gewicht, Sauerstoff im Blut und Medikamente mit Erinnerungen, für eine oder mehrere Personen. Alles bleibt auf deinem Handy und an den Speicherorten, die du auswählst.
 
 Health-y ist kein Medizinprodukt und gibt keinen medizinischen Rat. Die App vergleicht deine Zahlen nur mit Grenzen. Sprich mit deinem Arzt über deine Werte, und wähle im Notfall die 112.
 
@@ -38,10 +38,11 @@ Tippe in **Heute** auf **+** und wähle, was du gemessen hast. Die Zahlen beginn
 | Blutzucker | Zeitpunkt: nüchtern, vor oder nach dem Essen, vor dem Schlafen. Gemessen mit: Finger, CGM (ein Sensor) oder Labor; was du meistens benutzt, stellst du unter **Einstellungen > Personen** ein |
 | Temperatur | Wo gemessen wurde, zum Beispiel im rechten oder linken Ohr |
 | Gewicht | |
+| Sauerstoff im Blut | Den Puls, wenn du ihn kennst |
 
 **Mehrere Messungen hintereinander**, beim Blutdruck oder bei der Temperatur (zum Beispiel in beiden Ohren): Tippe auf **Nochmals gemessen** und trage die nächste ein. Sie zählen als eine Messung, mit ihrem Mittelwert. Bei der Temperatur hat jede ihre eigene Stelle: Für die ersten beiden werden rechtes und linkes Ohr vorgeschlagen. In **Einstellungen > Einheiten** wählst du die andere Reihenfolge oder immer dieselbe Stelle.
 
-**Mit einem Blutdruckmessgerät oder Thermometer mit Bluetooth** kommen die Zahlen von selbst. Siehe [Messgeräte](#messgeräte).
+**Mit einem Blutdruckmessgerät, Thermometer oder Pulsoximeter mit Bluetooth** kommen die Zahlen von selbst. Siehe [Messgeräte](#messgeräte).
 
 **Ungewöhnliche Werte:** Wenn eine Zahl nach einem Tippfehler oder der falschen Einheit aussieht oder die Zeit in der Zukunft liegt, fragt Health-y vor dem Speichern **Stimmt das?** Du kannst immer trotzdem speichern.
 
@@ -59,7 +60,7 @@ Eine Mahlzeit kann auch ein Schritt einer Runde sein: Tippe unter **Runden** auf
 
 **Messwerte** hat eine Karte für alles, was du misst, und für jedes Medikament, das du nimmst. Was du zum ersten Mal benutzt, bekommt seine Karte am Ende.
 
-In den kleinen Grafiken von Blutzucker, Temperatur und Gewicht zeigt ein grüner Streifen hinter der Linie den Bereich, in dem du sein solltest: dein Zielbereich beim Blutzucker, 36,1 bis 37,2 °C bei der Temperatur (üblich bei gesunden Erwachsenen) und bis zu 1 kg über oder unter deinem Zielgewicht. Bist du noch weit vom Zielgewicht entfernt, fehlt der Streifen.
+In den kleinen Grafiken von Blutzucker, Temperatur, Gewicht und Sauerstoff im Blut zeigt ein grüner Streifen hinter der Linie den Bereich, in dem du sein solltest: dein Zielbereich beim Blutzucker, 36,1 bis 37,2 °C bei der Temperatur (üblich bei gesunden Erwachsenen), 95 bis 100 % beim Sauerstoff im Blut (üblich bei gesunder Lunge) und bis zu 1 kg über oder unter deinem Zielgewicht. Bist du noch weit vom Zielgewicht entfernt, fehlt der Streifen.
 
 Die Karte eines Medikaments in einer Runde zeigt die letzten 7 Tage, mit der genommenen Menge unter jedem Tag: ein Haken für genommen, ✕ für übersprungen, ein rotes **?** für verpasst, ein leerer Kreis für heute noch offen, und ein kleiner Punkt, wenn nichts zu nehmen war. Hast du es eine Woche lang nicht genommen, steht dort nur, wann zuletzt. Bei einem Medikament bei Bedarf zeigt die Karte stattdessen die letzten 6 Monate, mit der Gesamtmenge jedes Monats, und wann du es zuletzt genommen hast. Möchtest du auch dort lieber die Tage, ändere es unter **Einstellungen > Grafiken**. Tippe auf eine Karte für die Liste, wann du es genommen, übersprungen oder verpasst hast, nach Monaten. Tippe dort auf eine Zeile, um sie zu korrigieren, oder oben auf den Stift, um das Medikament zu ändern.
 
@@ -168,7 +169,7 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 - **Blutdruck** hat drei Grenzen für jede der beiden Zahlen, das ergibt vier Stufen: **Niedrig** bis einschließlich seiner Grenze (≤), **Erhöht** und **Hoch** über ihrer (>), und **Normal** dazwischen. Du kannst auch nur einige eintragen. Wo du **Erhöht** oder **Hoch** leer lässt, gelten die europäischen Grenzen für Messungen zu Hause, die grau im Feld stehen: erhöht ab 120/70, hoch ab 135/85. Für niedrige Werte gibt es keine. Es zählt die schlechtere der beiden Zahlen.
 - **Gewicht** kann ein Ziel haben; der Tab Messwerte zeigt den Abstand dazu.
 - **Schlafziel** gibt es mit [Garmin](#garmin). **Von Garmin** ist, was es für jede Nacht berechnet, meist 7 bis 9 Stunden. Oder wähle eine Zeit, die für alle Nächte gleich ist; die von Garmin steht dann als kleiner Punkt auf jedem Balken.
-- **Temperatur** wird nicht bewertet.
+- **Temperatur** und **Sauerstoff im Blut** werden nicht bewertet.
 
 ## Einstellungen
 
@@ -181,7 +182,7 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 | Erinnerungen | Wie sie sich wiederholen, was sie zeigen, und ein Test |
 | App-Sperre & Widget | Wer die App öffnen kann, was man darin ändern kann, und was der Startbildschirm zeigt. Siehe unten |
 | Garmin | Übernimmt, was deine Garmin-Uhr und -Waage messen. Siehe unten |
-| Messgeräte | Übernimmt die Werte direkt von Blutdruckmessgeräten und Thermometern mit Bluetooth. Siehe unten |
+| Messgeräte | Übernimmt die Werte direkt von Blutdruckmessgeräten, Thermometern und Pulsoximetern mit Bluetooth. Siehe unten |
 | Exportieren | Der Bericht für den Arzt (PDF), oder alle Daten als Datei für andere Programme. Siehe unten |
 | Importieren & löschen | Übernimmt Messwerte aus einer Excel-Datei oder löscht alle. Siehe unten |
 | Sicherungen | Siehe unten |
@@ -193,7 +194,7 @@ Mit **App sperren** öffnet sich Health-y nur mit deinem Finger, deinem Gesicht 
 
 Mit **Nur Heute und Messwerte** ist Health-y im **gesperrten Modus**. Er ist für ein Handy gedacht, auf dem alles eingerichtet ist und niemand aus Versehen etwas ändern soll. In **Heute** und **Messwerte** kannst du weiter alles abhaken, eintragen und korrigieren, aber Runden, Medikamente, Reisen und **Anpassen** sind weg. Der Rest ist hinter dem Schloss oben rechts: Halte es, bis es aufgeht, und tippe es dann innerhalb von 3 Sekunden an. Jetzt ist die ganze App da, auch die Einstellungen, und das Schloss bleibt offen. Tippe es an, um wieder zu sperren. Es geht auch von selbst zu: mit der App-Sperre, oder ohne sie nach 5 Minuten außerhalb der App, und immer nach einem Neustart. Ein Wert, den du gerade eingibst, bleibt. Schaltest du den Modus ein, ist das Schloss noch offen und du kannst weiter alles einrichten: Tippe es an, damit er beginnt, oder lass es von selbst zugehen. Um den gesperrten Modus auszuschalten, öffne das Schloss und geh in die **Einstellungen**. Die Benachrichtigung über eine neue Version öffnet weiterhin das Update; die über Backups und Garmin öffnen nur **Heute**. Anders als die App-Sperre fragt dieser Modus nach keiner PIN: Er schützt vor Versehen, nicht vor anderen Personen. Soll er danach fragen, schalte **Mit Finger oder PIN entsperren** ein, unter den Modi, sobald einer an ist. Hältst du das Schloss, wird dann gleich nach deinem Finger, deinem Gesicht oder der PIN des Handys gefragt, statt dass du es antippst. Das Handy braucht dafür eine eigene Bildschirmsperre.
 
-Der **einfache Modus** geht weiter, für jemanden, der mit Apps nicht vertraut ist. Er schließt den gesperrten Modus ein und zeigt eine einzige Seite: was jetzt zu tun ist, in großer Schrift. Für Medikamente gibt es **Alles genommen**, oder **Nicht alles genommen**, um die genommenen abzuhaken; die anderen bleiben offen, oder du wählst **Den Rest überspringen**. Bevor etwas übersprungen wird, fragt die Seite noch einmal nach. Werte tippst du mit großen Tasten, und eine Mahlzeit bestätigst du mit **Gegessen**. Das Nächste kommt von selbst. Was verpasst wurde, kommt zuerst, in Rot. Antwortest du, dass es genommen, gegessen oder gemessen ist, wählst du zwischen **Gerade eben** und der geplanten Zeit. **Zurück** neben der letzten Antwort nimmt sie 5 Minuten lang zurück. Wenn nichts zu tun ist, sagt die Seite das, mit der Uhrzeit der nächsten Runde. **Schon jetzt machen** öffnet sie vor ihrer Zeit (**Zurück** schließt sie wieder), und **Was war heute?** zeigt den Tag mit den gemessenen Werten. Bei Blutdruck und Temperatur fügt **Nochmal messen** eine weitere Messung für den Mittelwert hinzu, und **Zurück** nimmt sie wieder weg. Um zwischendurch etwas zu messen, tippe oben auf **+** und wähle, was. Vertan? Unter **Was war heute?** steht die Messung bei **Auch gemessen**; tippe darauf, um sie zu löschen. Medikamente bei Bedarf lassen sich im einfachen Modus nicht eintragen. Für alles andere öffnest du das Schloss: Dann ist die ganze App da, und die einfache Seite kommt zurück, wenn es zugeht.
+Der **einfache Modus** geht weiter, für jemanden, der mit Apps nicht vertraut ist. Er schließt den gesperrten Modus ein und zeigt eine einzige Seite: was jetzt zu tun ist, in großer Schrift. Für Medikamente gibt es **Alles genommen**, oder **Nicht alles genommen**, um die genommenen abzuhaken; die anderen bleiben offen, oder du wählst **Den Rest überspringen**. Bevor etwas übersprungen wird, fragt die Seite noch einmal nach. Werte tippst du mit großen Tasten, und eine Mahlzeit bestätigst du mit **Gegessen**. Das Nächste kommt von selbst. Was verpasst wurde, kommt zuerst, in Rot. Antwortest du, dass es genommen, gegessen oder gemessen ist, wählst du zwischen **Gerade eben** und der geplanten Zeit. **Zurück** neben der letzten Antwort nimmt sie 5 Minuten lang zurück. Wenn nichts zu tun ist, sagt die Seite das, mit der Uhrzeit der nächsten Runde. **Schon jetzt machen** öffnet sie vor ihrer Zeit (**Zurück** schließt sie wieder), und **Was war heute?** zeigt den Tag mit den gemessenen Werten. Bei Blutdruck und Temperatur fügt **Nochmal messen** eine weitere Messung für den Mittelwert hinzu, und **Zurück** nimmt sie wieder weg. Um zwischendurch etwas zu messen, tippe oben auf **+** und wähle, was. Vertan? Tippe unter **Was war heute?** auf die Zeile: Was zu einer Runde gehört, ist dann wieder offen, und was bei **Auch gemessen** steht, wird gelöscht. Vorher fragt die Seite nach. Medikamente bei Bedarf lassen sich im einfachen Modus nicht eintragen. Für alles andere öffnest du das Schloss: Dann ist die ganze App da, und die einfache Seite kommt zurück, wenn es zugeht.
 
 Das **Widget** auf dem Startbildschirm gibt es in drei Arten: mit einem Ring, der zeigt, wie viel von heute erledigt ist, als Linie mit allen Runden des Tages, oder mit großer Uhrzeit auf deiner Akzentfarbe. Jedes zeigt die nächste Runde von heute, was dazugehört, was verpasst wurde und was danach kommt. Mach es größer, um mehr zu sehen. Tippe darauf, um **Heute** zu öffnen. Füge es mit **Zum Startbildschirm hinzufügen** und der Art deiner Wahl hinzu, oder indem du den Finger auf dem Startbildschirm hältst. Bei mehreren Personen zeigt es, wessen Runde es ist.
 
@@ -245,7 +246,7 @@ Die Einheiten werden an der Größe der Werte erkannt (mg/dL oder mmol/L, °C od
 
 ### Alle Messwerte löschen
 
-Auf derselben Seite entfernt **Alle löschen** alle Messwerte einer Person: Blutdruck, Blutzucker, Temperatur und Gewicht. Zur Sicherheit musst du **ja** eintippen. Nur eine Sicherung bringt sie zurück. Gewichte von Garmin werden wieder geladen, solange das eingeschaltet ist. Runden und Medikamente bleiben; geplante Messungen sind wieder offen.
+Auf derselben Seite entfernt **Alle löschen** alle Messwerte einer Person: Blutdruck, Blutzucker, Temperatur, Gewicht und Sauerstoff im Blut. Zur Sicherheit musst du **ja** eintippen. Nur eine Sicherung bringt sie zurück. Gewichte von Garmin werden wieder geladen, solange das eingeschaltet ist. Runden und Medikamente bleiben; geplante Messungen sind wieder offen.
 
 ## Garmin
 
@@ -296,21 +297,25 @@ Bittet Garmin um eine Pause, wartet Health-y etwas länger als verlangt. Bis dah
 
 ## Messgeräte
 
-Health-y kann die Werte direkt von Blutdruckmessgeräten und Thermometern mit Bluetooth übernehmen, ohne andere App. Das geht mit Messgeräten, die dem Bluetooth-Standard für Blutdruck oder Temperatur folgen; das tun nicht alle. Das Braun ThermoScan 7+ Connect hat seinen eigenen Weg, den Health-y auch kennt.
+Health-y kann die Werte direkt von Blutdruckmessgeräten, Thermometern und Pulsoximetern mit Bluetooth übernehmen, ohne andere App. Das geht mit Messgeräten, die dem Bluetooth-Standard für Blutdruck oder Temperatur folgen; das tun nicht alle. Das Braun ThermoScan 7+ Connect und das Pulsoximeter Beurer PO 60 haben je ihren eigenen Weg, den Health-y auch kennt.
 
 1. Schalte in Android den Standort ein: Er wird gebraucht, um das Messgerät zu finden, nicht um zu wissen, wo du bist.
 2. Halte die Starttaste des Messgeräts, bis es zum Koppeln bereit ist. Manche zeigen dann „Pr“ oder „bt“. Zeigt es beim Verbinden einen Code, tippe ihn auf dem Handy ein.
-3. Tippe in **Einstellungen > Messgeräte** auf **Messgerät verbinden**, erlaube Geräte in der Nähe und wähle dein Messgerät. Du kannst mehrere Messgeräte auf die gleiche Weise verbinden; Health-y wartet auf die angehakten, und der Papierkorb entfernt eines.
+3. Tippe in **Einstellungen > Messgeräte** auf **Messgerät verbinden**, erlaube Geräte in der Nähe und wähle dein Messgerät. Du kannst mehrere Messgeräte auf die gleiche Weise verbinden; Health-y wartet auf die angehakten, der Stift gibt einem einen anderen Namen, zum Beispiel wem es gehört, und der Papierkorb entfernt eines.
 
-Danach öffnest du die Seite, um einen Blutdruck oder eine Temperatur einzutragen, auch aus einer Runde oder im einfachen Modus, und misst. Werte und Uhrzeit füllen sich von selbst aus; prüfe sie und tippe auf **Speichern**. Misst du noch einmal, solange die Seite offen ist, kommen die nächsten Werte darunter und zählen für den Mittelwert. Der Bildschirm bleibt so lange 10 Minuten an.
+Danach öffnest du die Seite, um einen Blutdruck, eine Temperatur oder den Sauerstoff im Blut einzutragen, auch aus einer Runde oder im einfachen Modus, und misst. Werte und Uhrzeit füllen sich von selbst aus; prüfe sie und tippe auf **Speichern**. Misst du noch einmal, solange die Seite offen ist, kommen die nächsten Werte darunter und zählen für den Mittelwert. Der Bildschirm bleibt so lange 10 Minuten an.
 
 **Thermometer:** Viele sind nur ein paar Sekunden nach dem Messen erreichbar, öffne also zuerst die Seite. Health-y notiert auch, wo gemessen wurde, wenn das Thermometer es sagt.
 
 **Braun ThermoScan 7+ Connect:** Halte bei ausgeschaltetem Gerät die Einschalttaste etwa 5 Sekunden, bis die Anzeige blau ist und „bt“ blinkt. Hast du es ausgewählt, zeigt es eine PIN mit 6 Ziffern; tippe sie auf dem Handy ein. Seine Uhr stellt Health-y von selbst.
 
+**Beurer PO 60:** Während der Messung sendet es nichts, aber sobald du den Finger herausnimmst. Öffne also die Seite, miss und nimm den Finger heraus: Es zeigt SYNC, und Sauerstoff und Puls kommen von selbst. Misst du noch einmal, ersetzen die neuen Werte die auf der Seite; die Uhrzeit unter den Zahlen, mit Sekunden, zeigt, welche es sind. Kommt nichts, warte, bis es aus ist, und halte seine Taste 5 Sekunden, bis es wieder SYNC zeigt. Zum Verbinden misst du einmal und wählst es aus, solange es SYNC zeigt; das dauert nur etwa 10 Sekunden. Fragt Android nach einem Code, tippe die 6 Ziffern von seiner Anzeige ein und lass dir Zeit: Health-y wartet, und geht das Gerät inzwischen aus, misst du einfach noch einmal. Seine Uhr lässt sich nicht von Hand stellen; geht sie falsch, stellt Health-y sie.
+
 **Medisana TM 750 connect:** Stelle Datum und Uhrzeit von Hand ein, damit Health-y erkennt, dass eine Messung von jetzt ist.
 
-**Ohne Handy gemessen?** Nur die gerade gemachte Messung wird übernommen. Ältere, die das Messgerät gespeichert hat, bleiben außen vor, auch wenn es sie mitschickt; trage sie von Hand ein. Geht seine Uhr mehr als 5 Minuten falsch, fragt Health-y, ob die Messung gerade eben war (nicht im einfachen Modus); stelle dann die Uhr.
+**Es klappt nicht?** **Verbindungsprotokoll kopieren** unten auf der Seite legt in die Zwischenablage, was Handy und Messgerät seit dem Start der App ausgetauscht haben, für alle, die dir helfen. Es enthält die gesendeten Werte.
+
+**Ohne Handy gemessen?** Nur die gerade gemachte Messung wird übernommen. Ältere, die das Messgerät gespeichert hat, bleiben außen vor, auch wenn es sie mitschickt; trage sie von Hand ein. Geht seine Uhr mehr als 5 Minuten falsch, fragt Health-y, ob die Messung gerade eben war (nicht im einfachen Modus); stelle dann die Uhr (beim PO 60 macht Health-y das selbst).
 
 **Gut zu wissen:** Viele Messgeräte schicken eine Messung nur an eine App und löschen sie danach. Schließe also die App des Messgeräts. Verbinde ein Blutdruckmessgerät nach einem Batteriewechsel neu. Die Verbindung ist nicht in Backups: Auf einem neuen Handy verbindest du es noch einmal.
 
