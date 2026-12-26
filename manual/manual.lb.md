@@ -317,7 +317,9 @@ Duerno méchs de d'Säit op, fir e Bluttdrock, eng Temperatur oder de Sauerstoff
 
 **Ouni Handy gemooss?** Just déi Miessung, déi's de grad gemaach hues, gëtt iwwerholl. Eeler, déi de Miesser gespäichert huet, bleiwen ewech, och wann en se matschéckt; dro se manuell an. Geet seng Auer méi wéi 5 Minutte falsch, freet Health-y, ob d'Miessung grad elo war (net am einfache Modus); stell dann d'Auer (beim PO 60 mécht Health-y dat selwer).
 
-**Gutt ze wëssen:** vill Miesser schécken eng Miessung just un eng App a läsche se duerno. Maach also d'App vum Miesser zou. Verbann e Bluttdrockmiesser nei, wann's de d'Batterien ausgetosch hues. D'Verbindung ass net an de Backupen: op engem neien Handy verbënns de en nach eng Kéier.
+**Wéi ee Miesser war et?** Health-y schreift en bei all Miessung op, déi vun engem Miesser kënnt, a bei de Gewiichter vu Garmin; en ass och an den Exporten. Wann's de e Wäert antipps, wiel de **Miesser** op der Säit vun der Miessung selwer eraus, direkt oder méi spéit. Fir een ouni Bluetooth, wéi de Bluttdrockmiesser um Büro, tipp an **Astellungen > Miessapparater** op **Ouni Bluetooth derbäisetzen** a gëff em en Numm. Wann's de e Miesser ewechhëls, behale seng Miessungen den Numm.
+
+**Gutt ze wëssen:** vill Miesser schécken eng Miessung just un eng App a läsche se duerno. Maach also d'App vum Miesser zou. Verbann e Bluttdrockmiesser nei, wann's de d'Batterien ausgetosch hues. D'Lëscht vun de Miesser ass an de Backupen, mat hiren Nimm a Bluetooth-Adressen, awer net d'Verbindung selwer: op engem neien Handy verbënns de se nach eng Kéier. Health-y kennt se dann erëm, oder freet, ob et ee vun den alen ass.
 
 ## Backup an zerécksetzen
 
