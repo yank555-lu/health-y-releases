@@ -318,7 +318,7 @@ Aggiungine quante vuoi con **Aggiungi destinazione**.
 
 ### Quando vengono fatti i backup
 
-- **Backup giornaliero** all'ora che scegli (predefinita 03:00).
+- **Backup giornaliero** all'ora che scegli (predefinita 03:00). Parte al minuto esatto, anche quando il telefono è in standby.
 - **Backup dopo le modifiche**, alcuni minuti dopo una modifica.
 - **Esegui backup ora** in qualsiasi momento, verso le destinazioni dei backup giornalieri (verso tutte quelle attive se non ce ne sono).
 
