@@ -318,7 +318,7 @@ Füge mit **Speicherort hinzufügen** so viele hinzu, wie du möchtest.
 
 ### Wann gesichert wird
 
-- **Tägliche Sicherung** zu einer Uhrzeit deiner Wahl (Standard 03:00).
+- **Tägliche Sicherung** zu einer Uhrzeit deiner Wahl (Standard 03:00). Sie startet auf die Minute, auch wenn das Handy schläft.
 - **Nach Änderungen sichern**, einige Minuten nachdem du etwas geändert hast.
 - **Jetzt sichern** jederzeit, an die Speicherorte für tägliche Sicherungen (an alle aktiven, wenn es keinen solchen gibt).
 
