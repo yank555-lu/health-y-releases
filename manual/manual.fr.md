@@ -41,6 +41,8 @@ Dans **Aujourd'hui**, touchez **+** et choisissez ce que vous avez mesuré. Les 
 
 **Plusieurs mesures de tension à la suite :** touchez **Mesuré à nouveau** et saisissez la suivante. Elles comptent comme une seule mesure, avec leur moyenne.
 
+**Avec un tensiomètre Bluetooth**, les chiffres arrivent tout seuls. Voir [Tensiomètre](#tensiomètre).
+
 **Valeurs inhabituelles :** si un chiffre ressemble à une faute de frappe ou à la mauvaise unité, ou si l'heure est dans le futur, Health-y demande **Est-ce correct ?** avant d'enregistrer. Vous pouvez toujours enregistrer quand même.
 
 **Corriger :** touchez une mesure pour la modifier, ou supprimez-la avec la corbeille.
@@ -179,6 +181,7 @@ Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites 
 | Rappels | Comment ils se répètent, ce qu'ils montrent, et un essai |
 | Verrouillage et widget | Qui peut ouvrir l'app, ce qu'on peut y modifier, et ce que montre l'écran d'accueil. Voir plus bas |
 | Garmin | Reprend ce que mesurent votre montre et votre balance Garmin. Voir plus bas |
+| Tensiomètre | Reprend les valeurs directement d'un tensiomètre Bluetooth. Voir plus bas |
 | Exporter | Le rapport pour le médecin (PDF), ou toutes les données dans un fichier pour d'autres programmes. Voir plus bas |
 | Importer et supprimer | Reprend des mesures d'un fichier Excel, ou les supprime toutes. Voir plus bas |
 | Sauvegardes | Voir plus bas |
@@ -290,6 +293,20 @@ Vous venez de vous peser ? Quand vous saisissez un poids, aussi depuis une tourn
 Les données plus anciennes suivent petit à petit en arrière-plan, des plus récentes aux plus anciennes, jusqu'à ce qu'il n'y en ait plus. Pour de nombreuses années, cela peut prendre quelques heures. Les courbes du pouls viennent en dernier et lentement, 8 jours toutes les 2 heures, car il faut demander chaque jour séparément à Garmin : une année prend environ 4 jours.
 
 Si Garmin demande une pause, Health-y attend un peu plus longtemps que demandé. Jusque-là, **Récupérer maintenant** est désactivé, et la page indique à partir de quand il fonctionne à nouveau.
+
+## Tensiomètre
+
+Health-y peut reprendre les valeurs directement d'un tensiomètre Bluetooth, sans autre appli. Cela marche avec les tensiomètres qui suivent la norme Bluetooth pour la tension ; ce n'est pas le cas de tous.
+
+1. Activez la localisation dans Android : elle sert à trouver le tensiomètre, pas à savoir où vous êtes.
+2. Maintenez la touche de démarrage du tensiomètre jusqu'à ce qu'il soit en mode appairage. Certains affichent « Pr ».
+3. Dans **Paramètres > Tensiomètre**, touchez **Connecter le tensiomètre**, autorisez les appareils à proximité et choisissez votre tensiomètre.
+
+Ensuite, ouvrez la page de saisie d'une tension, aussi depuis une tournée ou en mode facile, et mesurez. Les valeurs et l'heure se remplissent toutes seules ; vérifiez-les et touchez **Enregistrer**. Si vous mesurez à nouveau pendant que la page est ouverte, les valeurs suivantes s'ajoutent en dessous et comptent pour la moyenne (en mode facile, elles remplacent les premières). L'écran reste allumé pendant 10 minutes.
+
+**Mesuré sans le téléphone ?** Beaucoup de tensiomètres envoient leurs mesures enregistrées la fois suivante. Elles figurent sous **Aussi du tensiomètre, pas encore enregistré**, chacune avec son heure : **Tout enregistrer** les ajoute pour la personne de la page, la corbeille en supprime une. Elles y attendent votre choix. Le mode facile ne les montre pas.
+
+**Bon à savoir :** chaque mesure ne va qu'à une seule appli, puis le tensiomètre l'efface. Fermez donc l'appli du tensiomètre. Après un changement de piles, reconnectez le tensiomètre. La connexion n'est pas dans les sauvegardes : sur un nouveau téléphone, refaites-la.
 
 ## Sauvegarder et restaurer
 
