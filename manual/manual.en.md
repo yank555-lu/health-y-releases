@@ -317,7 +317,9 @@ From then on, open the page to enter a blood pressure, a temperature or your blo
 
 **Measured without the phone?** Only the reading taken just now is filled in. Older ones that the device has stored are left out, even if it sends them along; enter those by hand. If its clock is off by more than 5 minutes, Health-y asks whether the reading was just now (not in the easy mode); set the clock then (Health-y does that itself for the PO 60).
 
-**Good to know:** many devices send a reading to one app only and then delete it. So close the device's own app. After changing the batteries, connect a blood pressure monitor again. The connection isn't in backups: on a new phone, connect it once more.
+**Which device was it?** Health-y notes it with each reading that comes from a device, and with the weights from Garmin; it's in the exports too. When you type a value, choose the **Device** yourself on the reading's page, now or later. For one that has no Bluetooth, such as the monitor at your office, tap **Add without Bluetooth** in **Settings > Measuring devices** and give it a name. If you remove a device, its readings keep the name.
+
+**Good to know:** many devices send a reading to one app only and then delete it. So close the device's own app. After changing the batteries, connect a blood pressure monitor again. The list of devices is in backups, with their names and Bluetooth addresses, but not the connection itself: on a new phone, connect them once more. Health-y then knows them again, or asks whether it's one of the old ones.
 
 ## Backups and restore
 
