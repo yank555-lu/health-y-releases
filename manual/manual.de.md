@@ -299,14 +299,14 @@ Bittet Garmin um eine Pause, wartet Health-y etwas länger als verlangt. Bis dah
 Health-y kann die Werte direkt von einem Blutdruckmessgerät mit Bluetooth übernehmen, ohne andere App. Das geht mit Messgeräten, die dem Bluetooth-Standard für Blutdruck folgen; das tun nicht alle.
 
 1. Schalte in Android den Standort ein: Er wird gebraucht, um das Messgerät zu finden, nicht um zu wissen, wo du bist.
-2. Halte die Starttaste des Messgeräts, bis es zum Koppeln bereit ist. Manche zeigen dann „Pr“.
+2. Halte die Starttaste des Messgeräts, bis es zum Koppeln bereit ist. Manche zeigen dann „Pr“. Zeigt es beim Verbinden einen Code, tippe ihn auf dem Handy ein.
 3. Tippe in **Einstellungen > Blutdruckmessgerät** auf **Messgerät verbinden**, erlaube Geräte in der Nähe und wähle dein Messgerät.
 
 Danach öffnest du die Seite, um einen Blutdruck einzutragen, auch aus einer Runde oder im einfachen Modus, und misst. Werte und Uhrzeit füllen sich von selbst aus; prüfe sie und tippe auf **Speichern**. Misst du noch einmal, solange die Seite offen ist, kommen die nächsten Werte darunter und zählen für den Mittelwert (im einfachen Modus ersetzen sie die ersten). Der Bildschirm bleibt so lange 10 Minuten an.
 
-**Ohne Handy gemessen?** Viele Messgeräte schicken gespeicherte Messungen beim nächsten Mal mit. Sie stehen unter **Auch vom Messgerät, noch nicht gespeichert**, jede mit ihrer Uhrzeit: **Alle speichern** fügt sie der Person auf der Seite hinzu, der Papierkorb wirft eine weg. Sie warten dort, bis du eines von beidem tust. Der einfache Modus zeigt sie nicht.
+**Ohne Handy gemessen?** Nur die gerade gemachte Messung wird übernommen. Ältere, die das Messgerät gespeichert hat, bleiben außen vor, auch wenn es sie mitschickt; trage sie von Hand ein.
 
-**Gut zu wissen:** Jede Messung geht nur an eine App, danach löscht das Messgerät sie. Schließe also die App des Messgeräts. Verbinde das Messgerät nach einem Batteriewechsel neu. Die Verbindung ist nicht in Backups: Auf einem neuen Handy verbindest du es noch einmal.
+**Gut zu wissen:** Viele Messgeräte schicken eine Messung nur an eine App und löschen sie danach. Schließe also die App des Messgeräts. Verbinde das Messgerät nach einem Batteriewechsel neu. Die Verbindung ist nicht in Backups: Auf einem neuen Handy verbindest du es noch einmal.
 
 ## Sichern und wiederherstellen
 
