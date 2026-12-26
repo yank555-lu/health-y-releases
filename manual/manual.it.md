@@ -40,7 +40,7 @@ In **Oggi** tocca **+** e scegli ciò che hai misurato. I numeri partono dal tuo
 | Peso | |
 | Ossigeno nel sangue | Il polso, se lo conosci |
 
-**Più misurazioni di seguito**, della pressione o della temperatura (per esempio nelle due orecchie): tocca **Misurato di nuovo** e inserisci la successiva. Contano come una sola, con la loro media. Per la temperatura ognuna ha il suo punto: per le prime due sono proposti l'orecchio destro e il sinistro. In **Impostazioni > Unità** scegli l'ordine inverso o sempre lo stesso punto.
+**Più misurazioni di seguito**, della pressione o della temperatura (per esempio nelle due orecchie): tocca **Misurato di nuovo** e inserisci la successiva. Contano come una sola, con la loro media. Per la temperatura ognuna ha il suo punto: per la prima è proposto l'orecchio destro, per la seconda il sinistro. In **Impostazioni > Unità** scegli l'ordine inverso o sempre lo stesso punto (allora per la prima non è proposto nulla).
 
 **Con un misuratore di pressione, un termometro o un saturimetro Bluetooth** i numeri arrivano da soli. Vedi [Misuratori](#misuratori).
 
@@ -317,7 +317,7 @@ Da quel momento apri la pagina per inserire una pressione, una temperatura o l'o
 
 **Misurato senza il telefono?** Viene ripresa solo la misurazione appena fatta. Quelle più vecchie, memorizzate nel misuratore, restano fuori anche se le invia; inseriscile a mano. Se il suo orologio sbaglia di oltre 5 minuti, Health-y chiede se la misurazione è di adesso (non nella modalità facile); regola allora l'orologio (per il PO 60 lo fa Health-y).
 
-**Quale misuratore era?** Health-y lo annota per ogni misura che arriva da un misuratore e per i pesi di Garmin; è anche nelle esportazioni. Quando digiti un valore, scegli tu il **Misuratore** nella pagina della misura, subito o più tardi. Per uno senza Bluetooth, come il misuratore di pressione in ufficio, tocca **Aggiungi senza Bluetooth** in **Impostazioni > Misuratori** e dagli un nome. Se rimuovi un misuratore, le sue misure conservano il nome.
+**Quale misuratore era?** Health-y lo annota per ogni misura che arriva da un misuratore e per i pesi di Garmin; è anche nell'elenco sotto il grafico e nelle esportazioni. Quando digiti un valore, scegli tu il **Misuratore** nella pagina della misura, subito o più tardi. Per uno senza Bluetooth, come il misuratore di pressione in ufficio, tocca **Aggiungi senza Bluetooth** in **Impostazioni > Misuratori** e dagli un nome. Se rimuovi un misuratore, le sue misure conservano il nome.
 
 **Buono a sapersi:** molti misuratori inviano una misurazione a una sola app e poi la cancellano. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo un misuratore di pressione. L'elenco dei misuratori è nei backup, con i nomi e gli indirizzi Bluetooth, ma non il collegamento stesso: su un telefono nuovo collegali ancora una volta. Health-y allora li riconosce, o chiede se è uno di quelli vecchi.
 
