@@ -317,7 +317,9 @@ Ensuite, ouvrez la page de saisie d'une tension, d'une température ou de l'oxyg
 
 **Mesuré sans le téléphone ?** Seule la mesure prise à l'instant est reprise. Les plus anciennes, enregistrées dans l'appareil, sont laissées de côté même s'il les envoie ; saisissez-les à la main. Si son horloge a plus de 5 minutes d'écart, Health-y demande si la mesure vient d'être faite (pas en mode facile) ; réglez alors l'horloge (pour le PO 60, Health-y le fait lui-même).
 
-**Bon à savoir :** beaucoup d'appareils n'envoient une mesure qu'à une seule appli, puis l'effacent. Fermez donc l'appli de l'appareil. Après un changement de piles, reconnectez un tensiomètre. La connexion n'est pas dans les sauvegardes : sur un nouveau téléphone, refaites-la.
+**Quel appareil était-ce ?** Health-y le note pour chaque mesure qui vient d'un appareil, et pour les poids de Garmin ; c'est aussi dans les exports. Quand vous saisissez une valeur, choisissez vous-même l'**Appareil** sur la page de la mesure, tout de suite ou plus tard. Pour un appareil sans Bluetooth, comme le tensiomètre du bureau, touchez **Ajouter sans Bluetooth** dans **Paramètres > Appareils de mesure** et donnez-lui un nom. Si vous retirez un appareil, ses mesures gardent son nom.
+
+**Bon à savoir :** beaucoup d'appareils n'envoient une mesure qu'à une seule appli, puis l'effacent. Fermez donc l'appli de l'appareil. Après un changement de piles, reconnectez un tensiomètre. La liste des appareils est dans les sauvegardes, avec leurs noms et leurs adresses Bluetooth, mais pas la connexion : sur un nouveau téléphone, connectez-les encore une fois. Health-y les reconnaît alors, ou demande si c'est l'un des anciens.
 
 ## Sauvegarder et restaurer
 
