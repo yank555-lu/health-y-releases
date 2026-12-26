@@ -318,7 +318,7 @@ Ajoutez-en autant que vous voulez avec **Ajouter une destination**.
 
 ### Quand les sauvegardes ont lieu
 
-- **Sauvegarde quotidienne** à l'heure de votre choix (03:00 par défaut).
+- **Sauvegarde quotidienne** à l'heure de votre choix (03:00 par défaut). Elle démarre à la minute près, même quand le téléphone est en veille.
 - **Sauvegarder après les modifications**, quelques minutes après une modification.
 - **Sauvegarder maintenant** à tout moment, vers les destinations des sauvegardes quotidiennes (vers toutes les destinations actives s'il n'y en a pas).
 
