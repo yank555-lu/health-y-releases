@@ -36,12 +36,12 @@ In **Oggi** tocca **+** e scegli ciò che hai misurato. I numeri partono dal tuo
 | --- | --- |
 | Pressione | Valore massimo e minimo, polso, quale braccio o polso |
 | Glicemia | Momento: a digiuno, prima o dopo il pasto, prima di dormire. Misurata con: dito, CGM (un sensore) o laboratorio; imposta quello abituale in **Impostazioni > Persone** |
-| Temperatura | Dove è stata misurata |
+| Temperatura | Dove è stata misurata, per esempio nell'orecchio destro o sinistro |
 | Peso | |
 
-**Più misurazioni della pressione di seguito:** tocca **Misurato di nuovo** e inserisci la successiva. Contano come una sola, con la loro media.
+**Più misurazioni di seguito**, della pressione o della temperatura (per esempio nelle due orecchie): tocca **Misurato di nuovo** e inserisci la successiva. Contano come una sola, con la loro media. Per la temperatura ognuna ha il suo punto: per le prime due sono proposti l'orecchio destro e il sinistro. In **Impostazioni > Unità** scegli l'ordine inverso o sempre lo stesso punto.
 
-**Con un misuratore Bluetooth** i numeri arrivano da soli. Vedi [Misuratore di pressione](#misuratore-di-pressione).
+**Con un misuratore di pressione o un termometro Bluetooth** i numeri arrivano da soli. Vedi [Misuratori](#misuratori).
 
 **Valori insoliti:** se un numero sembra un errore di battitura o l'unità sbagliata, o se l'ora è nel futuro, Health-y chiede **È corretto?** prima di salvare. Puoi sempre salvare comunque.
 
@@ -49,7 +49,7 @@ In **Oggi** tocca **+** e scegli ciò che hai misurato. I numeri partono dal tuo
 
 ### Cibo
 
-Con **+ > Cibo** annoti ciò che hai mangiato o bevuto. Il **Pasto** (colazione, pranzo, cena, spuntino o bevanda) segue l'ora del giorno; scegline un altro se non è giusto. In **Cosa** lo scrivi con parole tue, oppure scegli con la freccia qualcosa che hai inserito di recente. Puoi anche lasciarlo vuoto.
+Con **+ > Cibo** annoti ciò che hai mangiato o bevuto. Il **Pasto** (colazione, pranzo, cena, spuntino o bevanda) segue l'ora del giorno; scegline un altro se non è giusto. Se è quasi sempre lo stesso, sceglilo in **Impostazioni > Unità**, alla voce **Pasto proposto**. In **Cosa** lo scrivi con parole tue, oppure scegli con la freccia qualcosa che hai inserito di recente. Puoi anche lasciarlo vuoto.
 
 Se conti i **carboidrati**, attiva **Annota i carboidrati** in **Impostazioni > Unità**. Ogni pasto ha allora un campo per i grammi, e Oggi li mostra a destra.
 
@@ -176,12 +176,12 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 | --- | --- |
 | Visualizzazione | Tema (chiaro, scuro, nero), colori dallo sfondo o un colore principale a scelta (già pronto, o qualsiasi altro con **Personalizzato…**), lingua, formato data, orientamento |
 | Persone | Le persone e i loro intervalli obiettivo |
-| Unità | mg/dL o mmol/L, °C o °F, kg o lb. Puoi cambiare in qualsiasi momento; i valori vengono convertiti. Qui attivi anche i carboidrati per il cibo |
+| Unità | mg/dL o mmol/L, °C o °F, kg o lb. Puoi cambiare in qualsiasi momento; i valori vengono convertiti. Qui attivi anche i carboidrati per il cibo e scegli il pasto proposto |
 | Grafici | Per ogni tipo di misurazione, il periodo della scheda in Misurazioni e quello con cui si apre il grafico grande, quale grafico della glicemia viene per primo, e se i farmaci al bisogno mostrano i giorni o i mesi |
 | Promemoria | Come si ripetono, cosa mostrano, e una prova |
 | Blocco e widget | Chi può aprire l'app, cosa si può modificare, e cosa mostra la schermata Home. Vedi sotto |
 | Garmin | Riprende ciò che misurano il tuo orologio e la tua bilancia Garmin. Vedi sotto |
-| Misuratore di pressione | Prende i valori direttamente da un misuratore Bluetooth. Vedi sotto |
+| Misuratori | Prende i valori direttamente da misuratori di pressione e termometri Bluetooth. Vedi sotto |
 | Esportare | Il rapporto per il medico (PDF), o tutti i dati in un file per altri programmi. Vedi sotto |
 | Importare ed eliminare | Riprende misurazioni da un file Excel, o le elimina tutte. Vedi sotto |
 | Backup | Vedi sotto |
@@ -193,7 +193,7 @@ Con **Blocca l'app**, Health-y si apre solo con il tuo dito, il tuo viso o il PI
 
 Con **Solo Oggi e Misurazioni**, Health-y è in **modalità bloccata**. È pensata per un telefono dove tutto è già impostato e nessuno deve cambiare qualcosa per sbaglio. In **Oggi** e **Misurazioni** puoi ancora spuntare, inserire e correggere tutto, ma giri, farmaci, viaggi e **Personalizza** non ci sono più. Il resto è dietro il lucchetto in alto a destra: tienilo premuto finché si apre, poi toccalo entro 3 secondi. Ora c'è tutta l'app, impostazioni comprese, e il lucchetto resta aperto. Toccalo per bloccare di nuovo. Si chiude anche da solo: con il blocco dell'app, o senza dopo 5 minuti fuori dall'app, e sempre dopo un riavvio. Un valore che stai inserendo resta. Quando attivi la modalità, il lucchetto è ancora aperto e puoi continuare a impostare tutto: toccalo per iniziare, o lascia che si chiuda da solo. Per disattivare la modalità bloccata, apri il lucchetto e vai in **Impostazioni**. La notifica di una nuova versione apre ancora l'aggiornamento; quelle su backup e Garmin aprono solo **Oggi**. A differenza del blocco dell'app, questa modalità non chiede alcun PIN: protegge dagli errori, non dalle altre persone. Se vuoi che lo chieda, attiva **Sblocca con il dito o il PIN**, sotto le modalità appena una è attiva. Tenendo premuto il lucchetto ti viene allora chiesto subito il dito, il viso o il PIN del telefono, invece di toccarlo. Il telefono deve avere un proprio blocco schermo.
 
-La **modalità facile** va oltre, per chi non ha dimestichezza con le app. Comprende la modalità bloccata e mostra una sola pagina: cosa fare adesso, in grande. Per i farmaci c'è **Preso tutto**, oppure **Non ho preso tutto** per spuntare quelli presi; gli altri restano aperti, o scegli **Salta il resto**. Prima di saltare qualcosa, la pagina chiede conferma. I valori si scrivono con tasti grandi, e un pasto si conferma toccando **Mangiato**. Il passo successivo arriva da solo. Ciò che è stato saltato per errore viene per primo, in rosso. Se rispondi che è stato preso, mangiato o misurato, scegli tra **Proprio ora** e l'ora prevista. **Annulla** ritira l'ultima risposta per 5 minuti. Quando non c'è niente da fare, la pagina lo dice, con l'ora del prossimo giro. **Fallo già ora** lo apre prima del tempo (**Indietro** lo richiude), e **Com'è andata oggi?** mostra il giorno con i valori misurati, solo da guardare. Per misurare qualcosa nel frattempo, tocca **+** in alto e scegli cosa. I farmaci al bisogno non si possono inserire in modalità facile. Per tutto il resto apri il lucchetto: appare tutta l'app, e la pagina facile torna quando si chiude.
+La **modalità facile** va oltre, per chi non ha dimestichezza con le app. Comprende la modalità bloccata e mostra una sola pagina: cosa fare adesso, in grande. Per i farmaci c'è **Preso tutto**, oppure **Non ho preso tutto** per spuntare quelli presi; gli altri restano aperti, o scegli **Salta il resto**. Prima di saltare qualcosa, la pagina chiede conferma. I valori si scrivono con tasti grandi, e un pasto si conferma toccando **Mangiato**. Il passo successivo arriva da solo. Ciò che è stato saltato per errore viene per primo, in rosso. Se rispondi che è stato preso, mangiato o misurato, scegli tra **Proprio ora** e l'ora prevista. **Annulla** ritira l'ultima risposta per 5 minuti. Quando non c'è niente da fare, la pagina lo dice, con l'ora del prossimo giro. **Fallo già ora** lo apre prima del tempo (**Indietro** lo richiude), e **Com'è andata oggi?** mostra il giorno con i valori misurati. Per una pressione o una temperatura, **Misura ancora** ne aggiunge un'altra per la media, e **Indietro** la toglie. Per misurare qualcosa nel frattempo, tocca **+** in alto e scegli cosa. Un errore? In **Com'è andata oggi?** la misurazione è sotto **Misurato anche**; toccala per eliminarla. I farmaci al bisogno non si possono inserire in modalità facile. Per tutto il resto apri il lucchetto: appare tutta l'app, e la pagina facile torna quando si chiude.
 
 Il **widget** sulla schermata Home esiste in tre stili: con un anello che mostra quanto è fatto oggi, come linea con tutti i giri del giorno, o con l'ora in grande sul tuo colore. Ognuno mostra il prossimo giro di oggi, il suo contenuto, ciò che è stato saltato per errore e ciò che viene dopo. Ingrandiscilo per vedere di più. Toccalo per aprire **Oggi**. Aggiungilo con **Aggiungi alla schermata Home** e lo stile che preferisci, o tenendo il dito sulla schermata Home. Con più persone, mostra di chi è il giro.
 
@@ -294,19 +294,25 @@ I dati più vecchi arrivano un po' alla volta in background, dai più recenti ai
 
 Se Garmin chiede una pausa, Health-y aspetta un po' più a lungo del richiesto. Fino ad allora **Recupera ora** è disattivato, e la pagina dice da quando funziona di nuovo.
 
-## Misuratore di pressione
+## Misuratori
 
-Health-y può prendere i valori direttamente da un misuratore di pressione Bluetooth, senza un'altra app. Funziona con i misuratori che seguono lo standard Bluetooth per la pressione; non tutti lo fanno.
+Health-y può prendere i valori direttamente da misuratori di pressione e termometri Bluetooth, senza un'altra app. Funziona con i dispositivi che seguono lo standard Bluetooth per la pressione o la temperatura; non tutti lo fanno. Il Braun ThermoScan 7+ Connect ha un modo tutto suo, che Health-y conosce.
 
 1. Attiva la posizione in Android: serve a trovare il misuratore, non a sapere dove sei.
-2. Tieni premuto il tasto di avvio del misuratore finché è pronto all'abbinamento. Alcuni mostrano "Pr". Se durante il collegamento mostra un codice, digitalo sul telefono.
-3. In **Impostazioni > Misuratore di pressione** tocca **Collega il misuratore**, consenti i dispositivi nelle vicinanze e scegli il tuo misuratore. Puoi collegare più misuratori allo stesso modo; Health-y aspetta quelli spuntati, e il cestino ne rimuove uno.
+2. Tieni premuto il tasto di avvio del misuratore finché è pronto all'abbinamento. Alcuni mostrano "Pr" o "bt". Se durante il collegamento mostra un codice, digitalo sul telefono.
+3. In **Impostazioni > Misuratori** tocca **Collega il misuratore**, consenti i dispositivi nelle vicinanze e scegli il tuo misuratore. Puoi collegare più misuratori allo stesso modo; Health-y aspetta quelli spuntati, e il cestino ne rimuove uno.
 
-Da quel momento apri la pagina per inserire una pressione, anche da un giro o nella modalità facile, e misura. I valori e l'ora si compilano da soli; controllali e tocca **Salva**. Se misuri di nuovo mentre la pagina è aperta, i valori successivi si aggiungono sotto e contano per la media (nella modalità facile sostituiscono i primi). Intanto lo schermo resta acceso per 10 minuti.
+Da quel momento apri la pagina per inserire una pressione o una temperatura, anche da un giro o nella modalità facile, e misura. I valori e l'ora si compilano da soli; controllali e tocca **Salva**. Se misuri di nuovo mentre la pagina è aperta, i valori successivi si aggiungono sotto e contano per la media. Intanto lo schermo resta acceso per 10 minuti.
+
+**Termometri:** molti sono raggiungibili solo per pochi secondi dopo la misurazione, quindi apri prima la pagina. Health-y annota anche dove è stata misurata, se il termometro lo dice.
+
+**Braun ThermoScan 7+ Connect:** da spento, tieni premuto il tasto di accensione per circa 5 secondi, finché lo schermo è blu e "bt" lampeggia. Quando l'hai scelto, mostra un PIN di 6 cifre; digitalo sul telefono. Health-y regola da solo il suo orologio.
+
+**Medisana TM 750 connect:** imposta data e ora a mano, così Health-y sa che la misurazione è di adesso.
 
 **Misurato senza il telefono?** Viene ripresa solo la misurazione appena fatta. Quelle più vecchie, memorizzate nel misuratore, restano fuori anche se le invia; inseriscile a mano. Se il suo orologio sbaglia di oltre 5 minuti, Health-y chiede se la misurazione è di adesso (non nella modalità facile); regola allora l'orologio.
 
-**Buono a sapersi:** molti misuratori inviano una misurazione a una sola app e poi la cancellano. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo il misuratore. Il collegamento non è nei backup: su un telefono nuovo, collegalo di nuovo.
+**Buono a sapersi:** molti misuratori inviano una misurazione a una sola app e poi la cancellano. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo un misuratore di pressione. Il collegamento non è nei backup: su un telefono nuovo, collegalo di nuovo.
 
 ## Backup e ripristino
 
