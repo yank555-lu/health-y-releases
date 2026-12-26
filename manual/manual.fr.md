@@ -36,12 +36,12 @@ Dans **Aujourd'hui**, touchez **+** et choisissez ce que vous avez mesuré. Les 
 | --- | --- |
 | Tension artérielle | Valeur haute et basse, pouls, quel bras ou poignet |
 | Glycémie | Moment : à jeun, avant ou après un repas, au coucher. Mesurée avec : doigt, CGM (un capteur) ou laboratoire ; réglez l'habituel dans **Paramètres > Personnes** |
-| Température | Endroit de la mesure |
+| Température | Endroit de la mesure, par exemple l'oreille droite ou gauche |
 | Poids | |
 
-**Plusieurs mesures de tension à la suite :** touchez **Mesuré à nouveau** et saisissez la suivante. Elles comptent comme une seule mesure, avec leur moyenne.
+**Plusieurs mesures à la suite**, de la tension ou de la température (dans les deux oreilles, par exemple) : touchez **Mesuré à nouveau** et saisissez la suivante. Elles comptent comme une seule mesure, avec leur moyenne. Pour la température, chacune a son propre endroit : l'oreille droite et la gauche sont proposées pour les deux premières. Dans **Paramètres > Unités**, choisissez l'ordre inverse ou toujours le même endroit.
 
-**Avec un tensiomètre Bluetooth**, les chiffres arrivent tout seuls. Voir [Tensiomètre](#tensiomètre).
+**Avec un tensiomètre ou un thermomètre Bluetooth**, les chiffres arrivent tout seuls. Voir [Appareils de mesure](#appareils-de-mesure).
 
 **Valeurs inhabituelles :** si un chiffre ressemble à une faute de frappe ou à la mauvaise unité, ou si l'heure est dans le futur, Health-y demande **Est-ce correct ?** avant d'enregistrer. Vous pouvez toujours enregistrer quand même.
 
@@ -49,7 +49,7 @@ Dans **Aujourd'hui**, touchez **+** et choisissez ce que vous avez mesuré. Les 
 
 ### Alimentation
 
-Avec **+ > Alimentation**, vous notez ce que vous avez mangé ou bu. Le **Repas** (petit-déjeuner, déjeuner, dîner, collation ou boisson) suit l'heure ; choisissez-en un autre s'il ne convient pas. Sous **Quoi**, écrivez-le avec vos propres mots, ou choisissez avec la flèche une saisie récente. Vous pouvez aussi laisser ce champ vide.
+Avec **+ > Alimentation**, vous notez ce que vous avez mangé ou bu. Le **Repas** (petit-déjeuner, déjeuner, dîner, collation ou boisson) suit l'heure ; choisissez-en un autre s'il ne convient pas. Si c'est presque toujours le même, choisissez-le dans **Paramètres > Unités**, sous **Repas proposé**. Sous **Quoi**, écrivez-le avec vos propres mots, ou choisissez avec la flèche une saisie récente. Vous pouvez aussi laisser ce champ vide.
 
 Si vous comptez les **glucides**, activez **Noter les glucides** dans **Paramètres > Unités**. Chaque repas a alors un champ pour les grammes, et Aujourd'hui les affiche à droite.
 
@@ -176,12 +176,12 @@ Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites 
 | --- | --- |
 | Affichage | Thème (clair, sombre, noir), couleurs du fond d'écran ou couleur d'accentuation au choix (toute faite, ou n'importe laquelle avec **Personnalisée…**), langue, format de date, orientation |
 | Personnes | Les personnes et leurs plages cibles |
-| Unités | mg/dL ou mmol/L, °C ou °F, kg ou lb. Vous pouvez changer à tout moment ; les mesures sont converties. C'est aussi ici que vous activez les glucides pour l'alimentation |
+| Unités | mg/dL ou mmol/L, °C ou °F, kg ou lb. Vous pouvez changer à tout moment ; les mesures sont converties. C'est aussi ici que vous activez les glucides pour l'alimentation et choisissez le repas proposé |
 | Graphiques | Pour chaque type de mesure, la période de la carte dans Mesures et celle du grand graphique à l'ouverture, le graphique de glycémie affiché en premier, et si les médicaments au besoin montrent les jours ou les mois |
 | Rappels | Comment ils se répètent, ce qu'ils montrent, et un essai |
 | Verrouillage et widget | Qui peut ouvrir l'app, ce qu'on peut y modifier, et ce que montre l'écran d'accueil. Voir plus bas |
 | Garmin | Reprend ce que mesurent votre montre et votre balance Garmin. Voir plus bas |
-| Tensiomètre | Reprend les valeurs directement d'un tensiomètre Bluetooth. Voir plus bas |
+| Appareils de mesure | Reprend les valeurs directement de tensiomètres et de thermomètres Bluetooth. Voir plus bas |
 | Exporter | Le rapport pour le médecin (PDF), ou toutes les données dans un fichier pour d'autres programmes. Voir plus bas |
 | Importer et supprimer | Reprend des mesures d'un fichier Excel, ou les supprime toutes. Voir plus bas |
 | Sauvegardes | Voir plus bas |
@@ -193,7 +193,7 @@ Avec **Verrouiller l'app**, Health-y ne s'ouvre qu'avec votre doigt, votre visag
 
 Avec **Seulement Aujourd'hui et Mesures**, Health-y est en **mode verrouillé**. Il est fait pour un téléphone où tout est réglé et où personne ne doit rien changer par accident. Vous pouvez toujours cocher, saisir et corriger dans **Aujourd'hui** et **Mesures**, mais les tournées, les médicaments, les voyages et **Personnaliser** ont disparu. Le reste est derrière le cadenas en haut à droite : maintenez-le jusqu'à ce qu'il s'ouvre, puis touchez-le dans les 3 secondes. Toute l'app est alors là, paramètres compris, et le cadenas reste ouvert. Touchez-le pour reverrouiller. Il se ferme aussi tout seul : avec le verrouillage de l'app, ou sans celui-ci après 5 minutes hors de l'app, et toujours après un redémarrage. Une valeur en cours de saisie reste. Quand vous activez le mode, le cadenas est encore ouvert et vous pouvez continuer à tout régler : touchez-le pour commencer, ou laissez-le se fermer tout seul. Pour désactiver le mode verrouillé, ouvrez le cadenas et allez dans **Paramètres**. Toucher la notification d'une nouvelle version ouvre toujours la mise à jour ; celles des sauvegardes et de Garmin n'ouvrent qu'**Aujourd'hui**. Contrairement au verrouillage de l'app, ce mode ne demande pas de code : il protège des accidents, pas des autres personnes. Si vous voulez qu'il le demande, activez **Déverrouiller avec le doigt ou le code**, sous les modes dès que l'un d'eux est activé. Maintenir le cadenas demande alors aussitôt votre doigt, votre visage ou le code du téléphone, au lieu de le toucher. Le téléphone doit avoir son propre verrouillage d'écran.
 
-Le **mode facile** va plus loin, pour quelqu'un qui n'est pas à l'aise avec les apps. Il comprend le mode verrouillé et ne montre qu'une page : ce qu'il faut faire maintenant, en grand. Pour les médicaments, il y a **Tout est pris**, ou **Pas tout pris** pour cocher ceux qui l'ont été ; les autres restent ouverts, ou vous choisissez **Ignorer le reste**. Avant d'ignorer quelque chose, la page demande confirmation. Les valeurs se saisissent avec de grandes touches, et un repas se confirme en touchant **Mangé**. La suite vient toute seule. Ce qui a été oublié vient en premier, en rouge. Si vous répondez que c'est pris, mangé ou mesuré, choisissez entre **À l'instant** et l'heure prévue. **Annuler** reprend la dernière réponse pendant 5 minutes. Quand il n'y a rien à faire, la page le dit, avec l'heure de la prochaine tournée. **Le faire dès maintenant** l'ouvre avant l'heure (**Retour** la referme), et **Qu'est-ce qu'il y avait aujourd'hui ?** montre la journée avec les valeurs mesurées, sans rien pouvoir changer. Pour mesurer quelque chose entre-temps, touchez **+** en haut et choisissez quoi. Les médicaments à la demande ne peuvent pas être saisis en mode facile. Pour tout le reste, ouvrez le cadenas : toute l'app s'affiche, et la page facile revient quand il se ferme.
+Le **mode facile** va plus loin, pour quelqu'un qui n'est pas à l'aise avec les apps. Il comprend le mode verrouillé et ne montre qu'une page : ce qu'il faut faire maintenant, en grand. Pour les médicaments, il y a **Tout est pris**, ou **Pas tout pris** pour cocher ceux qui l'ont été ; les autres restent ouverts, ou vous choisissez **Ignorer le reste**. Avant d'ignorer quelque chose, la page demande confirmation. Les valeurs se saisissent avec de grandes touches, et un repas se confirme en touchant **Mangé**. La suite vient toute seule. Ce qui a été oublié vient en premier, en rouge. Si vous répondez que c'est pris, mangé ou mesuré, choisissez entre **À l'instant** et l'heure prévue. **Annuler** reprend la dernière réponse pendant 5 minutes. Quand il n'y a rien à faire, la page le dit, avec l'heure de la prochaine tournée. **Le faire dès maintenant** l'ouvre avant l'heure (**Retour** la referme), et **Qu'est-ce qu'il y avait aujourd'hui ?** montre la journée avec les valeurs mesurées. Pour une tension ou une température, **Mesurer encore** en ajoute une pour la moyenne, et **Retour** l'enlève. Pour mesurer quelque chose entre-temps, touchez **+** en haut et choisissez quoi. Une erreur ? Dans **Qu'est-ce qu'il y avait aujourd'hui ?**, la mesure figure sous **Mesuré aussi** ; touchez-la pour la supprimer. Les médicaments à la demande ne peuvent pas être saisis en mode facile. Pour tout le reste, ouvrez le cadenas : toute l'app s'affiche, et la page facile revient quand il se ferme.
 
 Le **widget** sur l'écran d'accueil existe en trois styles : avec un anneau qui montre ce qui est déjà fait, en ligne avec toutes les tournées du jour, ou avec l'heure en grand sur votre couleur. Chacun montre la prochaine tournée du jour, son contenu, ce qui a été oublié et ce qui vient ensuite. Agrandissez-le pour en voir plus. Touchez-le pour ouvrir **Aujourd'hui**. Ajoutez-le avec **Ajouter à l'écran d'accueil** et le style de votre choix, ou en gardant le doigt sur l'écran d'accueil. S'il y a plusieurs personnes, il montre à qui est la tournée.
 
@@ -294,19 +294,25 @@ Les données plus anciennes suivent petit à petit en arrière-plan, des plus r�
 
 Si Garmin demande une pause, Health-y attend un peu plus longtemps que demandé. Jusque-là, **Récupérer maintenant** est désactivé, et la page indique à partir de quand il fonctionne à nouveau.
 
-## Tensiomètre
+## Appareils de mesure
 
-Health-y peut reprendre les valeurs directement d'un tensiomètre Bluetooth, sans autre appli. Cela marche avec les tensiomètres qui suivent la norme Bluetooth pour la tension ; ce n'est pas le cas de tous.
+Health-y peut reprendre les valeurs directement de tensiomètres et de thermomètres Bluetooth, sans autre appli. Cela marche avec les appareils qui suivent la norme Bluetooth pour la tension ou la température ; ce n'est pas le cas de tous. Le Braun ThermoScan 7+ Connect a sa propre méthode, que Health-y connaît aussi.
 
-1. Activez la localisation dans Android : elle sert à trouver le tensiomètre, pas à savoir où vous êtes.
-2. Maintenez la touche de démarrage du tensiomètre jusqu'à ce qu'il soit en mode appairage. Certains affichent « Pr ». S'il affiche un code à la connexion, saisissez-le sur le téléphone.
-3. Dans **Paramètres > Tensiomètre**, touchez **Connecter le tensiomètre**, autorisez les appareils à proximité et choisissez votre tensiomètre. Vous pouvez connecter plusieurs tensiomètres de la même façon ; Health-y attend ceux qui sont cochés, et la corbeille en retire un.
+1. Activez la localisation dans Android : elle sert à trouver l'appareil, pas à savoir où vous êtes.
+2. Maintenez la touche de démarrage de l'appareil jusqu'à ce qu'il soit en mode appairage. Certains affichent « Pr » ou « bt ». S'il affiche un code à la connexion, saisissez-le sur le téléphone.
+3. Dans **Paramètres > Appareils de mesure**, touchez **Connecter un appareil**, autorisez les appareils à proximité et choisissez le vôtre. Vous pouvez connecter plusieurs appareils de la même façon ; Health-y attend ceux qui sont cochés, et la corbeille en retire un.
 
-Ensuite, ouvrez la page de saisie d'une tension, aussi depuis une tournée ou en mode facile, et mesurez. Les valeurs et l'heure se remplissent toutes seules ; vérifiez-les et touchez **Enregistrer**. Si vous mesurez à nouveau pendant que la page est ouverte, les valeurs suivantes s'ajoutent en dessous et comptent pour la moyenne (en mode facile, elles remplacent les premières). L'écran reste allumé pendant 10 minutes.
+Ensuite, ouvrez la page de saisie d'une tension ou d'une température, aussi depuis une tournée ou en mode facile, et mesurez. Les valeurs et l'heure se remplissent toutes seules ; vérifiez-les et touchez **Enregistrer**. Si vous mesurez à nouveau pendant que la page est ouverte, les valeurs suivantes s'ajoutent en dessous et comptent pour la moyenne. L'écran reste allumé pendant 10 minutes.
 
-**Mesuré sans le téléphone ?** Seule la mesure prise à l'instant est reprise. Les plus anciennes, enregistrées dans le tensiomètre, sont laissées de côté même s'il les envoie ; saisissez-les à la main. Si son horloge a plus de 5 minutes d'écart, Health-y demande si la mesure vient d'être faite (pas en mode facile) ; réglez alors l'horloge.
+**Thermomètres :** beaucoup ne sont joignables que quelques secondes après la mesure ; ouvrez donc la page d'abord. Health-y note aussi l'endroit de la mesure, si le thermomètre l'indique.
 
-**Bon à savoir :** beaucoup de tensiomètres n'envoient une mesure qu'à une seule appli, puis l'effacent. Fermez donc l'appli du tensiomètre. Après un changement de piles, reconnectez le tensiomètre. La connexion n'est pas dans les sauvegardes : sur un nouveau téléphone, refaites-la.
+**Braun ThermoScan 7+ Connect :** appareil éteint, maintenez la touche marche environ 5 secondes, jusqu'à ce que l'écran soit bleu et que « bt » clignote. Une fois choisi, il affiche un PIN de 6 chiffres ; saisissez-le sur le téléphone. Health-y règle son horloge tout seul.
+
+**Medisana TM 750 connect :** réglez sa date et son heure à la main, pour que Health-y sache que la mesure vient d'être faite.
+
+**Mesuré sans le téléphone ?** Seule la mesure prise à l'instant est reprise. Les plus anciennes, enregistrées dans l'appareil, sont laissées de côté même s'il les envoie ; saisissez-les à la main. Si son horloge a plus de 5 minutes d'écart, Health-y demande si la mesure vient d'être faite (pas en mode facile) ; réglez alors l'horloge.
+
+**Bon à savoir :** beaucoup d'appareils n'envoient une mesure qu'à une seule appli, puis l'effacent. Fermez donc l'appli de l'appareil. Après un changement de piles, reconnectez un tensiomètre. La connexion n'est pas dans les sauvegardes : sur un nouveau téléphone, refaites-la.
 
 ## Sauvegarder et restaurer
 
