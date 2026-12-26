@@ -70,7 +70,7 @@ Ce que mesurent votre montre et votre balance Garmin, comme le sommeil, le stres
 
 ## Graphiques
 
-Dans **Mesures**, la carte de chaque type de mesure montre les derniers jours en petit : 7 au départ, un mois pour le poids. Pour la **tension**, la ligne au-dessus des barres est le pouls. Touchez une carte pour ouvrir le grand graphique. En dessous se trouvent les moyennes et toutes les mesures de la période affichée.
+Dans **Mesures**, la carte de chaque type de mesure montre les derniers jours en petit : 7 au départ, un mois pour le poids. La ligne grise avec le cœur, au-dessus de la tension et de l'oxygène sanguin, est le pouls. Touchez une carte pour ouvrir le grand graphique. En dessous se trouvent les moyennes et toutes les mesures de la période affichée.
 
 - **Période :** 1 semaine, 1, 3, 6 ou 9 mois, 1 an, ou **Tout**. Les flèches permettent de remonter dans le temps et de revenir. Une courte période montre chaque mesure ; une plus longue montre des moyennes, un point par jour, par semaine, ou par 4 semaines quand elle couvre plusieurs années.
 - **Avec les doigts :** écartez deux doigts pour voir moins de temps avec plus de détails, rapprochez-les pour en voir plus. Balayez vers la gauche ou la droite pour parcourir les dates.
@@ -145,7 +145,7 @@ Le rappel indique l'heure de son étape : pour un moment avec un délai, c'est s
 
 Dans **Paramètres > Rappels**, vous changez ces durées, choisissez les sons et essayez chaque type. Les rappels insistants et les alarmes s'arrêtent après la durée choisie, de 30 minutes à 8 heures. Avec **Jamais**, ils continuent jusqu'à votre réponse, mais un jour au plus : le suivant arrive alors. Un essai arrive après un compte à rebours de 10 secondes, le temps de verrouiller le téléphone. Si Android bloque quelque chose, par exemple les notifications, la page le dit : touchez la ligne pour l'autoriser. Sur un téléphone verrouillé, les noms sont masqués, sauf si vous désactivez **Masquer les noms sur l'écran verrouillé**. Pendant que vous utilisez le téléphone, une alarme apparaît comme une notification qui sonne en haut de l'écran ; activez **Alarmes toujours en plein écran** pour qu'elle remplisse l'écran là aussi. Android demande pour cela d'autoriser Health-y à s'afficher par-dessus les autres applis. Si l'interrupteur y est grisé, ouvrez d'abord la page d'Android sur l'app (maintenez l'icône de Health-y, puis **Infos sur l'appli**) et choisissez **Autoriser les paramètres restreints** dans le menu à trois points.
 
-Les rappels continuent tout seuls après un redémarrage, une mise à jour de l'application ou un changement de fuseau horaire.
+Les rappels continuent tout seuls après un redémarrage, une mise à jour de l'application ou un changement de fuseau horaire. Un rappel encore affiché revient aussitôt, sans son.
 
 ### Médics pour un voyage
 
