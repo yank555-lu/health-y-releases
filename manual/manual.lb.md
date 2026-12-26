@@ -299,14 +299,14 @@ Wann Garmin eng Paus freet, waart Health-y e bësse méi laang ewéi gefrot. Bis
 Health-y kann d'Wäerter direkt vun engem Bluttdrockmiesser mat Bluetooth iwwerhuelen, ouni aner App. Dat geet mat Miesser, déi dem Bluetooth-Standard fir Bluttdrock follegen; dat maachen net all.
 
 1. Schalt an Android de Standuert un: e gëtt gebraucht, fir de Miesser ze fannen, net fir ze wëssen, wou's de bass.
-2. Hal d'Starttast vum Miesser gedréckt, bis e prett ass fir ze koppelen. Munch weisen dann „Pr“.
+2. Hal d'Starttast vum Miesser gedréckt, bis e prett ass fir ze koppelen. Munch weisen dann „Pr“. Wann e beim Verbannen e Code weist, tipp en um Handy an.
 3. Tipp an **Astellungen > Bluttdrockmiesser** op **Miesser verbannen**, erlaab Apparater an der Géigend a wiel däi Miesser.
 
 Duerno méchs de d'Säit op, fir e Bluttdrock anzedroen, och aus enger Ronn oder am einfache Modus, a mooss. D'Wäerter an d'Auerzäit fëlle sech vum selwen aus; kuck se no an tipp op **Späicheren**. Wann's de nach eng Kéier mooss, soulaang d'Säit op ass, kommen déi nächst Wäerter drënner an zielen fir de Mëttelwäert (am einfache Modus ersetzen se déi éischt). Den Ecran bleift esou laang 10 Minutten un.
 
-**Ouni Handy gemooss?** Vill Miesser schécken gespäichert Miessungen d'nächst Kéier mat. Si stinn ënner **Och vum Miesser, nach net gespäichert**, all mat hirer Auerzäit: **All späicheren** setzt se bei d'Persoun op der Säit, d'Dreckskëscht geheit eng ewech. Si waarden do, bis de eent vun deenen zwee méchs. Den einfache Modus weist se net.
+**Ouni Handy gemooss?** Just déi Miessung, déi's de grad gemaach hues, gëtt iwwerholl. Eeler, déi de Miesser gespäichert huet, bleiwen ewech, och wann en se matschéckt; dro se manuell an.
 
-**Gutt ze wëssen:** all Miessung geet just un eng App, duerno läscht de Miesser se. Maach also d'App vum Miesser zou. Verbann de Miesser nei, wann's de d'Batterien ausgetosch hues. D'Verbindung ass net an de Backupen: op engem neien Handy verbënns de en nach eng Kéier.
+**Gutt ze wëssen:** vill Miesser schécken eng Miessung just un eng App a läsche se duerno. Maach also d'App vum Miesser zou. Verbann de Miesser nei, wann's de d'Batterien ausgetosch hues. D'Verbindung ass net an de Backupen: op engem neien Handy verbënns de en nach eng Kéier.
 
 ## Backup an zerécksetzen
 
