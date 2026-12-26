@@ -70,7 +70,7 @@ Con **Personalizza**, in fondo alla pagina, scegli le schede: − ne toglie una,
 
 ## Grafici
 
-In **Misurazioni** la scheda di ogni tipo di misurazione mostra in piccolo gli ultimi giorni: 7 all'inizio, un mese per il peso. Per la **pressione**, la linea sopra le barre è il polso. Tocca una scheda per il grafico grande. Sotto trovi le medie e tutte le misurazioni del periodo mostrato.
+In **Misurazioni** la scheda di ogni tipo di misurazione mostra in piccolo gli ultimi giorni: 7 all'inizio, un mese per il peso. La linea grigia con il cuore, sopra la pressione e l'ossigeno nel sangue, è il polso. Tocca una scheda per il grafico grande. Sotto trovi le medie e tutte le misurazioni del periodo mostrato.
 
 - **Periodo:** 1 settimana, 1, 3, 6 o 9 mesi, 1 anno, oppure **Tutto**. Con le frecce vai indietro nel tempo e di nuovo avanti. Un periodo breve mostra ogni misurazione; uno più lungo mostra le medie, un punto al giorno, a settimana, oppure ogni 4 settimane quando copre più anni.
 - **Con le dita:** allontana due dita per vedere meno tempo con più dettagli, avvicinale per vederne di più. Scorri a sinistra o a destra per passare da una data all'altra.
@@ -145,7 +145,7 @@ Il promemoria mostra quando tocca al suo passo: per un momento con un ritardo è
 
 In **Impostazioni > Promemoria** cambi questi tempi, scegli i suoni e provi ogni tipo. I promemoria insistenti e gli allarmi smettono dopo il tempo scelto, da 30 minuti a 8 ore. Con **Mai** continuano finché non rispondi, ma al massimo per un giorno: poi tocca già al prossimo. Una prova arriva dopo un conto alla rovescia di 10 secondi, il tempo di bloccare il telefono. Se Android blocca qualcosa, per esempio le notifiche, la pagina lo dice: tocca la riga per consentirlo. A telefono bloccato i nomi sono nascosti, a meno che tu non disattivi **Nascondi i nomi sulla schermata di blocco**. Mentre usi il telefono, un allarme appare come notifica che suona in alto; attiva **Allarmi sempre a tutto schermo** perché riempia lo schermo anche allora. Per questo Android chiede di consentire a Health-y di mostrarsi sopra le altre app. Se l'interruttore lì è grigio, apri prima la pagina di Android sull'app (tieni premuta l'icona di Health-y, poi **Informazioni app**) e scegli **Consenti impostazioni con limitazioni** nel menu con i tre puntini.
 
-I promemoria continuano da soli dopo un riavvio, un aggiornamento dell'app o un cambio di fuso orario.
+I promemoria continuano da soli dopo un riavvio, un aggiornamento dell'app o un cambio di fuso orario. Un promemoria ancora visibile torna subito, senza suono.
 
 ### Farmaci per un viaggio
 
