@@ -318,7 +318,7 @@ Setz mat **Späicherplaz derbäisetzen** esou vill derbäi, wéi's de wëlls.
 
 ### Wéini d'Backupe lafen
 
-- **All Dag e Backup** ëm eng Auerzäit, déi's de eraussichs (Standard 03:00).
+- **All Dag e Backup** ëm eng Auerzäit, déi's de eraussichs (Standard 03:00). E fänkt op d'Minutt un, och wann den Handy schléift.
 - **No Ännerunge sécheren**, e puer Minutten nodeems du eppes geännert hues.
 - **Elo sécheren** zu all Moment, op d'Späicherplaze fir déi deeglech Backupen (op all aktiv, wann et keng esou gëtt).
 
