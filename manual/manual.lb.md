@@ -70,7 +70,7 @@ Mat **Upassen** um Enn vun der Säit wiels de d'Kaarten aus: − hëlt eng ewech
 
 ## Grafiken
 
-Ënner **Miesswäerter** weist d'Kaart vun all Zort Miesswäert déi lescht Deeg am Klengen: am Ufank 7, beim Gewiicht ee Mount. Beim **Bluttdrock** ass d'Linn iwwer de Balken de Puls. Tipp op eng Kaart fir déi grouss Grafik. Drënner stinn d'Duerchschnëtter an all d'Miesswäerter vun där Zäit.
+Ënner **Miesswäerter** weist d'Kaart vun all Zort Miesswäert déi lescht Deeg am Klengen: am Ufank 7, beim Gewiicht ee Mount. Déi gro Linn mam Häerz, iwwer Bluttdrock a Sauerstoff am Blutt, ass de Puls. Tipp op eng Kaart fir déi grouss Grafik. Drënner stinn d'Duerchschnëtter an all d'Miesswäerter vun där Zäit.
 
 - **Zäit:** 1 Woch, 1, 3, 6 oder 9 Méint, 1 Joer, oder **Alles**. Mat de Feiler gees de an der Zäit zréck an erëm no vir. Eng kuerz Zäit weist all Miesswäert, eng méi laang weist Duerchschnëtter: ee Punkt pro Dag, pro Woch, oder pro 4 Wochen, wann et e puer Joer sinn.
 - **Mat de Fanger:** zéi zwee Fanger auserneen, fir manner Zäit méi genee ze gesinn, oder zesummen, fir méi ze gesinn. Wësch no lénks oder riets, fir duerch d'Deeg ze goen.
@@ -145,7 +145,7 @@ D'Erënnerung weist, wéini hire Schrëtt un der Rei ass: bei engem Moment mat e
 
 Ënner **Astellungen > Erënnerungen** änners de dës Zäiten, wiels Téin a probéiers all Zort aus. Haartnäckeg Erënnerungen an Alarmer halen no der gewielter Zäit op, vun 30 Minutte bis 8 Stonnen. Mat **Ni** maache se weider, bis's du äntwers, mee héchstens een Dag laang: dann ass schonn déi nächst un der Rei. En Test kënnt no engem Countdown vun 10 Sekonnen, esou kanns de den Handy nach spären. Wann Android eppes zeréckhält, zum Beispill Benoriichtegungen, steet et do: tipp op d'Zeil, fir et z'erlaben. Um gespaarten Handy sinn d'Nimm verstoppt, ausser du schalts **Nimm um gespaarten Ecran verstoppen** aus. Wann's de den Handy benotz, kënnt en Alarm als Benoriichtegung uewen um Ecran, déi schellt; schalt **Alarmer ëmmer um ganzen Ecran** un, fir datt en och dann den Ecran fëllt. Android freet dofir, datt's de Health-y erlaabs, iwwer aneren Appen ze stoen. Wann de Schalter do gro ass, maach fir d'éischt dem Android seng Säit iwwer d'App op (hal d'Symbol vun Health-y gedréckt, dann **App-Info**) a wiel am Menü mat den dräi Punkten, fir déi ageschränkt Astellungen z'erlaben.
 
-No engem Neistart, engem Update vun der App oder engem Wiessel vun der Zäitzon lafen d'Erënnerungen vu selwer weider.
+No engem Neistart, engem Update vun der App oder engem Wiessel vun der Zäitzon lafen d'Erënnerungen vu selwer weider. Eng Erënnerung, déi nach do war, ass direkt nees do, ouni Toun.
 
 ### Medikamenter fir op d'Rees
 
