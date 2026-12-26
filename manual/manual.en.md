@@ -36,12 +36,12 @@ In **Today**, tap **+** and choose what you measured. The numbers start at your 
 | --- | --- |
 | Blood pressure | Upper and lower value, pulse, which arm or wrist |
 | Blood sugar | When: fasting, before or after a meal, at bedtime. Measured with: finger, CGM (a sensor) or lab; set the usual one in **Settings > People** |
-| Temperature | Where it was measured |
+| Temperature | Where it was measured, for example in the right or left ear |
 | Weight | |
 
-**Several blood pressure readings in a row:** tap **Measured again** and enter the next one. They count as one reading, with their average.
+**Several readings in a row**, for blood pressure or temperature (in both ears, for example): tap **Measured again** and enter the next one. They count as one reading, with their average. For temperature, each one has its own place: the first two are suggested as right and left ear. In **Settings > Units** you choose the other order, or always the same place.
 
-**With a Bluetooth monitor**, the numbers come by themselves. See [Blood pressure monitor](#blood-pressure-monitor).
+**With a Bluetooth blood pressure monitor or thermometer**, the numbers come by themselves. See [Measuring devices](#measuring-devices).
 
 **Unusual values:** if a number looks like a typing mistake or the wrong unit, or the time is in the future, Health-y asks **Is this right?** before saving. You can always save anyway.
 
@@ -49,7 +49,7 @@ In **Today**, tap **+** and choose what you measured. The numbers start at your 
 
 ### Food
 
-With **+ > Food** you note what you ate or drank. The **Meal** (breakfast, lunch, dinner, snack or drink) follows the time of day; pick another if it's wrong. Under **What** you write it in your own words, or pick something you entered recently with the arrow. You can also leave it empty.
+With **+ > Food** you note what you ate or drank. The **Meal** (breakfast, lunch, dinner, snack or drink) follows the time of day; pick another if it's wrong. If it's nearly always the same, choose it in **Settings > Units** under **Suggested meal**. Under **What** you write it in your own words, or pick something you entered recently with the arrow. You can also leave it empty.
 
 If you count **carbohydrates**, switch on **Note carbohydrates** in **Settings > Units**. Each meal then has a field for the grams, and Today shows them on the right.
 
@@ -176,12 +176,12 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 | --- | --- |
 | Display | Theme (light, dark, black), colors from the wallpaper or an accent color of your choice (ready-made, or any with **Custom…**), language, date format, orientation |
 | People | People and their target ranges |
-| Units | mg/dL or mmol/L, °C or °F, kg or lb. You can switch at any time; readings are converted. Here you also switch on carbohydrates for food |
+| Units | mg/dL or mmol/L, °C or °F, kg or lb. You can switch at any time; readings are converted. Here you also switch on carbohydrates for food and choose the suggested meal |
 | Graphs | For every kind of reading, the time the card in Readings shows and the time the large graph opens with, which blood sugar graph comes first, and whether medicines on demand show weekdays or months |
 | Reminders | How reminders repeat, what they show, and a test |
 | App lock & widget | Who can open the app, what can be changed in it, and what the home screen shows. See below |
 | Garmin | Takes over what your Garmin watch and scale measure. See below |
-| Blood pressure monitor | Takes the values straight from a monitor with Bluetooth. See below |
+| Measuring devices | Takes the values straight from blood pressure monitors and thermometers with Bluetooth. See below |
 | Export | The doctor's report (PDF), or all data as a file for other programs. See below |
 | Import & delete | Takes over readings from an Excel file, or deletes them all. See below |
 | Backups | See below |
@@ -193,7 +193,7 @@ With **Lock the app**, Health-y only opens with your finger, your face or the ph
 
 With **Only Today and Readings**, Health-y is in the **locked mode**. It's for a phone where everything is set up and nobody should change it by accident. You can still tick off, enter and correct everything in **Today** and **Readings**, but rounds, medicines, trips and **Personalize** are gone. The rest is behind the padlock at the top right: hold it until it opens, then tap it within 3 seconds. Now the whole app is there, settings included, and the padlock stays open. Tap it to lock again. It also locks by itself: together with the app lock, or without one after 5 minutes away from the app, and always after a restart. A value you're entering stays. When you turn the mode on, the padlock is still open, so you can go on setting things up: tap it to start the mode, or leave it to lock by itself. To turn the locked mode off, open the padlock and go to **Settings**. A tapped notification about a new version still opens the update; those about backups and Garmin only open **Today**. Unlike the app lock, the locked mode asks for no PIN: it protects from accidents, not from other people. If you want it to ask, turn on **Unlock with finger or PIN**, below the modes once one is on. Holding the padlock then asks for your finger, your face or the phone's PIN right away, instead of the tap. The phone needs a screen lock of its own for this.
 
-The **easy mode** goes further, for someone who isn't at home with apps. It includes the locked mode and shows a single page: what's to do now, in large letters. For medicines there's **All taken**, or **Not all taken** to tick off which ones were; the others stay open, or you choose **Skip the rest**. Before anything is skipped, the page asks once more. Values are typed with large keys, and a meal takes one tap on **Eaten**. The next thing follows by itself. What was missed comes first, in red. If you answer that it was taken, eaten or measured, choose between **Just now** and the planned time. **Undo** takes the last answer back for 5 minutes. When there's nothing to do, the page says so, with the time of the next round. **Do it now already** opens that one before its time (**Back** closes it again), and **What was today?** shows the day to look at, with the values you measured. To measure something in between, tap **+** at the top and choose what. Medicines on demand can't be entered in the easy mode. For anything else, open the padlock: the whole app shows, and the easy page comes back when it locks.
+The **easy mode** goes further, for someone who isn't at home with apps. It includes the locked mode and shows a single page: what's to do now, in large letters. For medicines there's **All taken**, or **Not all taken** to tick off which ones were; the others stay open, or you choose **Skip the rest**. Before anything is skipped, the page asks once more. Values are typed with large keys, and a meal takes one tap on **Eaten**. The next thing follows by itself. What was missed comes first, in red. If you answer that it was taken, eaten or measured, choose between **Just now** and the planned time. **Undo** takes the last answer back for 5 minutes. When there's nothing to do, the page says so, with the time of the next round. **Do it now already** opens that one before its time (**Back** closes it again), and **What was today?** shows the day, with the values you measured. For a blood pressure or a temperature, **Measure again** adds another one for the average, and **Back** drops it again. To measure something in between, tap **+** at the top and choose what. Made a mistake? **What was today?** lists it under **Also measured**; tap it there to delete it. Medicines on demand can't be entered in the easy mode. For anything else, open the padlock: the whole app shows, and the easy page comes back when it locks.
 
 The **widget** on the home screen comes in three looks: with a ring that shows how much of today is done, as a timeline with all rounds of the day, or with a large time on your accent color. Each shows the next round of today, what's in it, what was missed and what comes after. Make it larger to see more. Tap it to open **Today**. Add it with **Add to the home screen** and the look you like, or by holding your finger on the home screen. With several people, it shows whose round it is.
 
@@ -294,19 +294,25 @@ Older data follows bit by bit in the background, from the newest to the oldest, 
 
 If Garmin asks for a pause, Health-y waits a little longer than asked. Until then **Get now** is off, and the page says from when it works again.
 
-## Blood pressure monitor
+## Measuring devices
 
-Health-y can take the values straight from a blood pressure monitor with Bluetooth, without another app. It works with monitors that follow the Bluetooth standard for blood pressure; not all do.
+Health-y can take the values straight from blood pressure monitors and thermometers with Bluetooth, without another app. It works with devices that follow the Bluetooth standard for blood pressure or temperature; not all do. The Braun ThermoScan 7+ Connect has a way of its own that Health-y knows too.
 
-1. Turn on location in Android: it's needed to find the monitor, not to know where you are.
-2. Hold the start button of the monitor until it's ready to pair. Some then show "Pr". If it shows a code when connecting, type that on the phone.
-3. In **Settings > Blood pressure monitor**, tap **Connect monitor**, allow nearby devices, and pick your monitor. You can connect several monitors the same way; Health-y waits for those with a tick, and the bin removes one.
+1. Turn on location in Android: it's needed to find the device, not to know where you are.
+2. Hold the start button of the device until it's ready to pair. Some then show "Pr" or "bt". If it shows a code when connecting, type that on the phone.
+3. In **Settings > Measuring devices**, tap **Connect device**, allow nearby devices, and pick your device. You can connect several devices the same way; Health-y waits for those with a tick, and the bin removes one.
 
-From then on, open the page to enter a blood pressure, also from a round or in the easy mode, and measure. The values and the time fill in by themselves; check them and tap **Save**. If you measure again while the page is open, the next values go below and count for the average (in the easy mode they replace the first ones). The screen stays on for 10 minutes meanwhile.
+From then on, open the page to enter a blood pressure or a temperature, also from a round or in the easy mode, and measure. The values and the time fill in by themselves; check them and tap **Save**. If you measure again while the page is open, the next values go below and count for the average. The screen stays on for 10 minutes meanwhile.
 
-**Measured without the phone?** Only the reading taken just now is filled in. Older ones that the monitor has stored are left out, even if it sends them along; enter those by hand. If its clock is off by more than 5 minutes, Health-y asks whether the reading was just now (not in the easy mode); set the clock then.
+**Thermometers:** many can only be reached for a few seconds after measuring, so open the page first. Health-y also notes where it was measured, if the thermometer says so.
 
-**Good to know:** many monitors send a reading to one app only and then delete it. So close the monitor's own app. After changing the batteries, connect the monitor again. The connection isn't in backups: on a new phone, connect it once more.
+**Braun ThermoScan 7+ Connect:** from off, hold its power button for about 5 seconds, until the screen is blue and "bt" flashes. When you've picked it, it shows a PIN of 6 digits; type that on the phone. Health-y sets its clock by itself.
+
+**Medisana TM 750 connect:** set its date and time by hand, so that Health-y can tell that a reading is from now.
+
+**Measured without the phone?** Only the reading taken just now is filled in. Older ones that the device has stored are left out, even if it sends them along; enter those by hand. If its clock is off by more than 5 minutes, Health-y asks whether the reading was just now (not in the easy mode); set the clock then.
+
+**Good to know:** many devices send a reading to one app only and then delete it. So close the device's own app. After changing the batteries, connect a blood pressure monitor again. The connection isn't in backups: on a new phone, connect it once more.
 
 ## Backups and restore
 
