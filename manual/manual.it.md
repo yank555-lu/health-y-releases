@@ -317,7 +317,9 @@ Da quel momento apri la pagina per inserire una pressione, una temperatura o l'o
 
 **Misurato senza il telefono?** Viene ripresa solo la misurazione appena fatta. Quelle più vecchie, memorizzate nel misuratore, restano fuori anche se le invia; inseriscile a mano. Se il suo orologio sbaglia di oltre 5 minuti, Health-y chiede se la misurazione è di adesso (non nella modalità facile); regola allora l'orologio (per il PO 60 lo fa Health-y).
 
-**Buono a sapersi:** molti misuratori inviano una misurazione a una sola app e poi la cancellano. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo un misuratore di pressione. Il collegamento non è nei backup: su un telefono nuovo, collegalo di nuovo.
+**Quale misuratore era?** Health-y lo annota per ogni misura che arriva da un misuratore e per i pesi di Garmin; è anche nelle esportazioni. Quando digiti un valore, scegli tu il **Misuratore** nella pagina della misura, subito o più tardi. Per uno senza Bluetooth, come il misuratore di pressione in ufficio, tocca **Aggiungi senza Bluetooth** in **Impostazioni > Misuratori** e dagli un nome. Se rimuovi un misuratore, le sue misure conservano il nome.
+
+**Buono a sapersi:** molti misuratori inviano una misurazione a una sola app e poi la cancellano. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo un misuratore di pressione. L'elenco dei misuratori è nei backup, con i nomi e gli indirizzi Bluetooth, ma non il collegamento stesso: su un telefono nuovo collegali ancora una volta. Health-y allora li riconosce, o chiede se è uno di quelli vecchi.
 
 ## Backup e ripristino
 
