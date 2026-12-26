@@ -318,7 +318,7 @@ Add as many as you like with **Add destination**.
 
 ### When backups run
 
-- **Daily backup** at a time you pick (default 03:00).
+- **Daily backup** at a time you pick (default 03:00). It starts on the minute, also while the phone sleeps.
 - **Back up after changes**, a few minutes after you change something.
 - **Back up now** at any time, to the destinations that take daily backups (to every active one if none does).
 
