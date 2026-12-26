@@ -40,7 +40,7 @@ Tippe in **Heute** auf **+** und wähle, was du gemessen hast. Die Zahlen beginn
 | Gewicht | |
 | Sauerstoff im Blut | Den Puls, wenn du ihn kennst |
 
-**Mehrere Messungen hintereinander**, beim Blutdruck oder bei der Temperatur (zum Beispiel in beiden Ohren): Tippe auf **Nochmals gemessen** und trage die nächste ein. Sie zählen als eine Messung, mit ihrem Mittelwert. Bei der Temperatur hat jede ihre eigene Stelle: Für die ersten beiden werden rechtes und linkes Ohr vorgeschlagen. In **Einstellungen > Einheiten** wählst du die andere Reihenfolge oder immer dieselbe Stelle.
+**Mehrere Messungen hintereinander**, beim Blutdruck oder bei der Temperatur (zum Beispiel in beiden Ohren): Tippe auf **Nochmals gemessen** und trage die nächste ein. Sie zählen als eine Messung, mit ihrem Mittelwert. Bei der Temperatur hat jede ihre eigene Stelle: Für die erste wird das rechte Ohr vorgeschlagen, für die zweite das linke. In **Einstellungen > Einheiten** wählst du die andere Reihenfolge oder immer dieselbe Stelle (dann wird für die erste nichts vorgeschlagen).
 
 **Mit einem Blutdruckmessgerät, Thermometer oder Pulsoximeter mit Bluetooth** kommen die Zahlen von selbst. Siehe [Messgeräte](#messgeräte).
 
@@ -317,7 +317,7 @@ Danach öffnest du die Seite, um einen Blutdruck, eine Temperatur oder den Sauer
 
 **Ohne Handy gemessen?** Nur die gerade gemachte Messung wird übernommen. Ältere, die das Messgerät gespeichert hat, bleiben außen vor, auch wenn es sie mitschickt; trage sie von Hand ein. Geht seine Uhr mehr als 5 Minuten falsch, fragt Health-y, ob die Messung gerade eben war (nicht im einfachen Modus); stelle dann die Uhr (beim PO 60 macht Health-y das selbst).
 
-**Welches Messgerät war es?** Health-y notiert es bei jeder Messung, die von einem Messgerät kommt, und bei den Gewichten von Garmin; es steht auch in den Exporten. Tippst du einen Wert ein, wähle das **Messgerät** auf der Seite der Messung selbst aus, gleich oder später. Für eines ohne Bluetooth, etwa das Blutdruckmessgerät im Büro, tippe in **Einstellungen > Messgeräte** auf **Ohne Bluetooth hinzufügen** und gib ihm einen Namen. Entfernst du ein Messgerät, behalten seine Messungen den Namen.
+**Welches Messgerät war es?** Health-y notiert es bei jeder Messung, die von einem Messgerät kommt, und bei den Gewichten von Garmin; es steht auch in der Liste unter der Grafik und in den Exporten. Tippst du einen Wert ein, wähle das **Messgerät** auf der Seite der Messung selbst aus, gleich oder später. Für eines ohne Bluetooth, etwa das Blutdruckmessgerät im Büro, tippe in **Einstellungen > Messgeräte** auf **Ohne Bluetooth hinzufügen** und gib ihm einen Namen. Entfernst du ein Messgerät, behalten seine Messungen den Namen.
 
 **Gut zu wissen:** Viele Messgeräte schicken eine Messung nur an eine App und löschen sie danach. Schließe also die App des Messgeräts. Verbinde ein Blutdruckmessgerät nach einem Batteriewechsel neu. Die Liste der Messgeräte ist in Backups, mit Namen und Bluetooth-Adressen, aber nicht die Verbindung selbst: Auf einem neuen Handy verbindest du sie noch einmal. Health-y erkennt sie dann wieder oder fragt, ob es eines der alten ist.
 
