@@ -70,7 +70,7 @@ What your Garmin watch and scale measure, such as sleep, stress or steps, gets c
 
 ## Graphs
 
-In **Readings**, the card of each kind of reading shows the last days in small: 7 at first, a month for weight. On **Blood pressure**, the pulse is the line above the bars. Tap a card for the big graph. Under it are the averages and all readings of the time shown.
+In **Readings**, the card of each kind of reading shows the last days in small: 7 at first, a month for weight. The grey line with the heart, above blood pressure and blood oxygen, is the pulse. Tap a card for the big graph. Under it are the averages and all readings of the time shown.
 
 - **Time:** 1 week, 1, 3, 6 or 9 months, 1 year, or **All**. The arrows go back in time and forward again. A short time shows every reading; a longer one shows averages, one point per day, per week, or per 4 weeks when it covers several years.
 - **With your fingers:** pull two fingers apart to see less time in more detail, or together to see more. Swipe left or right to go through the dates.
@@ -145,7 +145,7 @@ The reminder shows when its step is due: for a moment with a delay, that's its o
 
 In **Settings > Reminders** you change these times, pick sounds, and try each kind out. Insistent reminders and alarms stop after the time you choose, from 30 minutes to 8 hours. With **Never**, they go on until you answer, but for a day at most: by then the next one is due. A test comes after a 10-second countdown, time enough to lock the phone. If Android holds something back, for example notifications, the page says so: tap the line to allow it. On a locked phone, names are hidden unless you switch **Hide names on the lock screen** off. While you're using the phone, an alarm shows as a ringing notification at the top; switch **Alarms always on the whole screen** on to have it fill the screen then too. Android asks to allow Health-y to display over other apps for that. If the switch there is grey, first open Android's page about the app (hold the Health-y icon, then **App info**) and pick **Allow restricted settings** in the menu with the three dots.
 
-Reminders continue by themselves after a restart, an app update or a change of time zone.
+Reminders continue by themselves after a restart, an app update or a change of time zone. A reminder that was still showing is there again right away, without a sound.
 
 ### Meds for a trip
 
