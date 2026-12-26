@@ -41,6 +41,8 @@ In **Today**, tap **+** and choose what you measured. The numbers start at your 
 
 **Several blood pressure readings in a row:** tap **Measured again** and enter the next one. They count as one reading, with their average.
 
+**With a Bluetooth monitor**, the numbers come by themselves. See [Blood pressure monitor](#blood-pressure-monitor).
+
 **Unusual values:** if a number looks like a typing mistake or the wrong unit, or the time is in the future, Health-y asks **Is this right?** before saving. You can always save anyway.
 
 **Correcting:** tap a reading to change it, or delete it with the bin.
@@ -179,6 +181,7 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 | Reminders | How reminders repeat, what they show, and a test |
 | App lock & widget | Who can open the app, what can be changed in it, and what the home screen shows. See below |
 | Garmin | Takes over what your Garmin watch and scale measure. See below |
+| Blood pressure monitor | Takes the values straight from a monitor with Bluetooth. See below |
 | Export | The doctor's report (PDF), or all data as a file for other programs. See below |
 | Import & delete | Takes over readings from an Excel file, or deletes them all. See below |
 | Backups | See below |
@@ -290,6 +293,20 @@ Just stepped on the scale? When you enter a weight, also from a round, **Get fro
 Older data follows bit by bit in the background, from the newest to the oldest, until there is nothing older. That can take a few hours for many years. The curves of the pulse come last and slowly, 8 days every 2 hours, as Garmin has to be asked for each day on its own: a year takes about 4 days.
 
 If Garmin asks for a pause, Health-y waits a little longer than asked. Until then **Get now** is off, and the page says from when it works again.
+
+## Blood pressure monitor
+
+Health-y can take the values straight from a blood pressure monitor with Bluetooth, without another app. It works with monitors that follow the Bluetooth standard for blood pressure; not all do.
+
+1. Turn on location in Android: it's needed to find the monitor, not to know where you are.
+2. Hold the start button of the monitor until it's ready to pair. Some then show "Pr".
+3. In **Settings > Blood pressure monitor**, tap **Connect monitor**, allow nearby devices, and pick your monitor.
+
+From then on, open the page to enter a blood pressure, also from a round or in the easy mode, and measure. The values and the time fill in by themselves; check them and tap **Save**. If you measure again while the page is open, the next values go below and count for the average (in the easy mode they replace the first ones). The screen stays on for 10 minutes meanwhile.
+
+**Measured without the phone?** Many monitors send stored readings along next time. They're listed under **Also from the monitor, not saved yet**, each with its time: **Save all** adds them for the person on the page, the bin throws one away. They wait there until you do either. The easy mode doesn't show them.
+
+**Good to know:** each reading goes to one app only, then the monitor deletes it. So close the monitor's own app. After changing the batteries, connect the monitor again. The connection isn't in backups: on a new phone, connect it once more.
 
 ## Backups and restore
 
