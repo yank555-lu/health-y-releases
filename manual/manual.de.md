@@ -41,6 +41,8 @@ Tippe in **Heute** auf **+** und wähle, was du gemessen hast. Die Zahlen beginn
 
 **Mehrere Blutdruckmessungen hintereinander:** tippe auf **Nochmals gemessen** und trage die nächste ein. Sie zählen als eine Messung, mit ihrem Mittelwert.
 
+**Mit einem Bluetooth-Messgerät** kommen die Zahlen von selbst. Siehe [Blutdruckmessgerät](#blutdruckmessgerät).
+
 **Ungewöhnliche Werte:** Wenn eine Zahl nach einem Tippfehler oder der falschen Einheit aussieht oder die Zeit in der Zukunft liegt, fragt Health-y vor dem Speichern **Stimmt das?** Du kannst immer trotzdem speichern.
 
 **Korrigieren:** Tippe auf einen Messwert, um ihn zu ändern, oder lösche ihn mit dem Papierkorb.
@@ -179,6 +181,7 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 | Erinnerungen | Wie sie sich wiederholen, was sie zeigen, und ein Test |
 | App-Sperre & Widget | Wer die App öffnen kann, was man darin ändern kann, und was der Startbildschirm zeigt. Siehe unten |
 | Garmin | Übernimmt, was deine Garmin-Uhr und -Waage messen. Siehe unten |
+| Blutdruckmessgerät | Übernimmt die Werte direkt von einem Messgerät mit Bluetooth. Siehe unten |
 | Exportieren | Der Bericht für den Arzt (PDF), oder alle Daten als Datei für andere Programme. Siehe unten |
 | Importieren & löschen | Übernimmt Messwerte aus einer Excel-Datei oder löscht alle. Siehe unten |
 | Sicherungen | Siehe unten |
@@ -290,6 +293,20 @@ Gerade auf der Waage gestanden? Wenn du ein Gewicht einträgst, auch aus einer R
 Ältere Daten folgen nach und nach im Hintergrund, von den neuesten zu den ältesten, bis nichts Älteres mehr da ist. Bei vielen Jahren kann das ein paar Stunden dauern. Die Kurven vom Puls kommen zuletzt und langsam, 8 Tage alle 2 Stunden, weil Garmin nach jedem Tag einzeln gefragt werden muss: Ein Jahr dauert etwa 4 Tage.
 
 Bittet Garmin um eine Pause, wartet Health-y etwas länger als verlangt. Bis dahin ist **Jetzt abrufen** ausgeschaltet, und die Seite sagt, ab wann es wieder geht.
+
+## Blutdruckmessgerät
+
+Health-y kann die Werte direkt von einem Blutdruckmessgerät mit Bluetooth übernehmen, ohne andere App. Das geht mit Messgeräten, die dem Bluetooth-Standard für Blutdruck folgen; das tun nicht alle.
+
+1. Schalte in Android den Standort ein: Er wird gebraucht, um das Messgerät zu finden, nicht um zu wissen, wo du bist.
+2. Halte die Starttaste des Messgeräts, bis es zum Koppeln bereit ist. Manche zeigen dann „Pr“.
+3. Tippe in **Einstellungen > Blutdruckmessgerät** auf **Messgerät verbinden**, erlaube Geräte in der Nähe und wähle dein Messgerät.
+
+Danach öffnest du die Seite, um einen Blutdruck einzutragen, auch aus einer Runde oder im einfachen Modus, und misst. Werte und Uhrzeit füllen sich von selbst aus; prüfe sie und tippe auf **Speichern**. Misst du noch einmal, solange die Seite offen ist, kommen die nächsten Werte darunter und zählen für den Mittelwert (im einfachen Modus ersetzen sie die ersten). Der Bildschirm bleibt so lange 10 Minuten an.
+
+**Ohne Handy gemessen?** Viele Messgeräte schicken gespeicherte Messungen beim nächsten Mal mit. Sie stehen unter **Auch vom Messgerät, noch nicht gespeichert**, jede mit ihrer Uhrzeit: **Alle speichern** fügt sie der Person auf der Seite hinzu, der Papierkorb wirft eine weg. Sie warten dort, bis du eines von beidem tust. Der einfache Modus zeigt sie nicht.
+
+**Gut zu wissen:** Jede Messung geht nur an eine App, danach löscht das Messgerät sie. Schließe also die App des Messgeräts. Verbinde das Messgerät nach einem Batteriewechsel neu. Die Verbindung ist nicht in Backups: Auf einem neuen Handy verbindest du es noch einmal.
 
 ## Sichern und wiederherstellen
 
