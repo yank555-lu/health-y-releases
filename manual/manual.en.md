@@ -299,14 +299,14 @@ If Garmin asks for a pause, Health-y waits a little longer than asked. Until the
 Health-y can take the values straight from a blood pressure monitor with Bluetooth, without another app. It works with monitors that follow the Bluetooth standard for blood pressure; not all do.
 
 1. Turn on location in Android: it's needed to find the monitor, not to know where you are.
-2. Hold the start button of the monitor until it's ready to pair. Some then show "Pr".
+2. Hold the start button of the monitor until it's ready to pair. Some then show "Pr". If it shows a code when connecting, type that on the phone.
 3. In **Settings > Blood pressure monitor**, tap **Connect monitor**, allow nearby devices, and pick your monitor.
 
 From then on, open the page to enter a blood pressure, also from a round or in the easy mode, and measure. The values and the time fill in by themselves; check them and tap **Save**. If you measure again while the page is open, the next values go below and count for the average (in the easy mode they replace the first ones). The screen stays on for 10 minutes meanwhile.
 
-**Measured without the phone?** Many monitors send stored readings along next time. They're listed under **Also from the monitor, not saved yet**, each with its time: **Save all** adds them for the person on the page, the bin throws one away. They wait there until you do either. The easy mode doesn't show them.
+**Measured without the phone?** Only the reading taken just now is filled in. Older ones that the monitor has stored are left out, even if it sends them along; enter those by hand.
 
-**Good to know:** each reading goes to one app only, then the monitor deletes it. So close the monitor's own app. After changing the batteries, connect the monitor again. The connection isn't in backups: on a new phone, connect it once more.
+**Good to know:** many monitors send a reading to one app only and then delete it. So close the monitor's own app. After changing the batteries, connect the monitor again. The connection isn't in backups: on a new phone, connect it once more.
 
 ## Backups and restore
 
