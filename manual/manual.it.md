@@ -299,14 +299,14 @@ Se Garmin chiede una pausa, Health-y aspetta un po' più a lungo del richiesto. 
 Health-y può prendere i valori direttamente da un misuratore di pressione Bluetooth, senza un'altra app. Funziona con i misuratori che seguono lo standard Bluetooth per la pressione; non tutti lo fanno.
 
 1. Attiva la posizione in Android: serve a trovare il misuratore, non a sapere dove sei.
-2. Tieni premuto il tasto di avvio del misuratore finché è pronto all'abbinamento. Alcuni mostrano "Pr".
+2. Tieni premuto il tasto di avvio del misuratore finché è pronto all'abbinamento. Alcuni mostrano "Pr". Se durante il collegamento mostra un codice, digitalo sul telefono.
 3. In **Impostazioni > Misuratore di pressione** tocca **Collega il misuratore**, consenti i dispositivi nelle vicinanze e scegli il tuo misuratore.
 
 Da quel momento apri la pagina per inserire una pressione, anche da un giro o nella modalità facile, e misura. I valori e l'ora si compilano da soli; controllali e tocca **Salva**. Se misuri di nuovo mentre la pagina è aperta, i valori successivi si aggiungono sotto e contano per la media (nella modalità facile sostituiscono i primi). Intanto lo schermo resta acceso per 10 minuti.
 
-**Misurato senza il telefono?** Molti misuratori inviano le misurazioni memorizzate la volta dopo. Sono sotto **Anche dal misuratore, non ancora salvato**, ognuna con la sua ora: **Salva tutto** le aggiunge alla persona della pagina, il cestino ne elimina una. Restano lì finché non fai una delle due cose. La modalità facile non le mostra.
+**Misurato senza il telefono?** Viene ripresa solo la misurazione appena fatta. Quelle più vecchie, memorizzate nel misuratore, restano fuori anche se le invia; inseriscile a mano.
 
-**Buono a sapersi:** ogni misurazione va a una sola app, poi il misuratore la cancella. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo il misuratore. Il collegamento non è nei backup: su un telefono nuovo, collegalo di nuovo.
+**Buono a sapersi:** molti misuratori inviano una misurazione a una sola app e poi la cancellano. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo il misuratore. Il collegamento non è nei backup: su un telefono nuovo, collegalo di nuovo.
 
 ## Backup e ripristino
 
