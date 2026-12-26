@@ -299,14 +299,14 @@ Si Garmin demande une pause, Health-y attend un peu plus longtemps que demandé.
 Health-y peut reprendre les valeurs directement d'un tensiomètre Bluetooth, sans autre appli. Cela marche avec les tensiomètres qui suivent la norme Bluetooth pour la tension ; ce n'est pas le cas de tous.
 
 1. Activez la localisation dans Android : elle sert à trouver le tensiomètre, pas à savoir où vous êtes.
-2. Maintenez la touche de démarrage du tensiomètre jusqu'à ce qu'il soit en mode appairage. Certains affichent « Pr ».
+2. Maintenez la touche de démarrage du tensiomètre jusqu'à ce qu'il soit en mode appairage. Certains affichent « Pr ». S'il affiche un code à la connexion, saisissez-le sur le téléphone.
 3. Dans **Paramètres > Tensiomètre**, touchez **Connecter le tensiomètre**, autorisez les appareils à proximité et choisissez votre tensiomètre.
 
 Ensuite, ouvrez la page de saisie d'une tension, aussi depuis une tournée ou en mode facile, et mesurez. Les valeurs et l'heure se remplissent toutes seules ; vérifiez-les et touchez **Enregistrer**. Si vous mesurez à nouveau pendant que la page est ouverte, les valeurs suivantes s'ajoutent en dessous et comptent pour la moyenne (en mode facile, elles remplacent les premières). L'écran reste allumé pendant 10 minutes.
 
-**Mesuré sans le téléphone ?** Beaucoup de tensiomètres envoient leurs mesures enregistrées la fois suivante. Elles figurent sous **Aussi du tensiomètre, pas encore enregistré**, chacune avec son heure : **Tout enregistrer** les ajoute pour la personne de la page, la corbeille en supprime une. Elles y attendent votre choix. Le mode facile ne les montre pas.
+**Mesuré sans le téléphone ?** Seule la mesure prise à l'instant est reprise. Les plus anciennes, enregistrées dans le tensiomètre, sont laissées de côté même s'il les envoie ; saisissez-les à la main.
 
-**Bon à savoir :** chaque mesure ne va qu'à une seule appli, puis le tensiomètre l'efface. Fermez donc l'appli du tensiomètre. Après un changement de piles, reconnectez le tensiomètre. La connexion n'est pas dans les sauvegardes : sur un nouveau téléphone, refaites-la.
+**Bon à savoir :** beaucoup de tensiomètres n'envoient une mesure qu'à une seule appli, puis l'effacent. Fermez donc l'appli du tensiomètre. Après un changement de piles, reconnectez le tensiomètre. La connexion n'est pas dans les sauvegardes : sur un nouveau téléphone, refaites-la.
 
 ## Sauvegarder et restaurer
 
