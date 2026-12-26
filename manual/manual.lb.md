@@ -1,6 +1,6 @@
 # Benotzerhandbuch fir Health-y
 
-Health-y ass en Notizbuch fir deng Gesondheet: Bluttdrock, Bluttzocker, Temperatur, Gewiicht a Medikamenter mat Erënnerungen, fir eng oder méi Persounen. Alles bleift op dengem Handy an op de Späicherplazen, déi's de dir eraussichs.
+Health-y ass en Notizbuch fir deng Gesondheet: Bluttdrock, Bluttzocker, Temperatur, Gewiicht, Sauerstoff am Blutt a Medikamenter mat Erënnerungen, fir eng oder méi Persounen. Alles bleift op dengem Handy an op de Späicherplazen, déi's de dir eraussichs.
 
 Health-y ass kee medezineschen Apparat a gëtt kee medezinesche Rot. D'App vergläicht deng Zuelen just mat Grenzen. Schwätz mat dengem Dokter iwwer deng Wäerter, a ruff am Noutfall den 112 un.
 
@@ -38,10 +38,11 @@ Tipp an **Haut** op **+** a wiel, wat's de gemooss hues. D'Zuelen fänken bei de
 | Bluttzocker | Wéini: niichter, virum oder nom Iessen, virum Schlofegoen. Gemooss mat: Fanger, CGM (e Sensor) oder Labo; wat's de normalerweis benotz, stells de ënner **Astellungen > Persounen** an |
 | Temperatur | Wou gemooss gouf, zum Beispill am rietsen oder lénken Ouer |
 | Gewiicht | |
+| Sauerstoff am Blutt | De Puls, wann's de e kenns |
 
 **E puer Mol hannerteneen gemooss**, beim Bluttdrock oder bei der Temperatur (zum Beispill an deenen zwee Oueren): tipp op **Nach eng Kéier gemooss** an dro déi nächst Miessung an. Se zielen als eng, mat hirem Mëttelwäert. Bei der Temperatur huet all Miessung hir eege Plaz: fir déi éischt zwou ginn dat rietst an dat lénkt Ouer virgeschloen. An **Astellungen > Eenheeten** wiels de déi aner Reiefolleg oder ëmmer déi selwecht Plaz.
 
-**Mat engem Bluttdrockmiesser oder Thermometer mat Bluetooth** kommen d'Zuele vum selwen. Kuck [Miessapparater](#miessapparater).
+**Mat engem Bluttdrockmiesser, Thermometer oder Pulsoximeter mat Bluetooth** kommen d'Zuele vum selwen. Kuck [Miessapparater](#miessapparater).
 
 **Ongewéinlech Wäerter:** wann eng Zuel no engem Tippfeeler oder der falscher Eenheet ausgesäit, oder d'Zäit an der Zukunft läit, freet Health-y virum Späicheren **Stëmmt dat?** Du kanns ëmmer trotzdeem späicheren.
 
@@ -59,7 +60,7 @@ Eng Moolzecht kann och e Schrëtt an enger Ronn sinn: tipp ënner **Ronnen** op 
 
 **Miesswäerter** huet eng Kaart fir alles, wat gemooss gëtt, an fir all Medikament, dat geholl gëtt. Wat's de fir d'éischt benotz, kritt seng Kaart um Enn.
 
-An de klenge Grafike vum Bluttzocker, der Temperatur an dem Gewiicht weist e grénge Sträif hannert der Linn de Beräich, an deem's de sollt sinn: däin Zilberäich beim Bluttzocker, 36.1 bis 37.2 °C bei der Temperatur (normal bei gesonden Erwuessenen) a bis zu 1 kg iwwer oder ënner dengem Zilgewiicht. Bass de nach wäit vum Zilgewiicht ewech, da feelt de Sträif.
+An de klenge Grafike vum Bluttzocker, der Temperatur, dem Gewiicht an dem Sauerstoff am Blutt weist e grénge Sträif hannert der Linn de Beräich, an deem's de sollt sinn: däin Zilberäich beim Bluttzocker, 36.1 bis 37.2 °C bei der Temperatur (normal bei gesonden Erwuessenen), 95 bis 100 % beim Sauerstoff am Blutt (normal bei gesonde Longen) a bis zu 1 kg iwwer oder ënner dengem Zilgewiicht. Bass de nach wäit vum Zilgewiicht ewech, da feelt de Sträif.
 
 D'Kaart vun engem Medikament an enger Ronn weist déi lescht 7 Deeg, mat der Quantitéit ënner all Dag: en Hook fir geholl, ✕ fir iwwersprongen, e rout **?** fir verpasst, en eidele Krees fir haut nach oppen, an e klenge Punkt, wann näischt ze huele war. Gouf et eng Woch laang net geholl, steet do just, wéini d'lescht Kéier war. Bei engem Medikament, dat bei Bedarf geholl gëtt, weist d'Kaart amplaz déi lescht 6 Méint, mat der ganzer Quantitéit vun all Mount, a wéini d'lescht Kéier war. Wann's de och do léiwer d'Deeg hues, änner et ënner **Astellungen > Grafiken**. Tipp op eng Kaart fir d'Lëscht, wéini et geholl, iwwersprongen oder verpasst gouf, no Méint. Tipp do op eng Linn, fir se ze korrigéieren, oder uewen op de Bläistëft, fir d'Medikament z'änneren.
 
@@ -168,7 +169,7 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 - **Bluttdrock** huet dräi Grenze fir jiddereng vun den zwou Zuelen, dat gëtt véier Stufen: **Niddreg** bis a mat senger Grenz (≤), **Erhéicht** an **Héich** iwwer hirer (>), an **Normal** dertëscht. Du kanns der och nëmmen e puer androen. Wou's de **Erhéicht** oder **Héich** eidel léiss, zielen d'europäesch Grenze fir doheem ze moossen, déi gro am Feld stinn: erhéicht vun 120/70 un, héich vun 135/85 un. Fir niddreg Wäerter gëtt et keng. Déi méi schlecht vun den zwou Zuelen zielt.
 - **Gewiicht** kann en Zil hunn; den Tab Miesswäerter weist, wéi wäit et nach ass.
 - **Schlofzil** gëtt et mat [Garmin](#garmin). **Vu Garmin** ass dat, wat et fir all Nuecht ausrechent, meeschtens 7 bis 9 Stonnen. Oder wiel eng Zäit, déi fir all Nuecht d'selwecht ass; déi vu Garmin steet dann als klenge Punkt op all Balken.
-- **Temperatur** gëtt net bewäert.
+- **Temperatur** a **Sauerstoff am Blutt** ginn net bewäert.
 
 ## Astellungen
 
@@ -181,7 +182,7 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 | Erënnerungen | Wéi se sech widderhuelen, wat se weisen, an en Test |
 | App-Spär & Widget | Wien d'App opmaache kann, wat een dran ännere kann, a wat de Startecran weist. Kuck hei drënner |
 | Garmin | Iwwerhëlt, wat deng Garmin-Auer an -Wo moossen. Kuck hei drënner |
-| Miessapparater | Iwwerhëlt d'Wäerter direkt vu Bluttdrockmiesser an Thermometere mat Bluetooth. Kuck hei drënner |
+| Miessapparater | Iwwerhëlt d'Wäerter direkt vu Bluttdrockmiesser, Thermometeren a Pulsoximetere mat Bluetooth. Kuck hei drënner |
 | Exportéieren | De Rapport fir den Dokter (PDF), oder all Donnéeën als Datei fir aner Programmer. Kuck hei drënner |
 | Importéieren & löschen | Iwwerhëlt Miesswäerter aus enger Excel-Datei, oder löscht se all. Kuck hei drënner |
 | Backupen | Kuck hei drënner |
@@ -193,7 +194,7 @@ Mat **App spären** geet Health-y just mat dengem Fanger, dengem Gesiicht oder d
 
 Mat **Just Haut a Miesswäerter** ass Health-y am **gespaarte Modus**. Dee ass fir en Handy geduecht, wou alles ageriicht ass a keen aus Versinn eppes ännere soll. An **Haut** a **Miesswäerter** kanns de weider alles ofhaken, androen a verbesseren, mee Ronnen, Medikamenter, Reesen an **Upassen** si fort. De Rescht ass hannert dem Schlass uewe riets: hal et gedréckt, bis et opgeet, an tipp et dann bannent 3 Sekonnen un. Elo ass déi ganz App do, och d'Astellungen, an d'Schlass bleift op. Tipp et un, fir nees ze spären. Et geet och vum selwen zou: mat der App-Spär, oder ouni déi no 5 Minutten ausserhalb vun der App, an ëmmer no engem Neistart. E Wäert, deen's de grad andréis, bleift. Wann's de de Modus aschalts, ass d'Schlass nach op an du kanns weider alles ariichten: tipp et un, fir datt en ufänkt, oder looss et vum selwen zougoen. Fir de gespaarte Modus auszeschalten, maach d'Schlass op a géi an d'**Astellungen**. D'Benoriichtegung iwwer eng nei Versioun mécht weider den Update op; déi iwwer Backupen a Garmin maachen just **Haut** op. Anescht wéi d'App-Spär freet dëse Modus no kengem PIN: e schützt virun engem Versinn, net virun anere Leit. Wann en dono froe soll, schalt **Mat Fanger oder PIN entspären** an, ënnert de Modien, soubal een un ass. Häls de d'Schlass gedréckt, gëtt dann direkt no dengem Fanger, dengem Gesiicht oder dem PIN vum Handy gefrot, amplaz datt's de et untipps. Den Handy brauch dofir eng eegen Ecranspär.
 
-Den **einfache Modus** geet méi wäit, fir een, dee sech mat Appen net auskennt. De gespaarte Modus ass mat dran, an et gëtt just eng Säit: wat elo ze maachen ass, a grousser Schrëft. Fir Medikamenter gëtt et **Alles geholl**, oder **Net alles geholl**, fir déi ofzehaken, déi geholl goufen; déi aner bleiwen op, oder du wiels **De Rescht iwwersprangen**. Ier eppes iwwersprong gëtt, freet d'Säit nach eng Kéier no. Wäerter tipps de mat groussen Tasten an, an eng Moolzecht bestätegs de mat **Giess**. Dat nächst kënnt vum selwen. Wat verpasst gouf, kënnt als éischt, a rout. Wann's de äntwers, datt et geholl, giess oder gemooss ass, wiels de tëscht **Grad elo** an der geplangter Zäit. **Zeréck** nieft der leschter Äntwert hëlt se 5 Minutte laang zeréck. Wann näischt ze maachen ass, seet d'Säit dat, mat der Auerzäit vun der nächster Ronn. **Schonn elo maachen** mécht se virun hirer Zäit op (**Zeréck** mécht se nees zou), an **Wat war haut?** weist den Dag mat de gemoossene Wäerter. Bei Bluttdrock an Temperatur setzt **Nach eng Kéier** nach eng Miessung fir de Mëttelwäert derbäi, an **Zeréck** hëlt se nees ewech. Fir tëschenduerch eppes ze moossen, tipp uewen op **+** a wiel, wat. Vertipt? Ënner **Wat war haut?** steet d'Miessung bei **Och gemooss**; tipp drop, fir se ze läschen. Medikamenter bei Bedarf kënnen am einfache Modus net agedroe ginn. Fir alles anescht maach d'Schlass op: dann ass déi ganz App do, an déi einfach Säit kënnt zeréck, wann et zougeet.
+Den **einfache Modus** geet méi wäit, fir een, dee sech mat Appen net auskennt. De gespaarte Modus ass mat dran, an et gëtt just eng Säit: wat elo ze maachen ass, a grousser Schrëft. Fir Medikamenter gëtt et **Alles geholl**, oder **Net alles geholl**, fir déi ofzehaken, déi geholl goufen; déi aner bleiwen op, oder du wiels **De Rescht iwwersprangen**. Ier eppes iwwersprong gëtt, freet d'Säit nach eng Kéier no. Wäerter tipps de mat groussen Tasten an, an eng Moolzecht bestätegs de mat **Giess**. Dat nächst kënnt vum selwen. Wat verpasst gouf, kënnt als éischt, a rout. Wann's de äntwers, datt et geholl, giess oder gemooss ass, wiels de tëscht **Grad elo** an der geplangter Zäit. **Zeréck** nieft der leschter Äntwert hëlt se 5 Minutte laang zeréck. Wann näischt ze maachen ass, seet d'Säit dat, mat der Auerzäit vun der nächster Ronn. **Schonn elo maachen** mécht se virun hirer Zäit op (**Zeréck** mécht se nees zou), an **Wat war haut?** weist den Dag mat de gemoossene Wäerter. Bei Bluttdrock an Temperatur setzt **Nach eng Kéier** nach eng Miessung fir de Mëttelwäert derbäi, an **Zeréck** hëlt se nees ewech. Fir tëschenduerch eppes ze moossen, tipp uewen op **+** a wiel, wat. Vertipt? Tipp ënner **Wat war haut?** op d'Zeil: wat zu enger Ronn gehéiert, ass dann erëm op, a wat bei **Och gemooss** steet, gëtt geläscht. Virdru freet d'Säit no. Medikamenter bei Bedarf kënnen am einfache Modus net agedroe ginn. Fir alles anescht maach d'Schlass op: dann ass déi ganz App do, an déi einfach Säit kënnt zeréck, wann et zougeet.
 
 De **Widget** um Startecran gëtt et an dräi Zorten: mat engem Rank, dee weist, wéi vill vun haut gemaach ass, als Linn mat all de Ronne vum Dag, oder mat enger grousser Auerzäit op denger Akzentfaarf. All eenzele weist déi nächst Ronn vun haut, wat dran ass, wat verpasst gouf a wat duerno kënnt. Maach en méi grouss, fir méi ze gesinn. Tipp drop, fir **Haut** opzemaachen. Lee en mat **Op de Startecran leeën** an der Zort, déi s de wëlls, dohin, oder andeems de de Fanger um Startecran häls. Bei méi Persoune weist en, wiem seng Ronn et ass.
 
@@ -245,7 +246,7 @@ D'Eenheeten ginn un der Gréisst vun de Wäerter erkannt (mg/dL oder mmol/L, °C
 
 ### All Miesswäerter löschen
 
-Op der selwechter Säit hëlt **All löschen** all d'Miesswäerter vun enger Persoun ewech: Bluttdrock, Bluttzocker, Temperatur a Gewiicht. Fir sécher ze goen, muss de **jo** antippen. Just e Backup bréngt se zréck. Gewiichter vu Garmin ginn nees gelueden, soulaang dat ugeschalt ass. Ronnen a Medikamenter bleiwen; geplangt Miessunge sinn erëm op.
+Op der selwechter Säit hëlt **All löschen** all d'Miesswäerter vun enger Persoun ewech: Bluttdrock, Bluttzocker, Temperatur, Gewiicht a Sauerstoff am Blutt. Fir sécher ze goen, muss de **jo** antippen. Just e Backup bréngt se zréck. Gewiichter vu Garmin ginn nees gelueden, soulaang dat ugeschalt ass. Ronnen a Medikamenter bleiwen; geplangt Miessunge sinn erëm op.
 
 ## Garmin
 
@@ -296,21 +297,25 @@ Wann Garmin eng Paus freet, waart Health-y e bësse méi laang ewéi gefrot. Bis
 
 ## Miessapparater
 
-Health-y kann d'Wäerter direkt vu Bluttdrockmiesser an Thermometere mat Bluetooth iwwerhuelen, ouni aner App. Dat geet mat Miesser, déi dem Bluetooth-Standard fir Bluttdrock oder Temperatur follegen; dat maachen net all. De Braun ThermoScan 7+ Connect huet säin eegene Wee, deen Health-y och kennt.
+Health-y kann d'Wäerter direkt vu Bluttdrockmiesser, Thermometeren a Pulsoximetere mat Bluetooth iwwerhuelen, ouni aner App. Dat geet mat Miesser, déi dem Bluetooth-Standard fir Bluttdrock oder Temperatur follegen; dat maachen net all. De Braun ThermoScan 7+ Connect an de Pulsoximeter Beurer PO 60 hunn all hiren eegene Wee, deen Health-y och kennt.
 
 1. Schalt an Android de Standuert un: e gëtt gebraucht, fir de Miesser ze fannen, net fir ze wëssen, wou's de bass.
 2. Hal d'Starttast vum Miesser gedréckt, bis e prett ass fir ze koppelen. Munch weisen dann „Pr“ oder „bt“. Wann e beim Verbannen e Code weist, tipp en um Handy an.
-3. Tipp an **Astellungen > Miessapparater** op **Miesser verbannen**, erlaab Apparater an der Géigend a wiel däi Miesser. Du kanns e puer Miesser op déi selwecht Manéier verbannen; Health-y waart op déi, déi ugehaakt sinn, an d'Dreckskëscht hëlt een ewech.
+3. Tipp an **Astellungen > Miessapparater** op **Miesser verbannen**, erlaab Apparater an der Géigend a wiel däi Miesser. Du kanns e puer Miesser op déi selwecht Manéier verbannen; Health-y waart op déi, déi ugehaakt sinn, de Stëft gëtt engem en aneren Numm, zum Beispill wiem en ass, an d'Dreckskëscht hëlt een ewech.
 
-Duerno méchs de d'Säit op, fir e Bluttdrock oder eng Temperatur anzedroen, och aus enger Ronn oder am einfache Modus, a mooss. D'Wäerter an d'Auerzäit fëlle sech vum selwen aus; kuck se no an tipp op **Späicheren**. Wann's de nach eng Kéier mooss, soulaang d'Säit op ass, kommen déi nächst Wäerter drënner an zielen fir de Mëttelwäert. Den Ecran bleift esou laang 10 Minutten un.
+Duerno méchs de d'Säit op, fir e Bluttdrock, eng Temperatur oder de Sauerstoff am Blutt anzedroen, och aus enger Ronn oder am einfache Modus, a mooss. D'Wäerter an d'Auerzäit fëlle sech vum selwen aus; kuck se no an tipp op **Späicheren**. Wann's de nach eng Kéier mooss, soulaang d'Säit op ass, kommen déi nächst Wäerter drënner an zielen fir de Mëttelwäert. Den Ecran bleift esou laang 10 Minutten un.
 
 **Thermometeren:** vill kann een just e puer Sekonne nom Moossen erreechen, maach also fir d'éischt d'Säit op. Health-y schreift och op, wou gemooss gouf, wann den Thermometer et seet.
 
 **Braun ThermoScan 7+ Connect:** wann en aus ass, hal d'Taste fir unzemaachen ongeféier 5 Sekonne gedréckt, bis den Ecran blo ass an „bt“ blénkt. Wann's de en erausgesicht hues, weist en eng PIN mat 6 Zifferen; tipp se um Handy an. Seng Auer stellt Health-y vum selwen.
 
+**Beurer PO 60:** wärend dem Moosse schéckt en näischt, awer soubal's de de Fanger eraushëls. Maach also d'Säit op, mooss an huel de Fanger eraus: e weist SYNC, an de Sauerstoff an de Puls komme vum selwen. Wann's de nach eng Kéier moosst, ersetzen déi nei Wäerter déi op der Säit; d'Auerzäit ënnert den Zuelen, mat Sekonnen, weist, wéi eng et sinn. Wann näischt kënnt, waart, bis en aus ass, an hal seng Tast 5 Sekonne gedréckt, bis en nees SYNC weist. Fir en ze verbannen, moosst de eng Kéier a wiels en eraus, soulaang e SYNC weist; dat dauert just ongeféier 10 Sekonnen. Wann Android no engem Code freet, tipp déi 6 Zifferen of, déi um Apparat stinn, a looss der Zäit: Health-y waart, a wann den Apparat an der Zwëschenzäit ausgeet, moosst de einfach nach eng Kéier. Seng Auer kann een net manuell stellen; geet se falsch, da stellt Health-y se.
+
 **Medisana TM 750 connect:** stell den Datum an d'Auerzäit manuell an, fir datt Health-y weess, datt eng Miessung vun elo ass.
 
-**Ouni Handy gemooss?** Just déi Miessung, déi's de grad gemaach hues, gëtt iwwerholl. Eeler, déi de Miesser gespäichert huet, bleiwen ewech, och wann en se matschéckt; dro se manuell an. Geet seng Auer méi wéi 5 Minutte falsch, freet Health-y, ob d'Miessung grad elo war (net am einfache Modus); stell dann d'Auer.
+**Et geet net?** **Verbindungsprotokoll kopéieren** ënnen op der Säit leet an d'Zwëschenoflag, wat den Handy an de Miesser zënter dem Start vun der App ausgetosch hunn, fir déi, déi dir hëllefen. Et stinn déi geschéckte Wäerter dran.
+
+**Ouni Handy gemooss?** Just déi Miessung, déi's de grad gemaach hues, gëtt iwwerholl. Eeler, déi de Miesser gespäichert huet, bleiwen ewech, och wann en se matschéckt; dro se manuell an. Geet seng Auer méi wéi 5 Minutte falsch, freet Health-y, ob d'Miessung grad elo war (net am einfache Modus); stell dann d'Auer (beim PO 60 mécht Health-y dat selwer).
 
 **Gutt ze wëssen:** vill Miesser schécken eng Miessung just un eng App a läsche se duerno. Maach also d'App vum Miesser zou. Verbann e Bluttdrockmiesser nei, wann's de d'Batterien ausgetosch hues. D'Verbindung ass net an de Backupen: op engem neien Handy verbënns de en nach eng Kéier.
 
