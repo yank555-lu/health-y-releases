@@ -1,6 +1,6 @@
 # Manuale d'uso di Health-y
 
-Health-y è un quaderno per la tua salute: pressione, glicemia, temperatura, peso e farmaci con promemoria, per una o più persone. Tutto resta sul tuo telefono e nelle destinazioni di backup che scegli.
+Health-y è un quaderno per la tua salute: pressione, glicemia, temperatura, peso, ossigeno nel sangue e farmaci con promemoria, per una o più persone. Tutto resta sul tuo telefono e nelle destinazioni di backup che scegli.
 
 Health-y non è un dispositivo medico e non dà consigli medici. Confronta solo i tuoi numeri con dei limiti. Parla dei tuoi valori con il medico e, in caso di emergenza, chiama il 112.
 
@@ -38,10 +38,11 @@ In **Oggi** tocca **+** e scegli ciò che hai misurato. I numeri partono dal tuo
 | Glicemia | Momento: a digiuno, prima o dopo il pasto, prima di dormire. Misurata con: dito, CGM (un sensore) o laboratorio; imposta quello abituale in **Impostazioni > Persone** |
 | Temperatura | Dove è stata misurata, per esempio nell'orecchio destro o sinistro |
 | Peso | |
+| Ossigeno nel sangue | Il polso, se lo conosci |
 
 **Più misurazioni di seguito**, della pressione o della temperatura (per esempio nelle due orecchie): tocca **Misurato di nuovo** e inserisci la successiva. Contano come una sola, con la loro media. Per la temperatura ognuna ha il suo punto: per le prime due sono proposti l'orecchio destro e il sinistro. In **Impostazioni > Unità** scegli l'ordine inverso o sempre lo stesso punto.
 
-**Con un misuratore di pressione o un termometro Bluetooth** i numeri arrivano da soli. Vedi [Misuratori](#misuratori).
+**Con un misuratore di pressione, un termometro o un saturimetro Bluetooth** i numeri arrivano da soli. Vedi [Misuratori](#misuratori).
 
 **Valori insoliti:** se un numero sembra un errore di battitura o l'unità sbagliata, o se l'ora è nel futuro, Health-y chiede **È corretto?** prima di salvare. Puoi sempre salvare comunque.
 
@@ -59,7 +60,7 @@ Un pasto può anche essere un passo di un giro: in **Giri** tocca **Aggiungi** e
 
 **Misurazioni** ha una scheda per tutto ciò che misuri e per ogni farmaco che prendi. Ciò che usi per la prima volta riceve la sua scheda alla fine.
 
-Nei piccoli grafici di glicemia, temperatura e peso, una fascia verde dietro la linea mostra l'intervallo in cui stare: il tuo intervallo obiettivo per la glicemia, da 36,1 a 37,2 °C per la temperatura (abituale per un adulto sano) e fino a 1 kg sopra o sotto il tuo peso obiettivo. Se sei ancora lontano dal peso obiettivo, la fascia non c'è.
+Nei piccoli grafici di glicemia, temperatura, peso e ossigeno nel sangue, una fascia verde dietro la linea mostra l'intervallo in cui stare: il tuo intervallo obiettivo per la glicemia, da 36,1 a 37,2 °C per la temperatura (abituale per un adulto sano), da 95 a 100 % per l'ossigeno nel sangue (abituale con polmoni sani) e fino a 1 kg sopra o sotto il tuo peso obiettivo. Se sei ancora lontano dal peso obiettivo, la fascia non c'è.
 
 La scheda di un farmaco che è in un giro mostra gli ultimi 7 giorni, con la quantità presa sotto ogni giorno: un segno di spunta per preso, ✕ per saltato di proposito, un **?** rosso per saltato, un cerchio vuoto se oggi è ancora da prendere, e un puntino quando non c'era niente da prendere. Se non lo prendi da una settimana, la scheda dice solo quando è stata l'ultima volta. Per un farmaco al bisogno la scheda mostra invece gli ultimi 6 mesi, con il totale preso in ogni mese, e quando l'hai preso l'ultima volta. Se anche lì preferisci i giorni, cambialo in **Impostazioni > Grafici**. Tocca una scheda per l'elenco di quando l'hai preso, saltato di proposito o saltato, per mese. Lì tocca una riga per correggerla, o la matita in alto per modificare il farmaco.
 
@@ -168,7 +169,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 - **La pressione** ha tre limiti per ciascuno dei due numeri, che danno quattro livelli: **Basso** fino al suo limite compreso (≤), **Elevato** e **Alto** sopra il loro (>), e **Normale** nel mezzo. Puoi inserirne anche solo alcuni. Dove lasci vuoto **Elevato** o **Alto** valgono i limiti europei per le misurazioni a casa, mostrati in grigio nel campo: elevata da 120/70, alta da 135/85. Per i valori bassi non ce ne sono. Conta il peggiore dei due numeri.
 - **Il peso** può avere un obiettivo; la scheda Misurazioni mostra quanto manca.
 - **Obiettivo di sonno** c'è con [Garmin](#garmin). **Da Garmin** è ciò che calcola per ogni notte, di solito da 7 a 9 ore. Oppure scegli un tempo uguale per tutte le notti; quello di Garmin appare allora come un puntino su ogni barra.
-- **La temperatura** non viene valutata.
+- **La temperatura** e **l'ossigeno nel sangue** non vengono valutati.
 
 ## Impostazioni
 
@@ -181,7 +182,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 | Promemoria | Come si ripetono, cosa mostrano, e una prova |
 | Blocco e widget | Chi può aprire l'app, cosa si può modificare, e cosa mostra la schermata Home. Vedi sotto |
 | Garmin | Riprende ciò che misurano il tuo orologio e la tua bilancia Garmin. Vedi sotto |
-| Misuratori | Prende i valori direttamente da misuratori di pressione e termometri Bluetooth. Vedi sotto |
+| Misuratori | Prende i valori direttamente da misuratori di pressione, termometri e saturimetri Bluetooth. Vedi sotto |
 | Esportare | Il rapporto per il medico (PDF), o tutti i dati in un file per altri programmi. Vedi sotto |
 | Importare ed eliminare | Riprende misurazioni da un file Excel, o le elimina tutte. Vedi sotto |
 | Backup | Vedi sotto |
@@ -193,7 +194,7 @@ Con **Blocca l'app**, Health-y si apre solo con il tuo dito, il tuo viso o il PI
 
 Con **Solo Oggi e Misurazioni**, Health-y è in **modalità bloccata**. È pensata per un telefono dove tutto è già impostato e nessuno deve cambiare qualcosa per sbaglio. In **Oggi** e **Misurazioni** puoi ancora spuntare, inserire e correggere tutto, ma giri, farmaci, viaggi e **Personalizza** non ci sono più. Il resto è dietro il lucchetto in alto a destra: tienilo premuto finché si apre, poi toccalo entro 3 secondi. Ora c'è tutta l'app, impostazioni comprese, e il lucchetto resta aperto. Toccalo per bloccare di nuovo. Si chiude anche da solo: con il blocco dell'app, o senza dopo 5 minuti fuori dall'app, e sempre dopo un riavvio. Un valore che stai inserendo resta. Quando attivi la modalità, il lucchetto è ancora aperto e puoi continuare a impostare tutto: toccalo per iniziare, o lascia che si chiuda da solo. Per disattivare la modalità bloccata, apri il lucchetto e vai in **Impostazioni**. La notifica di una nuova versione apre ancora l'aggiornamento; quelle su backup e Garmin aprono solo **Oggi**. A differenza del blocco dell'app, questa modalità non chiede alcun PIN: protegge dagli errori, non dalle altre persone. Se vuoi che lo chieda, attiva **Sblocca con il dito o il PIN**, sotto le modalità appena una è attiva. Tenendo premuto il lucchetto ti viene allora chiesto subito il dito, il viso o il PIN del telefono, invece di toccarlo. Il telefono deve avere un proprio blocco schermo.
 
-La **modalità facile** va oltre, per chi non ha dimestichezza con le app. Comprende la modalità bloccata e mostra una sola pagina: cosa fare adesso, in grande. Per i farmaci c'è **Preso tutto**, oppure **Non ho preso tutto** per spuntare quelli presi; gli altri restano aperti, o scegli **Salta il resto**. Prima di saltare qualcosa, la pagina chiede conferma. I valori si scrivono con tasti grandi, e un pasto si conferma toccando **Mangiato**. Il passo successivo arriva da solo. Ciò che è stato saltato per errore viene per primo, in rosso. Se rispondi che è stato preso, mangiato o misurato, scegli tra **Proprio ora** e l'ora prevista. **Annulla** ritira l'ultima risposta per 5 minuti. Quando non c'è niente da fare, la pagina lo dice, con l'ora del prossimo giro. **Fallo già ora** lo apre prima del tempo (**Indietro** lo richiude), e **Com'è andata oggi?** mostra il giorno con i valori misurati. Per una pressione o una temperatura, **Misura ancora** ne aggiunge un'altra per la media, e **Indietro** la toglie. Per misurare qualcosa nel frattempo, tocca **+** in alto e scegli cosa. Un errore? In **Com'è andata oggi?** la misurazione è sotto **Misurato anche**; toccala per eliminarla. I farmaci al bisogno non si possono inserire in modalità facile. Per tutto il resto apri il lucchetto: appare tutta l'app, e la pagina facile torna quando si chiude.
+La **modalità facile** va oltre, per chi non ha dimestichezza con le app. Comprende la modalità bloccata e mostra una sola pagina: cosa fare adesso, in grande. Per i farmaci c'è **Preso tutto**, oppure **Non ho preso tutto** per spuntare quelli presi; gli altri restano aperti, o scegli **Salta il resto**. Prima di saltare qualcosa, la pagina chiede conferma. I valori si scrivono con tasti grandi, e un pasto si conferma toccando **Mangiato**. Il passo successivo arriva da solo. Ciò che è stato saltato per errore viene per primo, in rosso. Se rispondi che è stato preso, mangiato o misurato, scegli tra **Proprio ora** e l'ora prevista. **Annulla** ritira l'ultima risposta per 5 minuti. Quando non c'è niente da fare, la pagina lo dice, con l'ora del prossimo giro. **Fallo già ora** lo apre prima del tempo (**Indietro** lo richiude), e **Com'è andata oggi?** mostra il giorno con i valori misurati. Per una pressione o una temperatura, **Misura ancora** ne aggiunge un'altra per la media, e **Indietro** la toglie. Per misurare qualcosa nel frattempo, tocca **+** in alto e scegli cosa. Un errore? In **Com'è andata oggi?** tocca la riga: ciò che fa parte di un giro torna aperto, e ciò che è sotto **Misurato anche** viene eliminato. Prima la pagina chiede conferma. I farmaci al bisogno non si possono inserire in modalità facile. Per tutto il resto apri il lucchetto: appare tutta l'app, e la pagina facile torna quando si chiude.
 
 Il **widget** sulla schermata Home esiste in tre stili: con un anello che mostra quanto è fatto oggi, come linea con tutti i giri del giorno, o con l'ora in grande sul tuo colore. Ognuno mostra il prossimo giro di oggi, il suo contenuto, ciò che è stato saltato per errore e ciò che viene dopo. Ingrandiscilo per vedere di più. Toccalo per aprire **Oggi**. Aggiungilo con **Aggiungi alla schermata Home** e lo stile che preferisci, o tenendo il dito sulla schermata Home. Con più persone, mostra di chi è il giro.
 
@@ -245,7 +246,7 @@ Le unità vengono riconosciute dalla grandezza dei valori (mg/dL o mmol/L, °C o
 
 ### Eliminare tutte le misurazioni
 
-Nella stessa pagina, **Elimina tutte** toglie tutte le misurazioni di una persona: pressione, glicemia, temperatura e peso. Per sicurezza devi scrivere **sì**. Solo un backup le riporta. I pesi da Garmin vengono caricati di nuovo, finché l'opzione è attiva. Giri e farmaci restano; le misurazioni previste tornano aperte.
+Nella stessa pagina, **Elimina tutte** toglie tutte le misurazioni di una persona: pressione, glicemia, temperatura, peso e ossigeno nel sangue. Per sicurezza devi scrivere **sì**. Solo un backup le riporta. I pesi da Garmin vengono caricati di nuovo, finché l'opzione è attiva. Giri e farmaci restano; le misurazioni previste tornano aperte.
 
 ## Garmin
 
@@ -296,21 +297,25 @@ Se Garmin chiede una pausa, Health-y aspetta un po' più a lungo del richiesto. 
 
 ## Misuratori
 
-Health-y può prendere i valori direttamente da misuratori di pressione e termometri Bluetooth, senza un'altra app. Funziona con i dispositivi che seguono lo standard Bluetooth per la pressione o la temperatura; non tutti lo fanno. Il Braun ThermoScan 7+ Connect ha un modo tutto suo, che Health-y conosce.
+Health-y può prendere i valori direttamente da misuratori di pressione, termometri e saturimetri Bluetooth, senza un'altra app. Funziona con i dispositivi che seguono lo standard Bluetooth per la pressione o la temperatura; non tutti lo fanno. Il Braun ThermoScan 7+ Connect e il saturimetro Beurer PO 60 hanno ciascuno un modo tutto loro, che Health-y conosce.
 
 1. Attiva la posizione in Android: serve a trovare il misuratore, non a sapere dove sei.
 2. Tieni premuto il tasto di avvio del misuratore finché è pronto all'abbinamento. Alcuni mostrano "Pr" o "bt". Se durante il collegamento mostra un codice, digitalo sul telefono.
-3. In **Impostazioni > Misuratori** tocca **Collega il misuratore**, consenti i dispositivi nelle vicinanze e scegli il tuo misuratore. Puoi collegare più misuratori allo stesso modo; Health-y aspetta quelli spuntati, e il cestino ne rimuove uno.
+3. In **Impostazioni > Misuratori** tocca **Collega il misuratore**, consenti i dispositivi nelle vicinanze e scegli il tuo misuratore. Puoi collegare più misuratori allo stesso modo; Health-y aspetta quelli spuntati, la matita dà a uno un altro nome, per esempio di chi è, e il cestino ne rimuove uno.
 
-Da quel momento apri la pagina per inserire una pressione o una temperatura, anche da un giro o nella modalità facile, e misura. I valori e l'ora si compilano da soli; controllali e tocca **Salva**. Se misuri di nuovo mentre la pagina è aperta, i valori successivi si aggiungono sotto e contano per la media. Intanto lo schermo resta acceso per 10 minuti.
+Da quel momento apri la pagina per inserire una pressione, una temperatura o l'ossigeno nel sangue, anche da un giro o nella modalità facile, e misura. I valori e l'ora si compilano da soli; controllali e tocca **Salva**. Se misuri di nuovo mentre la pagina è aperta, i valori successivi si aggiungono sotto e contano per la media. Intanto lo schermo resta acceso per 10 minuti.
 
 **Termometri:** molti sono raggiungibili solo per pochi secondi dopo la misurazione, quindi apri prima la pagina. Health-y annota anche dove è stata misurata, se il termometro lo dice.
 
 **Braun ThermoScan 7+ Connect:** da spento, tieni premuto il tasto di accensione per circa 5 secondi, finché lo schermo è blu e "bt" lampeggia. Quando l'hai scelto, mostra un PIN di 6 cifre; digitalo sul telefono. Health-y regola da solo il suo orologio.
 
+**Beurer PO 60:** mentre misura non invia nulla, ma lo fa appena togli il dito. Apri quindi la pagina, misura e togli il dito: mostra SYNC, e l'ossigeno e il polso arrivano da soli. Se misuri di nuovo, i nuovi valori sostituiscono quelli sulla pagina; l'ora sotto i numeri, con i secondi, mostra quali sono. Se non arriva niente, aspetta che sia spento e tieni premuto il suo tasto per 5 secondi, finché mostra di nuovo SYNC. Per collegarlo misura una volta e sceglilo mentre mostra SYNC; dura solo circa 10 secondi. Se Android chiede un codice, digita le 6 cifre sul suo schermo e fai con calma: Health-y aspetta, e se intanto il misuratore si spegne, misura semplicemente un'altra volta. Il suo orologio non si può regolare a mano; se è sbagliato, Health-y lo regola.
+
 **Medisana TM 750 connect:** imposta data e ora a mano, così Health-y sa che la misurazione è di adesso.
 
-**Misurato senza il telefono?** Viene ripresa solo la misurazione appena fatta. Quelle più vecchie, memorizzate nel misuratore, restano fuori anche se le invia; inseriscile a mano. Se il suo orologio sbaglia di oltre 5 minuti, Health-y chiede se la misurazione è di adesso (non nella modalità facile); regola allora l'orologio.
+**Non funziona?** **Copia il registro della connessione**, in fondo alla pagina, mette negli appunti ciò che il telefono e il misuratore si sono detti dall'avvio dell'app, per chi ti aiuta. Contiene i valori inviati.
+
+**Misurato senza il telefono?** Viene ripresa solo la misurazione appena fatta. Quelle più vecchie, memorizzate nel misuratore, restano fuori anche se le invia; inseriscile a mano. Se il suo orologio sbaglia di oltre 5 minuti, Health-y chiede se la misurazione è di adesso (non nella modalità facile); regola allora l'orologio (per il PO 60 lo fa Health-y).
 
 **Buono a sapersi:** molti misuratori inviano una misurazione a una sola app e poi la cancellano. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo un misuratore di pressione. Il collegamento non è nei backup: su un telefono nuovo, collegalo di nuovo.
 
