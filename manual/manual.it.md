@@ -41,6 +41,8 @@ In **Oggi** tocca **+** e scegli ciò che hai misurato. I numeri partono dal tuo
 
 **Più misurazioni della pressione di seguito:** tocca **Misurato di nuovo** e inserisci la successiva. Contano come una sola, con la loro media.
 
+**Con un misuratore Bluetooth** i numeri arrivano da soli. Vedi [Misuratore di pressione](#misuratore-di-pressione).
+
 **Valori insoliti:** se un numero sembra un errore di battitura o l'unità sbagliata, o se l'ora è nel futuro, Health-y chiede **È corretto?** prima di salvare. Puoi sempre salvare comunque.
 
 **Correggere:** tocca una misurazione per modificarla, oppure eliminala con il cestino.
@@ -179,6 +181,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 | Promemoria | Come si ripetono, cosa mostrano, e una prova |
 | Blocco e widget | Chi può aprire l'app, cosa si può modificare, e cosa mostra la schermata Home. Vedi sotto |
 | Garmin | Riprende ciò che misurano il tuo orologio e la tua bilancia Garmin. Vedi sotto |
+| Misuratore di pressione | Prende i valori direttamente da un misuratore Bluetooth. Vedi sotto |
 | Esportare | Il rapporto per il medico (PDF), o tutti i dati in un file per altri programmi. Vedi sotto |
 | Importare ed eliminare | Riprende misurazioni da un file Excel, o le elimina tutte. Vedi sotto |
 | Backup | Vedi sotto |
@@ -290,6 +293,20 @@ Sei appena salito sulla bilancia? Quando inserisci un peso, anche da un giro, **
 I dati più vecchi arrivano un po' alla volta in background, dai più recenti ai più vecchi, finché non c'è più niente. Per molti anni può volerci qualche ora. Le curve del polso arrivano per ultime e lentamente, 8 giorni ogni 2 ore, perché Garmin va interrogato per ogni giorno separatamente: un anno richiede circa 4 giorni.
 
 Se Garmin chiede una pausa, Health-y aspetta un po' più a lungo del richiesto. Fino ad allora **Recupera ora** è disattivato, e la pagina dice da quando funziona di nuovo.
+
+## Misuratore di pressione
+
+Health-y può prendere i valori direttamente da un misuratore di pressione Bluetooth, senza un'altra app. Funziona con i misuratori che seguono lo standard Bluetooth per la pressione; non tutti lo fanno.
+
+1. Attiva la posizione in Android: serve a trovare il misuratore, non a sapere dove sei.
+2. Tieni premuto il tasto di avvio del misuratore finché è pronto all'abbinamento. Alcuni mostrano "Pr".
+3. In **Impostazioni > Misuratore di pressione** tocca **Collega il misuratore**, consenti i dispositivi nelle vicinanze e scegli il tuo misuratore.
+
+Da quel momento apri la pagina per inserire una pressione, anche da un giro o nella modalità facile, e misura. I valori e l'ora si compilano da soli; controllali e tocca **Salva**. Se misuri di nuovo mentre la pagina è aperta, i valori successivi si aggiungono sotto e contano per la media (nella modalità facile sostituiscono i primi). Intanto lo schermo resta acceso per 10 minuti.
+
+**Misurato senza il telefono?** Molti misuratori inviano le misurazioni memorizzate la volta dopo. Sono sotto **Anche dal misuratore, non ancora salvato**, ognuna con la sua ora: **Salva tutto** le aggiunge alla persona della pagina, il cestino ne elimina una. Restano lì finché non fai una delle due cose. La modalità facile non le mostra.
+
+**Buono a sapersi:** ogni misurazione va a una sola app, poi il misuratore la cancella. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo il misuratore. Il collegamento non è nei backup: su un telefono nuovo, collegalo di nuovo.
 
 ## Backup e ripristino
 
