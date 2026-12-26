@@ -41,6 +41,8 @@ Tipp an **Haut** op **+** a wiel, wat's de gemooss hues. D'Zuelen fänken bei de
 
 **Bluttdrock e puer Mol hannerteneen gemooss:** tipp op **Nach eng Kéier gemooss** an dro déi nächst Miessung an. Se zielen als eng, mat hirem Mëttelwäert.
 
+**Mat engem Bluetooth-Miesser** kommen d'Zuele vum selwen. Kuck [Bluttdrockmiesser](#bluttdrockmiesser).
+
 **Ongewéinlech Wäerter:** wann eng Zuel no engem Tippfeeler oder der falscher Eenheet ausgesäit, oder d'Zäit an der Zukunft läit, freet Health-y virum Späicheren **Stëmmt dat?** Du kanns ëmmer trotzdeem späicheren.
 
 **Verbesseren:** tipp op e Miesswäert, fir en z'änneren, oder läsch e mat der Dreckskëscht.
@@ -179,6 +181,7 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 | Erënnerungen | Wéi se sech widderhuelen, wat se weisen, an en Test |
 | App-Spär & Widget | Wien d'App opmaache kann, wat een dran ännere kann, a wat de Startecran weist. Kuck hei drënner |
 | Garmin | Iwwerhëlt, wat deng Garmin-Auer an -Wo moossen. Kuck hei drënner |
+| Bluttdrockmiesser | Iwwerhëlt d'Wäerter direkt vun engem Miesser mat Bluetooth. Kuck hei drënner |
 | Exportéieren | De Rapport fir den Dokter (PDF), oder all Donnéeën als Datei fir aner Programmer. Kuck hei drënner |
 | Importéieren & löschen | Iwwerhëlt Miesswäerter aus enger Excel-Datei, oder löscht se all. Kuck hei drënner |
 | Backupen | Kuck hei drënner |
@@ -290,6 +293,20 @@ Grad op der Wo gestan? Wann's de e Gewiicht andréis, och aus enger Ronn, freet 
 Eeler Donnéeë kommen no an no am Hannergrond, vun den neisten bis zu den eelsten, bis näischt Eeleres méi do ass. Bei ville Joer kann dat e puer Stonnen daueren. D'Kurve vum Puls komme fir d'lescht a lues, 8 Deeg all 2 Stonnen, well Garmin no all Dag eenzel gefrot muss ginn: ee Joer dauert ongeféier 4 Deeg.
 
 Wann Garmin eng Paus freet, waart Health-y e bësse méi laang ewéi gefrot. Bis dohin ass **Elo ofruffen** ausgeschalt, an d'Säit seet, vu wéini un et nees geet.
+
+## Bluttdrockmiesser
+
+Health-y kann d'Wäerter direkt vun engem Bluttdrockmiesser mat Bluetooth iwwerhuelen, ouni aner App. Dat geet mat Miesser, déi dem Bluetooth-Standard fir Bluttdrock follegen; dat maachen net all.
+
+1. Schalt an Android de Standuert un: e gëtt gebraucht, fir de Miesser ze fannen, net fir ze wëssen, wou's de bass.
+2. Hal d'Starttast vum Miesser gedréckt, bis e prett ass fir ze koppelen. Munch weisen dann „Pr“.
+3. Tipp an **Astellungen > Bluttdrockmiesser** op **Miesser verbannen**, erlaab Apparater an der Géigend a wiel däi Miesser.
+
+Duerno méchs de d'Säit op, fir e Bluttdrock anzedroen, och aus enger Ronn oder am einfache Modus, a mooss. D'Wäerter an d'Auerzäit fëlle sech vum selwen aus; kuck se no an tipp op **Späicheren**. Wann's de nach eng Kéier mooss, soulaang d'Säit op ass, kommen déi nächst Wäerter drënner an zielen fir de Mëttelwäert (am einfache Modus ersetzen se déi éischt). Den Ecran bleift esou laang 10 Minutten un.
+
+**Ouni Handy gemooss?** Vill Miesser schécken gespäichert Miessungen d'nächst Kéier mat. Si stinn ënner **Och vum Miesser, nach net gespäichert**, all mat hirer Auerzäit: **All späicheren** setzt se bei d'Persoun op der Säit, d'Dreckskëscht geheit eng ewech. Si waarden do, bis de eent vun deenen zwee méchs. Den einfache Modus weist se net.
+
+**Gutt ze wëssen:** all Miessung geet just un eng App, duerno läscht de Miesser se. Maach also d'App vum Miesser zou. Verbann de Miesser nei, wann's de d'Batterien ausgetosch hues. D'Verbindung ass net an de Backupen: op engem neien Handy verbënns de en nach eng Kéier.
 
 ## Backup an zerécksetzen
 
