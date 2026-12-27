@@ -315,7 +315,7 @@ Da quel momento apri la pagina per inserire una pressione, una temperatura o l'o
 
 **Non funziona?** **Copia il registro della connessione**, in fondo alla pagina, mette negli appunti ciò che il telefono e il misuratore si sono detti dall'avvio dell'app, per chi ti aiuta. Contiene i valori inviati.
 
-**Misurato senza il telefono?** Viene ripresa solo la misurazione appena fatta. Quelle più vecchie, memorizzate nel misuratore, restano fuori anche se le invia; inseriscile a mano. Se il suo orologio sbaglia di oltre 5 minuti, Health-y chiede se la misurazione è di adesso (non nella modalità facile); regola allora l'orologio (per il PO 60 lo fa Health-y).
+**Misurato senza il telefono?** Le pressioni misurate fino a 15 minuti prima dell'ultima vengono riprese con essa, una sotto l'altra, 5 al massimo: togli con il cestino quelle che non c'entrano, altrimenti contano per la media. Nella modalità facile conta solo l'ultima. Tutte le altre memorizzate nel misuratore restano fuori anche se le invia; inseriscile a mano. Se il suo orologio sbaglia di oltre 5 minuti, Health-y chiede se la misurazione è di adesso (non nella modalità facile); regola allora l'orologio (per il PO 60 e il boso medicus system lo fa Health-y).
 
 **Quale misuratore era?** Health-y lo annota per ogni misura che arriva da un misuratore e per i pesi di Garmin; è anche nell'elenco sotto il grafico e nelle esportazioni. Quando digiti un valore, scegli tu il **Misuratore** nella pagina della misura, subito o più tardi. Per uno senza Bluetooth, come il misuratore di pressione in ufficio, tocca **Aggiungi senza Bluetooth** in **Impostazioni > Misuratori** e dagli un nome. Se rimuovi un misuratore, le sue misure conservano il nome.
 
