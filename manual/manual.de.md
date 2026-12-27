@@ -157,7 +157,7 @@ Der Tab **Messwerte** zeigt den letzten Wert jeder Art. Tippe auf einen, um alle
 
 ## Mehrere Personen
 
-Füge Personen unter **Einstellungen > Personen** hinzu. Jede hat einen Namen, eine Farbe, eigene Messwerte und eigene Zielbereiche. **Übliche Stelle für den Blutdruck** wird bei jeder neuen Messung vorausgefüllt. **Blutzucker meist gemessen mit** ebenso. Sobald es zwei gibt, erscheint oben ein Knopf mit dem Namen der Person: Tippe darauf, um zu wechseln. Beim Ändern eines Messwerts kannst du ihn auch der richtigen Person zuordnen.
+Füge Personen unter **Einstellungen > Personen** hinzu. Jede hat einen Namen, eine Farbe, eigene Messwerte und eigene Zielbereiche. **Übliche Stelle für den Blutdruck** (Arm oder Handgelenk) und **Übliche Seite für den Blutdruck** werden bei jeder neuen Messung vorausgefüllt. **Blutzucker meist gemessen mit** ebenso. Sobald es zwei gibt, erscheint oben ein Knopf mit dem Namen der Person: Tippe darauf, um zu wechseln. Beim Ändern eines Messwerts kannst du ihn auch der richtigen Person zuordnen.
 
 Wenn du eine Person löschst, werden auch alle ihre Messwerte und Medikamente gelöscht.
 
@@ -305,7 +305,7 @@ Health-y kann die Werte direkt von Blutdruckmessgeräten, Thermometern und Pulso
 
 Danach öffnest du die Seite, um einen Blutdruck, eine Temperatur oder den Sauerstoff im Blut einzutragen, auch aus einer Runde oder im einfachen Modus, und misst. Werte und Uhrzeit füllen sich von selbst aus; prüfe sie und tippe auf **Speichern**. Misst du noch einmal, solange die Seite offen ist, kommen die nächsten Werte darunter und zählen für den Mittelwert. Der Bildschirm bleibt so lange 10 Minuten an.
 
-**Thermometer:** Viele sind nur ein paar Sekunden nach dem Messen erreichbar, öffne also zuerst die Seite. Health-y notiert auch, wo gemessen wurde, wenn das Thermometer es sagt.
+**Thermometer:** Viele sind nur ein paar Sekunden nach dem Messen erreichbar, öffne also zuerst die Seite. Health-y notiert auch, wo gemessen wurde, wenn das Thermometer es sagt. Sonst hake mit dem Stift in **Einstellungen > Messgeräte** an, wo es messen kann, zum Beispiel **Mund** und **Achsel**: Eine Messung damit bietet dann nur diese Stellen an. Hakst du mehrere an, wähle auch die **Übliche Stelle**: Mit ihr beginnt die Messung.
 
 **Braun ThermoScan 7+ Connect:** Halte bei ausgeschaltetem Gerät die Einschalttaste etwa 5 Sekunden, bis die Anzeige blau ist und „bt“ blinkt. Hast du es ausgewählt, zeigt es eine PIN mit 6 Ziffern; tippe sie auf dem Handy ein. Seine Uhr stellt Health-y von selbst.
 
@@ -317,7 +317,7 @@ Danach öffnest du die Seite, um einen Blutdruck, eine Temperatur oder den Sauer
 
 **Ohne Handy gemessen?** Blutdruckwerte von bis zu 15 Minuten vor der letzten Messung werden mit ihr übernommen, untereinander, höchstens 5: Entferne mit dem Papierkorb die, die nicht dorthin gehören, sonst zählen sie für den Mittelwert. Im einfachen Modus zählt nur die letzte. Alle anderen, die das Messgerät gespeichert hat, bleiben außen vor, auch wenn es sie mitschickt; trage sie von Hand ein. Geht seine Uhr mehr als 5 Minuten falsch, fragt Health-y, ob die Messung gerade eben war (nicht im einfachen Modus); stelle dann die Uhr (beim PO 60 und beim boso medicus system macht Health-y das selbst).
 
-**Welches Messgerät war es?** Health-y notiert es bei jeder Messung, die von einem Messgerät kommt, und bei den Gewichten von Garmin; es steht auch in der Liste unter der Grafik und in den Exporten. Tippst du einen Wert ein, wähle das **Messgerät** auf der Seite der Messung selbst aus, gleich oder später. Für eines ohne Bluetooth, etwa das Blutdruckmessgerät im Büro, tippe in **Einstellungen > Messgeräte** auf **Ohne Bluetooth hinzufügen** und gib ihm einen Namen. Entfernst du ein Messgerät, behalten seine Messungen den Namen.
+**Welches Messgerät war es?** Health-y notiert es bei jeder Messung, die von einem Messgerät kommt, und bei den Gewichten von Garmin; es steht auch in der Liste unter der Grafik und in den Exporten. Tippst du einen Wert ein, wähle das **Messgerät** auf der Seite der Messung selbst aus, gleich oder später. Für eines ohne Bluetooth, etwa das Blutdruckmessgerät im Büro, tippe in **Einstellungen > Messgeräte** auf **Ohne Bluetooth hinzufügen** und gib ihm einen Namen. Entfernst du ein Messgerät, behalten seine Messungen den Namen. Bei einem Blutdruckmessgerät legst du mit dem Stift auch fest, ob es am **Arm** oder am **Handgelenk** misst: Neue Messungen damit bekommen diese Stelle dann von selbst, auch im einfachen Modus. In der Liste steht sie unter dem Namen. Ohne sie gilt die übliche Stelle der Person. Links oder rechts kommt immer von der Person, und du kannst es bei jeder Messung noch ändern.
 
 **Gut zu wissen:** Viele Messgeräte schicken eine Messung nur an eine App und löschen sie danach. Schließe also die App des Messgeräts. Verbinde ein Blutdruckmessgerät nach einem Batteriewechsel neu. Die Liste der Messgeräte ist in Backups, mit Namen und Bluetooth-Adressen, aber nicht die Verbindung selbst: Auf einem neuen Handy verbindest du sie noch einmal. Health-y erkennt sie dann wieder oder fragt, ob es eines der alten ist.
 
