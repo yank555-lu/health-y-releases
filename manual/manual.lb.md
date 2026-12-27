@@ -157,7 +157,7 @@ Den Tab **Miesswäerter** weist de leschte Wäert vun all Zort. Tipp op een, fir
 
 ## Méi Persounen
 
-Setz Persounen ënner **Astellungen > Persounen** derbäi. All Persoun huet en Numm, eng Faarf, hir eege Miesswäerter an hir eegen Zilberäicher. **Üblech Plaz fir de Bluttdrock** gëtt bei all neiem Miesswäert virausgefëllt. Dat selwecht gëllt fir **Bluttzocker normalerweis gemooss mat**. Soubal et der zwou sinn, steet uewen e Knäppchen mam Numm vun der Persoun: tipp drop, fir ze wiesselen. Wann's de e Miesswäert änners, kanns de en och bei déi richteg Persoun setzen.
+Setz Persounen ënner **Astellungen > Persounen** derbäi. All Persoun huet en Numm, eng Faarf, hir eege Miesswäerter an hir eegen Zilberäicher. **Üblech Plaz fir de Bluttdrock** (Aarm oder Handgelenk) an **Üblech Säit fir de Bluttdrock** ginn bei all neiem Miesswäert virausgefëllt. Dat selwecht gëllt fir **Bluttzocker normalerweis gemooss mat**. Soubal et der zwou sinn, steet uewen e Knäppchen mam Numm vun der Persoun: tipp drop, fir ze wiesselen. Wann's de e Miesswäert änners, kanns de en och bei déi richteg Persoun setzen.
 
 Wann's de eng Persoun läschs, ginn och all hir Miesswäerter a Medikamenter geläscht.
 
@@ -305,7 +305,7 @@ Health-y kann d'Wäerter direkt vu Bluttdrockmiesser, Thermometeren a Pulsoximet
 
 Duerno méchs de d'Säit op, fir e Bluttdrock, eng Temperatur oder de Sauerstoff am Blutt anzedroen, och aus enger Ronn oder am einfache Modus, a mooss. D'Wäerter an d'Auerzäit fëlle sech vum selwen aus; kuck se no an tipp op **Späicheren**. Wann's de nach eng Kéier mooss, soulaang d'Säit op ass, kommen déi nächst Wäerter drënner an zielen fir de Mëttelwäert. Den Ecran bleift esou laang 10 Minutten un.
 
-**Thermometeren:** vill kann een just e puer Sekonne nom Moossen erreechen, maach also fir d'éischt d'Säit op. Health-y schreift och op, wou gemooss gouf, wann den Thermometer et seet.
+**Thermometeren:** vill kann een just e puer Sekonne nom Moossen erreechen, maach also fir d'éischt d'Säit op. Health-y schreift och op, wou gemooss gouf, wann den Thermometer et seet. Soss haak mam Stëft an **Astellungen > Miessapparater** un, wou e ka moossen, zum Beispill **Mond** an **Ënnert dem Aarm**: eng Miessung mat him proposéiert dann just déi Plazen. Wann's de der e puer unhaaks, wiel och d'**Üblech Plaz**: d'Miessung fänkt mat där un.
 
 **Braun ThermoScan 7+ Connect:** wann en aus ass, hal d'Taste fir unzemaachen ongeféier 5 Sekonne gedréckt, bis den Ecran blo ass an „bt“ blénkt. Wann's de en erausgesicht hues, weist en eng PIN mat 6 Zifferen; tipp se um Handy an. Seng Auer stellt Health-y vum selwen.
 
@@ -317,7 +317,7 @@ Duerno méchs de d'Säit op, fir e Bluttdrock, eng Temperatur oder de Sauerstoff
 
 **Ouni Handy gemooss?** Bluttdrockwäerter vu bis zu 15 Minutte virun der leschter Miessung ginn mat hir iwwerholl, eng ënnert der anerer, héchstens 5: huel mat der Dreckskëscht déi ewech, déi net dohi gehéieren, soss ziele se fir de Mëttelwäert. Am einfache Modus zielt just déi lescht. All déi aner, déi de Miesser gespäichert huet, bleiwen ewech, och wann en se matschéckt; dro se manuell an. Geet seng Auer méi wéi 5 Minutte falsch, freet Health-y, ob d'Miessung grad elo war (net am einfache Modus); stell dann d'Auer (beim PO 60 a beim boso medicus system mécht Health-y dat selwer).
 
-**Wéi ee Miesser war et?** Health-y schreift en bei all Miessung op, déi vun engem Miesser kënnt, a bei de Gewiichter vu Garmin; en steet och an der Lëscht ënner der Grafik an an den Exporten. Wann's de e Wäert antipps, wiel de **Miesser** op der Säit vun der Miessung selwer eraus, direkt oder méi spéit. Fir een ouni Bluetooth, wéi de Bluttdrockmiesser um Büro, tipp an **Astellungen > Miessapparater** op **Ouni Bluetooth derbäisetzen** a gëff em en Numm. Wann's de e Miesser ewechhëls, behale seng Miessungen den Numm.
+**Wéi ee Miesser war et?** Health-y schreift en bei all Miessung op, déi vun engem Miesser kënnt, a bei de Gewiichter vu Garmin; en steet och an der Lëscht ënner der Grafik an an den Exporten. Wann's de e Wäert antipps, wiel de **Miesser** op der Säit vun der Miessung selwer eraus, direkt oder méi spéit. Fir een ouni Bluetooth, wéi de Bluttdrockmiesser um Büro, tipp an **Astellungen > Miessapparater** op **Ouni Bluetooth derbäisetzen** a gëff em en Numm. Wann's de e Miesser ewechhëls, behale seng Miessungen den Numm. Bei engem Bluttdrockmiesser stells de mam Stëft och an, ob en um **Aarm** oder um **Handgelenk** moosst: nei Miessunge mat him kréien déi Plaz dann vum selwen, och am einfache Modus. An der Lëscht steet se ënner dem Numm. Soss zielt déi üblech Plaz vun der Persoun. Lénks oder riets kënnt ëmmer vun der Persoun, a bei all Miessung kanns de et nach änneren.
 
 **Gutt ze wëssen:** vill Miesser schécken eng Miessung just un eng App a läsche se duerno. Maach also d'App vum Miesser zou. Verbann e Bluttdrockmiesser nei, wann's de d'Batterien ausgetosch hues. D'Lëscht vun de Miesser ass an de Backupen, mat hiren Nimm a Bluetooth-Adressen, awer net d'Verbindung selwer: op engem neien Handy verbënns de se nach eng Kéier. Health-y kennt se dann erëm, oder freet, ob et ee vun den alen ass.
 
