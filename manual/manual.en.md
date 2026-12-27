@@ -157,7 +157,7 @@ The **Readings** tab shows the latest value of each kind. Tap one to see all its
 
 ## Several people
 
-Add people in **Settings > People**. Each person has a name, a color, their own readings and their own target ranges. **Usual place for blood pressure** is filled in for each new reading. So is **Blood sugar usually measured with**. As soon as there are two, a button with the person's name appears at the top: tap it to switch. When you change a reading, you can also move it to the right person.
+Add people in **Settings > People**. Each person has a name, a color, their own readings and their own target ranges. **Usual place for blood pressure** (arm or wrist) and **Usual side for blood pressure** are filled in for each new reading. So is **Blood sugar usually measured with**. As soon as there are two, a button with the person's name appears at the top: tap it to switch. When you change a reading, you can also move it to the right person.
 
 Deleting a person also deletes all their readings and medication.
 
@@ -305,7 +305,7 @@ Health-y can take the values straight from blood pressure monitors, thermometers
 
 From then on, open the page to enter a blood pressure, a temperature or your blood oxygen, also from a round or in the easy mode, and measure. The values and the time fill in by themselves; check them and tap **Save**. If you measure again while the page is open, the next values go below and count for the average. The screen stays on for 10 minutes meanwhile.
 
-**Thermometers:** many can only be reached for a few seconds after measuring, so open the page first. Health-y also notes where it was measured, if the thermometer says so.
+**Thermometers:** many can only be reached for a few seconds after measuring, so open the page first. Health-y also notes where it was measured, if the thermometer says so. If it doesn't, tick with the pen in **Settings > Measuring devices** where it can measure, such as **Mouth** and **Armpit**: a reading with it then only offers those places. If you tick several, choose the **Usual place** too: the reading starts with it.
 
 **Braun ThermoScan 7+ Connect:** from off, hold its power button for about 5 seconds, until the screen is blue and "bt" flashes. When you've picked it, it shows a PIN of 6 digits; type that on the phone. Health-y sets its clock by itself.
 
@@ -317,7 +317,7 @@ From then on, open the page to enter a blood pressure, a temperature or your blo
 
 **Measured without the phone?** Blood pressures you took up to 15 minutes before the last one fill in with it, below each other, up to 5: remove the ones that don't belong there with the bin, or they count for the average. In the easy mode, only the last one counts. All others that the device has stored are left out, even if it sends them along; enter those by hand. If its clock is off by more than 5 minutes, Health-y asks whether the reading was just now (not in the easy mode); set the clock then (Health-y does that itself for the PO 60 and the boso medicus system).
 
-**Which device was it?** Health-y notes it with each reading that comes from a device, and with the weights from Garmin; it's in the list under the graph and in the exports too. When you type a value, choose the **Device** yourself on the reading's page, now or later. For one that has no Bluetooth, such as the monitor at your office, tap **Add without Bluetooth** in **Settings > Measuring devices** and give it a name. If you remove a device, its readings keep the name.
+**Which device was it?** Health-y notes it with each reading that comes from a device, and with the weights from Garmin; it's in the list under the graph and in the exports too. When you type a value, choose the **Device** yourself on the reading's page, now or later. For one that has no Bluetooth, such as the monitor at your office, tap **Add without Bluetooth** in **Settings > Measuring devices** and give it a name. If you remove a device, its readings keep the name. On a blood pressure monitor, the pen also sets whether it measures on the **arm** or the **wrist**: new readings with it then say so by themselves, also in the easy mode. The list shows it under the name. Without that, the usual place of the person counts. Left or right always comes from the person, and you can still change it on each reading.
 
 **Good to know:** many devices send a reading to one app only and then delete it. So close the device's own app. After changing the batteries, connect a blood pressure monitor again. The list of devices is in backups, with their names and Bluetooth addresses, but not the connection itself: on a new phone, connect them once more. Health-y then knows them again, or asks whether it's one of the old ones.
 
