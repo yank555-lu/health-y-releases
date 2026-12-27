@@ -315,7 +315,7 @@ From then on, open the page to enter a blood pressure, a temperature or your blo
 
 **It doesn't work?** **Copy connection log** at the bottom of the page puts what the phone and the device said to each other since the app was started on the clipboard, for whoever helps you. It contains the values that were sent.
 
-**Measured without the phone?** Only the reading taken just now is filled in. Older ones that the device has stored are left out, even if it sends them along; enter those by hand. If its clock is off by more than 5 minutes, Health-y asks whether the reading was just now (not in the easy mode); set the clock then (Health-y does that itself for the PO 60).
+**Measured without the phone?** Blood pressures you took up to 15 minutes before the last one fill in with it, below each other, up to 5: remove the ones that don't belong there with the bin, or they count for the average. In the easy mode, only the last one counts. All others that the device has stored are left out, even if it sends them along; enter those by hand. If its clock is off by more than 5 minutes, Health-y asks whether the reading was just now (not in the easy mode); set the clock then (Health-y does that itself for the PO 60 and the boso medicus system).
 
 **Which device was it?** Health-y notes it with each reading that comes from a device, and with the weights from Garmin; it's in the list under the graph and in the exports too. When you type a value, choose the **Device** yourself on the reading's page, now or later. For one that has no Bluetooth, such as the monitor at your office, tap **Add without Bluetooth** in **Settings > Measuring devices** and give it a name. If you remove a device, its readings keep the name.
 
