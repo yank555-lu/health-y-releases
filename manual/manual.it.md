@@ -157,7 +157,7 @@ La scheda **Misurazioni** mostra l'ultimo valore di ogni tipo. Toccane uno per v
 
 ## Più persone
 
-Aggiungi persone in **Impostazioni > Persone**. Ognuna ha un nome, un colore, le proprie misurazioni e i propri intervalli obiettivo. Il **Punto abituale per la pressione** viene precompilato per ogni nuova misurazione. Lo stesso vale per **Glicemia di solito misurata con**. Appena sono due, in alto appare un pulsante con il nome della persona: toccalo per cambiare. Quando modifichi una misurazione puoi anche assegnarla alla persona giusta.
+Aggiungi persone in **Impostazioni > Persone**. Ognuna ha un nome, un colore, le proprie misurazioni e i propri intervalli obiettivo. Il **Punto abituale per la pressione** (braccio o polso) e il **Lato abituale per la pressione** vengono precompilati per ogni nuova misurazione. Lo stesso vale per **Glicemia di solito misurata con**. Appena sono due, in alto appare un pulsante con il nome della persona: toccalo per cambiare. Quando modifichi una misurazione puoi anche assegnarla alla persona giusta.
 
 Se elimini una persona, vengono eliminati anche tutte le sue misurazioni e i suoi farmaci.
 
@@ -305,7 +305,7 @@ Health-y può prendere i valori direttamente da misuratori di pressione, termome
 
 Da quel momento apri la pagina per inserire una pressione, una temperatura o l'ossigeno nel sangue, anche da un giro o nella modalità facile, e misura. I valori e l'ora si compilano da soli; controllali e tocca **Salva**. Se misuri di nuovo mentre la pagina è aperta, i valori successivi si aggiungono sotto e contano per la media. Intanto lo schermo resta acceso per 10 minuti.
 
-**Termometri:** molti sono raggiungibili solo per pochi secondi dopo la misurazione, quindi apri prima la pagina. Health-y annota anche dove è stata misurata, se il termometro lo dice.
+**Termometri:** molti sono raggiungibili solo per pochi secondi dopo la misurazione, quindi apri prima la pagina. Health-y annota anche dove è stata misurata, se il termometro lo dice. Altrimenti spunta con la matita in **Impostazioni > Misuratori** dove può misurare, per esempio **Bocca** e **Ascella**: una misura fatta con esso propone allora solo quei punti. Se ne spunti più di uno, scegli anche il **Punto abituale**: la misura inizia con quello.
 
 **Braun ThermoScan 7+ Connect:** da spento, tieni premuto il tasto di accensione per circa 5 secondi, finché lo schermo è blu e "bt" lampeggia. Quando l'hai scelto, mostra un PIN di 6 cifre; digitalo sul telefono. Health-y regola da solo il suo orologio.
 
@@ -317,7 +317,7 @@ Da quel momento apri la pagina per inserire una pressione, una temperatura o l'o
 
 **Misurato senza il telefono?** Le pressioni misurate fino a 15 minuti prima dell'ultima vengono riprese con essa, una sotto l'altra, 5 al massimo: togli con il cestino quelle che non c'entrano, altrimenti contano per la media. Nella modalità facile conta solo l'ultima. Tutte le altre memorizzate nel misuratore restano fuori anche se le invia; inseriscile a mano. Se il suo orologio sbaglia di oltre 5 minuti, Health-y chiede se la misurazione è di adesso (non nella modalità facile); regola allora l'orologio (per il PO 60 e il boso medicus system lo fa Health-y).
 
-**Quale misuratore era?** Health-y lo annota per ogni misura che arriva da un misuratore e per i pesi di Garmin; è anche nell'elenco sotto il grafico e nelle esportazioni. Quando digiti un valore, scegli tu il **Misuratore** nella pagina della misura, subito o più tardi. Per uno senza Bluetooth, come il misuratore di pressione in ufficio, tocca **Aggiungi senza Bluetooth** in **Impostazioni > Misuratori** e dagli un nome. Se rimuovi un misuratore, le sue misure conservano il nome.
+**Quale misuratore era?** Health-y lo annota per ogni misura che arriva da un misuratore e per i pesi di Garmin; è anche nell'elenco sotto il grafico e nelle esportazioni. Quando digiti un valore, scegli tu il **Misuratore** nella pagina della misura, subito o più tardi. Per uno senza Bluetooth, come il misuratore di pressione in ufficio, tocca **Aggiungi senza Bluetooth** in **Impostazioni > Misuratori** e dagli un nome. Se rimuovi un misuratore, le sue misure conservano il nome. Per un misuratore di pressione, con la matita imposti anche se misura al **braccio** o al **polso**: le sue nuove misure lo riprendono allora da sole, anche nella modalità facile. L'elenco lo mostra sotto il nome. Altrimenti vale il punto abituale della persona. Sinistro o destro viene sempre dalla persona, e puoi ancora cambiarlo per ogni misura.
 
 **Buono a sapersi:** molti misuratori inviano una misurazione a una sola app e poi la cancellano. Chiudi quindi l'app del misuratore. Dopo aver cambiato le pile, collega di nuovo un misuratore di pressione. L'elenco dei misuratori è nei backup, con i nomi e gli indirizzi Bluetooth, ma non il collegamento stesso: su un telefono nuovo collegali ancora una volta. Health-y allora li riconosce, o chiede se è uno di quelli vecchi.
 
