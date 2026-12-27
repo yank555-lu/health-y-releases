@@ -157,7 +157,7 @@ L'onglet **Mesures** montre la dernière valeur de chaque type. Touchez-en une p
 
 ## Plusieurs personnes
 
-Ajoutez des personnes dans **Paramètres > Personnes**. Chacune a un nom, une couleur, ses propres mesures et ses propres plages cibles. L'**Endroit habituel pour la tension** est prérempli pour chaque nouvelle mesure. **Glycémie habituellement mesurée avec** l'est aussi. Dès qu'il y en a deux, un bouton avec le nom de la personne apparaît en haut : touchez-le pour changer. En modifiant une mesure, vous pouvez aussi l'attribuer à la bonne personne.
+Ajoutez des personnes dans **Paramètres > Personnes**. Chacune a un nom, une couleur, ses propres mesures et ses propres plages cibles. L'**Endroit habituel pour la tension** (bras ou poignet) et le **Côté habituel pour la tension** sont préremplis pour chaque nouvelle mesure. **Glycémie habituellement mesurée avec** l'est aussi. Dès qu'il y en a deux, un bouton avec le nom de la personne apparaît en haut : touchez-le pour changer. En modifiant une mesure, vous pouvez aussi l'attribuer à la bonne personne.
 
 Supprimer une personne supprime aussi toutes ses mesures et tous ses médicaments.
 
@@ -305,7 +305,7 @@ Health-y peut reprendre les valeurs directement de tensiomètres, de thermomètr
 
 Ensuite, ouvrez la page de saisie d'une tension, d'une température ou de l'oxygène sanguin, aussi depuis une tournée ou en mode facile, et mesurez. Les valeurs et l'heure se remplissent toutes seules ; vérifiez-les et touchez **Enregistrer**. Si vous mesurez à nouveau pendant que la page est ouverte, les valeurs suivantes s'ajoutent en dessous et comptent pour la moyenne. L'écran reste allumé pendant 10 minutes.
 
-**Thermomètres :** beaucoup ne sont joignables que quelques secondes après la mesure ; ouvrez donc la page d'abord. Health-y note aussi l'endroit de la mesure, si le thermomètre l'indique.
+**Thermomètres :** beaucoup ne sont joignables que quelques secondes après la mesure ; ouvrez donc la page d'abord. Health-y note aussi l'endroit de la mesure, si le thermomètre l'indique. Sinon, cochez avec le crayon dans **Paramètres > Appareils de mesure** où il peut mesurer, par exemple **Bouche** et **Aisselle** : une mesure avec lui ne propose alors que ces endroits. Si vous en cochez plusieurs, choisissez aussi l'**Endroit habituel** : la mesure commence avec lui.
 
 **Braun ThermoScan 7+ Connect :** appareil éteint, maintenez la touche marche environ 5 secondes, jusqu'à ce que l'écran soit bleu et que « bt » clignote. Une fois choisi, il affiche un PIN de 6 chiffres ; saisissez-le sur le téléphone. Health-y règle son horloge tout seul.
 
@@ -317,7 +317,7 @@ Ensuite, ouvrez la page de saisie d'une tension, d'une température ou de l'oxyg
 
 **Mesuré sans le téléphone ?** Les tensions prises jusqu'à 15 minutes avant la dernière sont reprises avec elle, l'une sous l'autre, 5 au plus : retirez avec la corbeille celles qui n'ont rien à faire là, sinon elles comptent pour la moyenne. En mode facile, seule la dernière compte. Toutes les autres mesures enregistrées dans l'appareil sont laissées de côté même s'il les envoie ; saisissez-les à la main. Si son horloge a plus de 5 minutes d'écart, Health-y demande si la mesure vient d'être faite (pas en mode facile) ; réglez alors l'horloge (pour le PO 60 et le boso medicus system, Health-y le fait lui-même).
 
-**Quel appareil était-ce ?** Health-y le note pour chaque mesure qui vient d'un appareil, et pour les poids de Garmin ; c'est aussi dans la liste sous le graphique et dans les exports. Quand vous saisissez une valeur, choisissez vous-même l'**Appareil** sur la page de la mesure, tout de suite ou plus tard. Pour un appareil sans Bluetooth, comme le tensiomètre du bureau, touchez **Ajouter sans Bluetooth** dans **Paramètres > Appareils de mesure** et donnez-lui un nom. Si vous retirez un appareil, ses mesures gardent son nom.
+**Quel appareil était-ce ?** Health-y le note pour chaque mesure qui vient d'un appareil, et pour les poids de Garmin ; c'est aussi dans la liste sous le graphique et dans les exports. Quand vous saisissez une valeur, choisissez vous-même l'**Appareil** sur la page de la mesure, tout de suite ou plus tard. Pour un appareil sans Bluetooth, comme le tensiomètre du bureau, touchez **Ajouter sans Bluetooth** dans **Paramètres > Appareils de mesure** et donnez-lui un nom. Si vous retirez un appareil, ses mesures gardent son nom. Pour un tensiomètre, le crayon règle aussi s'il mesure au **bras** ou au **poignet** : ses nouvelles mesures le reprennent alors d'elles-mêmes, aussi en mode facile. La liste l'indique sous le nom. Sinon, c'est l'endroit habituel de la personne. Gauche ou droit vient toujours de la personne, et vous pouvez encore le changer pour chaque mesure.
 
 **Bon à savoir :** beaucoup d'appareils n'envoient une mesure qu'à une seule appli, puis l'effacent. Fermez donc l'appli de l'appareil. Après un changement de piles, reconnectez un tensiomètre. La liste des appareils est dans les sauvegardes, avec leurs noms et leurs adresses Bluetooth, mais pas la connexion : sur un nouveau téléphone, connectez-les encore une fois. Health-y les reconnaît alors, ou demande si c'est l'un des anciens.
 
