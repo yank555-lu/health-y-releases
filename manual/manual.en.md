@@ -190,7 +190,7 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 
 ### App lock and widget
 
-With **Lock the app**, Health-y only opens with your finger, your face or the phone's PIN, as Android asks for them. When you leave the app, it locks again after the time you choose, 1 minute at first. What you were typing is still there after unlocking. The list of recent apps shows no picture of it either (before Android 13, that also means no screenshots). The phone needs a screen lock of its own for this. Reminders and their buttons keep working without unlocking.
+With **Lock the app**, Health-y only opens with your finger, your face or the phone's PIN, as Android asks for them. When you leave the app, it locks again after the time you choose, 1 minute at first. What you were typing is still there after unlocking. The list of recent apps shows no picture of it either (before Android 13, that also means no screenshots). The phone needs a screen lock of its own for this. You're asked once to turn it on, and once to turn it off. Reminders and their buttons keep working without unlocking.
 
 With **Only Today and Readings**, Health-y is in the **locked mode**. It's for a phone where everything is set up and nobody should change it by accident. You can still tick off, enter and correct everything in **Today** and **Readings**, and look up the medicines for a trip, but rounds, the list of medicines and **Personalize** are gone. The rest is behind the padlock at the top right: hold it until it opens, then tap it within 3 seconds. Now the whole app is there, settings included, and the padlock stays open. Tap it to lock again. It also locks by itself: together with the app lock, or without one after 5 minutes away from the app, and always after a restart. A value you're entering stays. When you turn the mode on, the padlock is still open, so you can go on setting things up: tap it to start the mode, or leave it to lock by itself. To turn the locked mode off, open the padlock and go to **Settings**. A tapped notification about a new version still opens the update; those about backups and Garmin only open **Today**. Unlike the app lock, the locked mode asks for no PIN: it protects from accidents, not from other people. If you want it to ask, turn on **Unlock with finger or PIN**, below the modes once one is on. Holding the padlock then asks for your finger, your face or the phone's PIN right away, instead of the tap. The phone needs a screen lock of its own for this. You're asked once to turn it on, and once to turn it off.
 
@@ -202,9 +202,9 @@ With **Say what's in the round** off, the widget shows only the time, the round 
 
 ### Export
 
-**Settings > Export** makes a file to save or to share. First choose the **Format**: the doctor's report as a PDF, or all data for other programs. Then choose the person, the **Period** and the **Language**, and tap **Save**, which asks where to put the file, or **Share**, which hands it to another app, such as mail.
+**Settings > Export** makes a file to save or to share. First choose the **Format**: the doctor's report as a PDF, or the data for other programs. Then choose the person, the **Period** and the **Language**, and tap **Save**, which asks where to put the file, or **Share**, which hands it to another app, such as mail.
 
-The language can be that of whoever gets the file, such as your doctor: it doesn't change that of the app. What you typed yourself, such as the names of medicines, stays as it is. Your notes are only in the file if you tick **Include my notes**, and food only with **Include food**. What comes from Garmin has a tick of its own for each kind, such as **Sleep** or **Stress**, as soon as there is any. For the pulse and the Body Battery, the files for other programs also have the average of every hour. The app remembers these choices.
+The language can be that of whoever gets the file, such as your doctor: it doesn't change that of the app. What you typed yourself, such as the names of medicines, stays as it is. Your notes are only in the file if you tick **Include my notes**, and food only with **Include food**. Each kind of reading has a tick of its own, all on at first. For medicines there are two: **In rounds**, and **On demand** for what you took without a round. What comes from Garmin has a tick for each kind too, such as **Sleep** or **Stress**. Only what there's something of is listed. For the pulse and the Body Battery, the files for other programs also have the average of every hour. The app remembers these choices.
 
 #### Doctor's report (PDF)
 
@@ -214,7 +214,7 @@ The report is about one person. For each kind of reading measured in the period 
 - how many readings are low, in range, elevated or high, and the limits they're compared with
 - the graphs; blood sugar also by time of day
 
-What you include from Garmin comes next: for each kind the average, the lowest and highest value, and the graph. If you include it, what you ate follows, day by day. At the end comes the medication: what's taken, when and how much, and how many of the planned doses were taken in that time.
+What you include from Garmin comes next: for each kind the average, the lowest and highest value, and the graph. If you include it, what you ate follows, day by day. At the end comes the medication, as far as you ticked it: what's taken, when and how much, and how many of the planned doses were taken in that time.
 
 #### All data
 
