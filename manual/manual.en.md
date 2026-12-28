@@ -301,7 +301,7 @@ Health-y can take the values straight from blood pressure monitors, thermometers
 
 1. Turn on location in Android: it's needed to find the device, not to know where you are.
 2. Hold the start button of the device until it's ready to pair. Some then show "Pr" or "bt". If it shows a code when connecting, type that on the phone.
-3. In **Settings > Measuring devices**, tap **Connect device**, allow nearby devices, and pick your device. You can connect several devices the same way; Health-y waits for those with a tick, the pen gives one another name, such as whose it is, and the bin removes one.
+3. In **Settings > Measuring devices**, tap **Connect device**, allow nearby devices, and pick your device. You can connect several devices the same way; Health-y waits for those with a tick, the pen gives one another name, such as whose it is, and the bin removes one. If it asks what the device measures, tap the right one: a few say they can do both.
 
 From then on, open the page to enter a blood pressure, a temperature or your blood oxygen, also from a round or in the easy mode, and measure. The values and the time fill in by themselves; check them and tap **Save**. If you measure again while the page is open, the next values go below and count for the average. The screen stays on for 10 minutes meanwhile.
 
@@ -311,7 +311,7 @@ From then on, open the page to enter a blood pressure, a temperature or your blo
 
 **Beurer PO 60:** it sends nothing while it measures, but does as soon as you take your finger out. So open the page, measure, and take your finger out: it shows SYNC, and the oxygen and the pulse come by themselves. If you measure again, the new values replace the ones on the page; the time below the numbers, with seconds, shows which ones they are. If nothing comes, wait until it's off and hold its button for 5 seconds until it shows SYNC again. To connect it, measure once and pick it while it shows SYNC; that only lasts for about 10 seconds. If Android asks for a code, type the 6 digits on its display and take your time: Health-y waits, and if the device goes off meanwhile, just measure once more. Its clock can't be set by hand; if it's wrong, Health-y sets it.
 
-**Medisana TM 750 connect:** set its date and time by hand, so that Health-y can tell that a reading is from now.
+**Medisana TM 750 connect:** set its date and time by hand, so that Health-y can tell that a reading is from now. It says itself whether it was the ear or the forehead.
 
 **It doesn't work?** **Copy connection log** at the bottom of the page puts what the phone and the device said to each other since the app was started on the clipboard, for whoever helps you. It contains the values that were sent.
 
