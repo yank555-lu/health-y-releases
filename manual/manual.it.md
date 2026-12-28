@@ -301,7 +301,7 @@ Health-y può prendere i valori direttamente da misuratori di pressione, termome
 
 1. Attiva la posizione in Android: serve a trovare il misuratore, non a sapere dove sei.
 2. Tieni premuto il tasto di avvio del misuratore finché è pronto all'abbinamento. Alcuni mostrano "Pr" o "bt". Se durante il collegamento mostra un codice, digitalo sul telefono.
-3. In **Impostazioni > Misuratori** tocca **Collega il misuratore**, consenti i dispositivi nelle vicinanze e scegli il tuo misuratore. Puoi collegare più misuratori allo stesso modo; Health-y aspetta quelli spuntati, la matita dà a uno un altro nome, per esempio di chi è, e il cestino ne rimuove uno.
+3. In **Impostazioni > Misuratori** tocca **Collega il misuratore**, consenti i dispositivi nelle vicinanze e scegli il tuo misuratore. Puoi collegare più misuratori allo stesso modo; Health-y aspetta quelli spuntati, la matita dà a uno un altro nome, per esempio di chi è, e il cestino ne rimuove uno. Se chiede che cosa misura il misuratore, tocca la risposta giusta: alcuni dicono di saper fare entrambe le cose.
 
 Da quel momento apri la pagina per inserire una pressione, una temperatura o l'ossigeno nel sangue, anche da un giro o nella modalità facile, e misura. I valori e l'ora si compilano da soli; controllali e tocca **Salva**. Se misuri di nuovo mentre la pagina è aperta, i valori successivi si aggiungono sotto e contano per la media. Intanto lo schermo resta acceso per 10 minuti.
 
@@ -311,7 +311,7 @@ Da quel momento apri la pagina per inserire una pressione, una temperatura o l'o
 
 **Beurer PO 60:** mentre misura non invia nulla, ma lo fa appena togli il dito. Apri quindi la pagina, misura e togli il dito: mostra SYNC, e l'ossigeno e il polso arrivano da soli. Se misuri di nuovo, i nuovi valori sostituiscono quelli sulla pagina; l'ora sotto i numeri, con i secondi, mostra quali sono. Se non arriva niente, aspetta che sia spento e tieni premuto il suo tasto per 5 secondi, finché mostra di nuovo SYNC. Per collegarlo misura una volta e sceglilo mentre mostra SYNC; dura solo circa 10 secondi. Se Android chiede un codice, digita le 6 cifre sul suo schermo e fai con calma: Health-y aspetta, e se intanto il misuratore si spegne, misura semplicemente un'altra volta. Il suo orologio non si può regolare a mano; se è sbagliato, Health-y lo regola.
 
-**Medisana TM 750 connect:** imposta data e ora a mano, così Health-y sa che la misurazione è di adesso.
+**Medisana TM 750 connect:** imposta data e ora a mano, così Health-y sa che la misurazione è di adesso. Dice da solo se era l'orecchio o la fronte.
 
 **Non funziona?** **Copia il registro della connessione**, in fondo alla pagina, mette negli appunti ciò che il telefono e il misuratore si sono detti dall'avvio dell'app, per chi ti aiuta. Contiene i valori inviati.
 
