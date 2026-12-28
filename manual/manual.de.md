@@ -301,7 +301,7 @@ Health-y kann die Werte direkt von Blutdruckmessgeräten, Thermometern und Pulso
 
 1. Schalte in Android den Standort ein: Er wird gebraucht, um das Messgerät zu finden, nicht um zu wissen, wo du bist.
 2. Halte die Starttaste des Messgeräts, bis es zum Koppeln bereit ist. Manche zeigen dann „Pr“ oder „bt“. Zeigt es beim Verbinden einen Code, tippe ihn auf dem Handy ein.
-3. Tippe in **Einstellungen > Messgeräte** auf **Messgerät verbinden**, erlaube Geräte in der Nähe und wähle dein Messgerät. Du kannst mehrere Messgeräte auf die gleiche Weise verbinden; Health-y wartet auf die angehakten, der Stift gibt einem einen anderen Namen, zum Beispiel wem es gehört, und der Papierkorb entfernt eines.
+3. Tippe in **Einstellungen > Messgeräte** auf **Messgerät verbinden**, erlaube Geräte in der Nähe und wähle dein Messgerät. Du kannst mehrere Messgeräte auf die gleiche Weise verbinden; Health-y wartet auf die angehakten, der Stift gibt einem einen anderen Namen, zum Beispiel wem es gehört, und der Papierkorb entfernt eines. Fragt es, was das Messgerät misst, tippe auf das Richtige: Manche sagen, sie könnten beides.
 
 Danach öffnest du die Seite, um einen Blutdruck, eine Temperatur oder den Sauerstoff im Blut einzutragen, auch aus einer Runde oder im einfachen Modus, und misst. Werte und Uhrzeit füllen sich von selbst aus; prüfe sie und tippe auf **Speichern**. Misst du noch einmal, solange die Seite offen ist, kommen die nächsten Werte darunter und zählen für den Mittelwert. Der Bildschirm bleibt so lange 10 Minuten an.
 
@@ -311,7 +311,7 @@ Danach öffnest du die Seite, um einen Blutdruck, eine Temperatur oder den Sauer
 
 **Beurer PO 60:** Während der Messung sendet es nichts, aber sobald du den Finger herausnimmst. Öffne also die Seite, miss und nimm den Finger heraus: Es zeigt SYNC, und Sauerstoff und Puls kommen von selbst. Misst du noch einmal, ersetzen die neuen Werte die auf der Seite; die Uhrzeit unter den Zahlen, mit Sekunden, zeigt, welche es sind. Kommt nichts, warte, bis es aus ist, und halte seine Taste 5 Sekunden, bis es wieder SYNC zeigt. Zum Verbinden misst du einmal und wählst es aus, solange es SYNC zeigt; das dauert nur etwa 10 Sekunden. Fragt Android nach einem Code, tippe die 6 Ziffern von seiner Anzeige ein und lass dir Zeit: Health-y wartet, und geht das Gerät inzwischen aus, misst du einfach noch einmal. Seine Uhr lässt sich nicht von Hand stellen; geht sie falsch, stellt Health-y sie.
 
-**Medisana TM 750 connect:** Stelle Datum und Uhrzeit von Hand ein, damit Health-y erkennt, dass eine Messung von jetzt ist.
+**Medisana TM 750 connect:** Stelle Datum und Uhrzeit von Hand ein, damit Health-y erkennt, dass eine Messung von jetzt ist. Ob es das Ohr oder die Stirn war, sagt es selbst.
 
 **Es klappt nicht?** **Verbindungsprotokoll kopieren** unten auf der Seite legt in die Zwischenablage, was Handy und Messgerät seit dem Start der App ausgetauscht haben, für alle, die dir helfen. Es enthält die gesendeten Werte.
 
