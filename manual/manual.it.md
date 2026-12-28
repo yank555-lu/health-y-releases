@@ -190,7 +190,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 
 ### Blocco dell'app e widget
 
-Con **Blocca l'app**, Health-y si apre solo con il tuo dito, il tuo viso o il PIN del telefono, chiesti da Android. Quando esci dall'app, si blocca di nuovo dopo il tempo scelto, all'inizio 1 minuto. Ciò che stavi scrivendo è ancora lì dopo lo sblocco. Anche l'elenco delle app recenti non ne mostra l'immagine (prima di Android 13, allora non sono possibili nemmeno gli screenshot). Il telefono deve avere un proprio blocco schermo. I promemoria e i loro pulsanti continuano a funzionare senza sbloccare.
+Con **Blocca l'app**, Health-y si apre solo con il tuo dito, il tuo viso o il PIN del telefono, chiesti da Android. Quando esci dall'app, si blocca di nuovo dopo il tempo scelto, all'inizio 1 minuto. Ciò che stavi scrivendo è ancora lì dopo lo sblocco. Anche l'elenco delle app recenti non ne mostra l'immagine (prima di Android 13, allora non sono possibili nemmeno gli screenshot). Il telefono deve avere un proprio blocco schermo. Ti viene chiesto una volta per attivarlo e una volta per disattivarlo. I promemoria e i loro pulsanti continuano a funzionare senza sbloccare.
 
 Con **Solo Oggi e Misurazioni**, Health-y è in **modalità bloccata**. È pensata per un telefono dove tutto è già impostato e nessuno deve cambiare qualcosa per sbaglio. In **Oggi** e **Misurazioni** puoi ancora spuntare, inserire e correggere tutto, e consultare i farmaci per un viaggio, ma i giri, l'elenco dei farmaci e **Personalizza** non ci sono più. Il resto è dietro il lucchetto in alto a destra: tienilo premuto finché si apre, poi toccalo entro 3 secondi. Ora c'è tutta l'app, impostazioni comprese, e il lucchetto resta aperto. Toccalo per bloccare di nuovo. Si chiude anche da solo: con il blocco dell'app, o senza dopo 5 minuti fuori dall'app, e sempre dopo un riavvio. Un valore che stai inserendo resta. Quando attivi la modalità, il lucchetto è ancora aperto e puoi continuare a impostare tutto: toccalo per iniziare, o lascia che si chiuda da solo. Per disattivare la modalità bloccata, apri il lucchetto e vai in **Impostazioni**. La notifica di una nuova versione apre ancora l'aggiornamento; quelle su backup e Garmin aprono solo **Oggi**. A differenza del blocco dell'app, questa modalità non chiede alcun PIN: protegge dagli errori, non dalle altre persone. Se vuoi che lo chieda, attiva **Sblocca con il dito o il PIN**, sotto le modalità appena una è attiva. Tenendo premuto il lucchetto ti viene allora chiesto subito il dito, il viso o il PIN del telefono, invece di toccarlo. Il telefono deve avere un proprio blocco schermo. Ti viene chiesto una volta per attivarlo e una volta per disattivarlo.
 
@@ -202,9 +202,9 @@ Senza **Mostra il contenuto del giro**, il widget mostra solo l'ora, il giro e q
 
 ### Esportare
 
-**Impostazioni > Esportare** crea un file da salvare o condividere. Scegli prima il **Formato**: il rapporto per il medico in PDF, o tutti i dati per altri programmi. Poi scegli la persona, il **Periodo** e la **Lingua**, e tocca **Salva**, che chiede dove mettere il file, o **Condividi**, che lo passa a un'altra app, per esempio la posta.
+**Impostazioni > Esportare** crea un file da salvare o condividere. Scegli prima il **Formato**: il rapporto per il medico in PDF, o i dati per altri programmi. Poi scegli la persona, il **Periodo** e la **Lingua**, e tocca **Salva**, che chiede dove mettere il file, o **Condividi**, che lo passa a un'altra app, per esempio la posta.
 
-La lingua può essere quella di chi riceve il file, come il tuo medico: non cambia quella dell'app. Ciò che hai scritto tu, come i nomi dei farmaci, resta com'è. Le tue note sono nel file solo se spunti **Includi le mie note**, e il cibo solo con **Includi il cibo**. Ciò che arriva da Garmin ha una casella per ogni tipo, come **Sonno** o **Stress**, appena c'è qualcosa. Per il polso e la Body Battery, i file per altri programmi contengono anche la media di ogni ora. L'app ricorda queste scelte.
+La lingua può essere quella di chi riceve il file, come il tuo medico: non cambia quella dell'app. Ciò che hai scritto tu, come i nomi dei farmaci, resta com'è. Le tue note sono nel file solo se spunti **Includi le mie note**, e il cibo solo con **Includi il cibo**. Ogni tipo di misurazione ha la sua casella, all'inizio tutte spuntate. Per i farmaci ce ne sono due: **Nei giri**, e **Al bisogno** per ciò che hai preso senza un giro. Anche ciò che arriva da Garmin ha una casella per ogni tipo, come **Sonno** o **Stress**. È elencato solo ciò di cui ci sono dati. Per il polso e la Body Battery, i file per altri programmi contengono anche la media di ogni ora. L'app ricorda queste scelte.
 
 #### Rapporto per il medico (PDF)
 
@@ -214,7 +214,7 @@ Il rapporto riguarda una sola persona. Per ogni tipo di misurazione del periodo 
 - quante misurazioni sono basse, nell'intervallo, elevate o alte, e i limiti con cui sono confrontate
 - i grafici; la glicemia anche per ora del giorno
 
-Poi viene ciò che includi da Garmin: per ogni tipo la media, il valore più basso e più alto, e il grafico. Se lo includi, segue ciò che hai mangiato, giorno per giorno. Alla fine ci sono i farmaci: quali, quando e quanto, e quante delle assunzioni previste sono state fatte in quel periodo.
+Poi viene ciò che includi da Garmin: per ogni tipo la media, il valore più basso e più alto, e il grafico. Se lo includi, segue ciò che hai mangiato, giorno per giorno. Alla fine ci sono i farmaci, se spuntati: quali, quando e quanto, e quante delle assunzioni previste sono state fatte in quel periodo.
 
 #### Tutti i dati
 
