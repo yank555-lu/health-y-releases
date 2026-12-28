@@ -301,7 +301,7 @@ Health-y peut reprendre les valeurs directement de tensiomètres, de thermomètr
 
 1. Activez la localisation dans Android : elle sert à trouver l'appareil, pas à savoir où vous êtes.
 2. Maintenez la touche de démarrage de l'appareil jusqu'à ce qu'il soit en mode appairage. Certains affichent « Pr » ou « bt ». S'il affiche un code à la connexion, saisissez-le sur le téléphone.
-3. Dans **Paramètres > Appareils de mesure**, touchez **Connecter un appareil**, autorisez les appareils à proximité et choisissez le vôtre. Vous pouvez connecter plusieurs appareils de la même façon ; Health-y attend ceux qui sont cochés, le crayon en renomme un, par exemple avec le nom de la personne à qui il est, et la corbeille en retire un.
+3. Dans **Paramètres > Appareils de mesure**, touchez **Connecter un appareil**, autorisez les appareils à proximité et choisissez le vôtre. Vous pouvez connecter plusieurs appareils de la même façon ; Health-y attend ceux qui sont cochés, le crayon en renomme un, par exemple avec le nom de la personne à qui il est, et la corbeille en retire un. S'il demande ce que l'appareil mesure, touchez la bonne réponse : certains disent savoir faire les deux.
 
 Ensuite, ouvrez la page de saisie d'une tension, d'une température ou de l'oxygène sanguin, aussi depuis une tournée ou en mode facile, et mesurez. Les valeurs et l'heure se remplissent toutes seules ; vérifiez-les et touchez **Enregistrer**. Si vous mesurez à nouveau pendant que la page est ouverte, les valeurs suivantes s'ajoutent en dessous et comptent pour la moyenne. L'écran reste allumé pendant 10 minutes.
 
@@ -311,7 +311,7 @@ Ensuite, ouvrez la page de saisie d'une tension, d'une température ou de l'oxyg
 
 **Beurer PO 60 :** il n'envoie rien pendant la mesure, mais dès que vous retirez le doigt. Ouvrez donc la page, mesurez et retirez le doigt : il affiche SYNC, et l'oxygène et le pouls arrivent tout seuls. Si vous mesurez encore, les nouvelles valeurs remplacent celles de la page ; l'heure sous les chiffres, avec les secondes, montre desquelles il s'agit. Si rien n'arrive, attendez qu'il soit éteint et maintenez sa touche 5 secondes, jusqu'à ce qu'il affiche de nouveau SYNC. Pour le connecter, mesurez une fois et choisissez-le pendant qu'il affiche SYNC ; cela ne dure qu'environ 10 secondes. Si Android demande un code, saisissez les 6 chiffres affichés sur l'appareil et prenez votre temps : Health-y attend, et si l'appareil s'éteint entre-temps, mesurez simplement encore une fois. Son horloge ne peut pas être réglée à la main ; si elle est fausse, Health-y la règle.
 
-**Medisana TM 750 connect :** réglez sa date et son heure à la main, pour que Health-y sache que la mesure vient d'être faite.
+**Medisana TM 750 connect :** réglez sa date et son heure à la main, pour que Health-y sache que la mesure vient d'être faite. Il indique lui-même si c'était l'oreille ou le front.
 
 **Cela ne marche pas ?** **Copier le journal de connexion**, en bas de la page, met dans le presse-papiers ce que le téléphone et l'appareil se sont dit depuis le démarrage de l'app, pour la personne qui vous aide. Il contient les valeurs envoyées.
 
