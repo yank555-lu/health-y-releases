@@ -301,7 +301,7 @@ Health-y kann d'Wäerter direkt vu Bluttdrockmiesser, Thermometeren a Pulsoximet
 
 1. Schalt an Android de Standuert un: e gëtt gebraucht, fir de Miesser ze fannen, net fir ze wëssen, wou's de bass.
 2. Hal d'Starttast vum Miesser gedréckt, bis e prett ass fir ze koppelen. Munch weisen dann „Pr“ oder „bt“. Wann e beim Verbannen e Code weist, tipp en um Handy an.
-3. Tipp an **Astellungen > Miessapparater** op **Miesser verbannen**, erlaab Apparater an der Géigend a wiel däi Miesser. Du kanns e puer Miesser op déi selwecht Manéier verbannen; Health-y waart op déi, déi ugehaakt sinn, de Stëft gëtt engem en aneren Numm, zum Beispill wiem en ass, an d'Dreckskëscht hëlt een ewech.
+3. Tipp an **Astellungen > Miessapparater** op **Miesser verbannen**, erlaab Apparater an der Géigend a wiel däi Miesser. Du kanns e puer Miesser op déi selwecht Manéier verbannen; Health-y waart op déi, déi ugehaakt sinn, de Stëft gëtt engem en aneren Numm, zum Beispill wiem en ass, an d'Dreckskëscht hëlt een ewech. Wann et freet, wat de Miesser moosst, tipp op dat Richtegt: e puer soen, si kéinte béides.
 
 Duerno méchs de d'Säit op, fir e Bluttdrock, eng Temperatur oder de Sauerstoff am Blutt anzedroen, och aus enger Ronn oder am einfache Modus, a mooss. D'Wäerter an d'Auerzäit fëlle sech vum selwen aus; kuck se no an tipp op **Späicheren**. Wann's de nach eng Kéier mooss, soulaang d'Säit op ass, kommen déi nächst Wäerter drënner an zielen fir de Mëttelwäert. Den Ecran bleift esou laang 10 Minutten un.
 
@@ -311,7 +311,7 @@ Duerno méchs de d'Säit op, fir e Bluttdrock, eng Temperatur oder de Sauerstoff
 
 **Beurer PO 60:** wärend dem Moosse schéckt en näischt, awer soubal's de de Fanger eraushëls. Maach also d'Säit op, mooss an huel de Fanger eraus: e weist SYNC, an de Sauerstoff an de Puls komme vum selwen. Wann's de nach eng Kéier moosst, ersetzen déi nei Wäerter déi op der Säit; d'Auerzäit ënnert den Zuelen, mat Sekonnen, weist, wéi eng et sinn. Wann näischt kënnt, waart, bis en aus ass, an hal seng Tast 5 Sekonne gedréckt, bis en nees SYNC weist. Fir en ze verbannen, moosst de eng Kéier a wiels en eraus, soulaang e SYNC weist; dat dauert just ongeféier 10 Sekonnen. Wann Android no engem Code freet, tipp déi 6 Zifferen of, déi um Apparat stinn, a looss der Zäit: Health-y waart, a wann den Apparat an der Zwëschenzäit ausgeet, moosst de einfach nach eng Kéier. Seng Auer kann een net manuell stellen; geet se falsch, da stellt Health-y se.
 
-**Medisana TM 750 connect:** stell den Datum an d'Auerzäit manuell an, fir datt Health-y weess, datt eng Miessung vun elo ass.
+**Medisana TM 750 connect:** stell den Datum an d'Auerzäit manuell an, fir datt Health-y weess, datt eng Miessung vun elo ass. Ob et d'Ouer oder d'Stir war, seet en selwer.
 
 **Et geet net?** **Verbindungsprotokoll kopéieren** ënnen op der Säit leet an d'Zwëschenoflag, wat den Handy an de Miesser zënter dem Start vun der App ausgetosch hunn, fir déi, déi dir hëllefen. Et stinn déi geschéckte Wäerter dran.
 
