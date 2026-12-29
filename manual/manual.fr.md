@@ -70,7 +70,7 @@ Ce que mesurent votre montre et votre balance Garmin, comme le sommeil, le stres
 
 ## Graphiques
 
-Dans **Mesures**, la carte de chaque type de mesure montre les derniers jours en petit : 7 au départ, un mois pour le poids. La ligne grise avec le cœur, au-dessus de la tension et de l'oxygène sanguin, est le pouls. Touchez une carte pour ouvrir le grand graphique. En dessous se trouvent les moyennes et toutes les mesures de la période affichée.
+Dans **Mesures**, la carte de chaque type de mesure montre les derniers jours en petit : 7 au départ, un mois pour le poids. La ligne grise avec le cœur, au-dessus de la tension et de l'oxygène sanguin, est le pouls. Touchez une carte pour ouvrir le grand graphique. En dessous se trouvent les moyennes et toutes les mesures de la période affichée. La durée affichée et ses dates restent en haut de la page quand vous la faites défiler.
 
 - **Période :** 1 semaine, 1, 3, 6 ou 9 mois, 1 an, ou **Tout**. Les flèches permettent de remonter dans le temps et de revenir. Une courte période montre chaque mesure ; une plus longue montre des moyennes, un point par jour, par semaine, ou par 4 semaines quand elle couvre plusieurs années.
 - **Avec les doigts :** écartez deux doigts pour voir moins de temps avec plus de détails, rapprochez-les pour en voir plus. Balayez vers la gauche ou la droite pour parcourir les dates.
@@ -79,11 +79,11 @@ Dans **Mesures**, la carte de chaque type de mesure montre les derniers jours en
 - **La glycémie** a deux graphiques, avec un bouton pour chacun. **Jour par jour** suit le temps ; pour les moyennes, un trait va de la valeur la plus basse à la plus haute. **Par heure** superpose tous les jours de 0:00 à 24:00, un point par mesure (ou par heure, avec la moyenne, quand il y en a beaucoup) : vous voyez à quelles heures vos valeurs sont hautes ou basses. Sous le graphique, **14 dernières mesures** montre la moyenne de vos 14 valeurs les plus récentes, et celles du matin (avant 12:00) et du reste de la journée parmi elles, quelle que soit la période affichée.
 - **Les repas** figurent sous le graphique de la glycémie quand il montre une semaine ou moins, jour par jour : sous forme de points, et de couverts dès que vous zoomez sur 3 jours. Touchez-en un pour voir ce que vous avez mangé et comment votre glycémie a changé : la dernière valeur avant, jusqu'à 3 heures, et la plus proche de 2 heures après.
 - **Le poids** montre votre objectif, **la température** la ligne de la fièvre (38 °C) et, sous le graphique, aussi la moyenne du matin (avant 12:00) et du reste de la journée. Chaque poids et chaque température indique la différence avec la mesure précédente, p. ex. ↓ 0,4, aussi sous **Aujourd'hui**.
-- **Capteur de glycémie** montre ce qu'un FreeStyle Libre a noté, une fois [importé](#importer-depuis-excel-ou-libreview) : pour chaque jour la moyenne, avec une barre de la valeur la plus basse à la plus haute. En dessous se trouve la courbe du jour que vous avez touché, avec un point toutes les 5 minutes ; pour une période plus longue, vous choisissez avec **Jour** ou **Moyenne** si c'est un seul jour, d'abord le dernier de la semaine touchée, ou la moyenne de ces jours. **Mes propres mesures en points** place sur la courbe ce que vous avez noté vous-même, pour comparer. Faites glisser cette courbe vers la droite pour le jour précédent, vers la gauche pour le jour suivant. Touchez la date pour choisir un jour dans le calendrier. La bande verte va de 70 à 180 mg/dL (3,9 à 10,0 mmol/L), la plage habituelle pour les capteurs, quelle que soit votre propre plage cible. Les cases montrent la part du temps passée dedans, en dessous et au-dessus. Ces valeurs ne figurent ni dans **Aujourd'hui**, ni dans la liste de vos mesures, ni dans leurs moyennes. Deux boutons changent de graphique : **Jour par jour** est celui décrit ici. **Par heure** superpose tous les jours de la période de 0:00 à 24:00 ; vous voyez ainsi à quelles heures vos valeurs sont hautes ou basses. Jusqu'à 14 jours, chaque jour a sa propre ligne fine ; au-delà, une bande foncée contient la moitié centrale des valeurs et une bande claire 8 valeurs sur 10. La ligne forte est la moyenne. Touchez le graphique pour voir les valeurs à cette heure. Au-delà de 300 mesures personnelles, les points montrent la moyenne de chaque heure.
+- **Capteur de glycémie** montre ce qu'un FreeStyle Libre a noté, une fois [importé](#importer-depuis-libreview) : pour chaque jour la moyenne, avec une barre de la valeur la plus basse à la plus haute. En dessous se trouve la courbe du jour que vous avez touché, avec un point toutes les 5 minutes ; pour une période plus longue, vous choisissez avec **Jour** ou **Moyenne** si c'est un seul jour, d'abord le dernier de la semaine touchée, ou la moyenne de ces jours. **Mes propres mesures en points** place sur la courbe ce que vous avez noté vous-même, pour comparer. Ce que vous avez noté ce jour-là sous **Alimentation** a une ligne et des couverts à son heure : touchez les couverts pour voir ce que vous avez mangé et comment la valeur a changé. Les repas à moins de 45 minutes d'intervalle partagent les mêmes couverts, et un toucher les montre tous. Faites glisser cette courbe vers la droite pour le jour précédent, vers la gauche pour le jour suivant. Touchez la date pour choisir un jour dans le calendrier. La bande verte va de 70 à 180 mg/dL (3,9 à 10,0 mmol/L), la plage habituelle pour les capteurs, tant que vous n'en réglez pas une vous-même. Au-dessus, le graphique devient orange, puis rouge, et rouge en dessous ; vous pouvez changer ces [limites](#capteur-de-glycémie). Les cases montrent la part du temps passée dedans, en dessous et au-dessus. En dessous figurent la **variabilité** (à quel point les valeurs montent et descendent : l'écart type en pourcentage de la moyenne ; l'objectif habituel est de 36 % au plus) et le **GMI**, une estimation de l'HbA1c à partir de la moyenne. Ces valeurs ne figurent ni dans **Aujourd'hui**, ni dans la liste de vos mesures, ni dans leurs moyennes. Deux boutons changent de graphique : **Jour par jour** est celui décrit ici. **Par heure** superpose tous les jours de la période de 0:00 à 24:00 ; vous voyez ainsi à quelles heures vos valeurs sont hautes ou basses. Jusqu'à 14 jours, chaque jour a sa propre ligne fine ; au-delà, une bande foncée contient la moitié centrale des valeurs et une bande claire 8 valeurs sur 10. La ligne forte est la moyenne. Touchez le graphique pour voir les valeurs à cette heure. Au-delà de 300 mesures personnelles, les points montrent la moyenne de chaque heure.
 - **Garmin** donne une valeur par jour. **Le sommeil** est une barre par nuit avec le temps de chaque phase (profond, léger, REM, éveillé) ; en dessous, deux rangées de cases montrent les moyennes, les heures au lit, le score et le temps de chaque phase. La ligne sur les barres est votre objectif de chaque nuit ; le temps éveillé, tout en haut, ne compte pas. **Le stress** a les couleurs de ses niveaux, et des cases pour le temps passé dans chacun. Pour la Body Battery et l'oxymétrie, un trait descend jusqu'à la valeur la plus basse du jour. Les pas, les étages et l'hydratation montrent l'objectif fixé chez Garmin. Sur les pages de la **Body Battery** et du **Pouls au repos**, un deuxième graphique montre l'évolution de la Body Battery ou du pouls au fil de la journée. Touchez un jour, sur le graphique au-dessus ou dans la liste, pour voir sa courbe ; pour une période plus longue, vous choisissez avec **Jour** ou **Moyenne** si c'est un seul jour, d'abord le dernier de la semaine touchée, ou la moyenne de ces jours. Touchez la courbe pour voir la valeur à cette heure. Faites glisser cette courbe vers la droite pour le jour précédent, vers la gauche pour le jour suivant. Touchez la date pour choisir un jour dans le calendrier.
 - **Tournez le téléphone sur le côté** et le graphique remplit l'écran.
 
-Dans **Paramètres > Graphiques**, vous réglez la période pour chaque type de mesure : une fois pour le petit graphique sur la carte, une fois pour le grand à l'ouverture. Les changements faits sur le graphique ne durent que jusqu'à ce que vous quittiez la page.
+Dans **Paramètres > Graphiques**, vous réglez la période pour chaque type de mesure : une fois pour le petit graphique sur la carte, une fois pour le grand à l'ouverture. Les changements faits sur le graphique ne durent que jusqu'à ce que vous quittiez la page. Les cartes du capteur de glycémie, du pouls et de la Body Battery peuvent aussi montrer les dernières **24 heures**, valeur par valeur jusqu'à la plus récente.
 
 ## Médicaments et tournées
 
@@ -183,9 +183,10 @@ Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites 
 | Rappels | Comment ils se répètent, ce qu'ils montrent, quand commence un nouveau jour, le pays dont les jours fériés comptent comme week-end, et un essai |
 | Verrouillage et widget | Qui peut ouvrir l'app, ce qu'on peut y modifier, et ce que montre l'écran d'accueil. Voir plus bas |
 | Garmin | Reprend ce que mesurent votre montre et votre balance Garmin. Voir plus bas |
+| Capteur de glycémie | Récupère tout seul les valeurs d'un FreeStyle Libre depuis LibreLinkUp ou les reprend d'un fichier ; limites pour leurs couleurs. Voir plus bas |
 | Appareils de mesure | Reprend les valeurs directement de tensiomètres, de thermomètres et d'oxymètres Bluetooth. Voir plus bas |
 | Exporter | Le rapport pour le médecin (PDF), ou toutes les données dans un fichier pour d'autres programmes. Voir plus bas |
-| Importer et supprimer | Reprend des mesures d'un fichier Excel ou de LibreView, ou les supprime toutes. Voir plus bas |
+| Importer et supprimer | Reprend des mesures d'un fichier Excel, ou les supprime toutes. Voir plus bas |
 | Sauvegardes | Voir plus bas |
 | Mises à jour et infos | Recherche de mises à jour, notifications, visite guidée, ce mode d'emploi, À propos |
 
@@ -197,7 +198,7 @@ Avec **Seulement Aujourd'hui et Mesures**, Health-y est en **mode verrouillé**.
 
 Le **mode facile** va plus loin, pour quelqu'un qui n'est pas à l'aise avec les apps. Il comprend le mode verrouillé et ne montre qu'une page : ce qu'il faut faire maintenant, en grand. Pour les médicaments, il y a **Tout est pris**, ou **Pas tout pris** pour cocher ceux qui l'ont été ; les autres restent ouverts, ou vous choisissez **Ignorer le reste**. Avant d'ignorer quelque chose, la page demande confirmation. Les valeurs se saisissent avec de grandes touches, l'une après l'autre avec **Suivant** ; un nombre impossible, comme 1132 avec un chiffre de trop, est refusé. Un repas se confirme en touchant **Mangé**. La suite vient toute seule. Ce qui a été oublié vient en premier, en rouge. Si vous répondez que c'est pris, mangé ou mesuré, choisissez entre **À l'instant** et l'heure prévue. **Annuler** reprend la dernière réponse pendant 5 minutes. Quand il n'y a rien à faire, la page le dit, avec l'heure de la prochaine tournée. **Le faire dès maintenant** l'ouvre avant l'heure (**Retour** la referme), et **Déjà fait aujourd'hui** montre la journée avec les valeurs mesurées. Pour une tension ou une température, **Mesurer encore** en ajoute une, et **Retour** l'enlève. Le mode facile montre toujours les chiffres vus sur l'appareil ; la moyenne de plusieurs mesures n'est que dans les pages normales. Pour mesurer quelque chose entre-temps, touchez **+** en haut et choisissez quoi. Une erreur ? Dans **Déjà fait aujourd'hui**, touchez la ligne. **Modifier** permet de ressaisir une valeur, **Retirer** l'enlève. Ce qui fait partie d'une tournée est alors de nouveau à faire, et ce qui figure sous **Mesuré aussi** est supprimé. La page demande d'abord confirmation. Les médicaments à la demande ne peuvent pas être saisis en mode facile. Pour tout le reste, ouvrez le cadenas : toute l'app s'affiche, et la page facile revient quand il se ferme.
 
-Le **widget** sur l'écran d'accueil existe en quatre styles : avec un anneau qui montre ce qui est déjà fait, en ligne avec toutes les tournées du jour, avec la journée de haut en bas, ou avec l'heure en grand sur votre couleur. Chacun montre la prochaine tournée du jour, son contenu, ce qui a été oublié et ce qui vient ensuite. Agrandissez-le pour en voir plus. La journée de haut en bas peut occuper toute la hauteur de l'écran : plus elle est haute, plus de tournées montrent leur contenu. Si tout n'y tient pas, vous pouvez la faire défiler, et elle commence à la prochaine tournée (à partir d'Android 12). Touchez-le pour ouvrir **Aujourd'hui**. Ajoutez-le avec **Ajouter à l'écran d'accueil** et le style de votre choix, ou en gardant le doigt sur l'écran d'accueil. S'il y a plusieurs personnes, il montre à qui est la tournée.
+Le **widget** sur l'écran d'accueil existe en quatre styles : avec un anneau qui montre ce qui est déjà fait, en ligne avec toutes les tournées du jour, avec la journée de haut en bas, ou avec l'heure en grand sur votre couleur. Chacun montre la prochaine tournée du jour, son contenu, ce qui a été oublié et ce qui vient ensuite. La ligne colorée va jusqu'à la tournée dont c'est le tour, dès que la précédente est complète. Agrandissez-le pour en voir plus. La journée de haut en bas peut occuper toute la hauteur de l'écran : plus elle est haute, plus de tournées montrent leur contenu. Si tout n'y tient pas, vous pouvez la faire défiler, et elle commence à la prochaine tournée (à partir d'Android 12). Touchez-le pour ouvrir **Aujourd'hui**. Ajoutez-le avec **Ajouter à l'écran d'accueil** et le style de votre choix, ou en gardant le doigt sur l'écran d'accueil. S'il y a plusieurs personnes, il montre à qui est la tournée.
 
 Sans **Montrer le contenu de la tournée**, le widget ne montre que l'heure, la tournée et ce qui reste. Activer le verrouillage désactive aussi cette option ; vous pouvez la réactiver.
 
@@ -215,7 +216,7 @@ Le rapport concerne une seule personne. Pour chaque type de mesure de la périod
 - combien de mesures sont basses, dans la cible, élevées ou hautes, et les limites auxquelles elles sont comparées
 - les graphiques ; la glycémie aussi par heure de la journée
 
-Vient ensuite ce que vous incluez du capteur de glycémie et de Garmin : pour chaque type, la moyenne, la valeur la plus basse et la plus haute, et le graphique ; pour le capteur, aussi celui par heure. Si vous l'incluez, ce que vous avez mangé suit, jour par jour. À la fin viennent les médicaments, s'ils sont cochés : lesquels, quand et combien, et combien des prises prévues ont été faites pendant cette période.
+Le **Capteur de glycémie**, s'il est coché, a deux pages à lui, avec ce que les médecins connaissent des rapports de LibreView. La première donne le temps dans chaque plage avec les objectifs habituels, la moyenne, le GMI, la variabilité, la part du temps où le capteur était actif, et la courbe par heure. La seconde donne le graphique jour par jour, les chiffres de la nuit au soir, et une petite courbe pour chacun des 14 derniers jours. Si vous avez réglé vos propres limites, les objectifs des plages n'y figurent pas. Vient ensuite ce que vous incluez de Garmin : pour chaque type, la moyenne, la valeur la plus basse et la plus haute, et le graphique. Si vous l'incluez, ce que vous avez mangé suit, jour par jour. À la fin viennent les médicaments, s'ils sont cochés : lesquels, quand et combien, et combien des prises prévues ont été faites pendant cette période.
 
 #### Toutes les données
 
@@ -231,7 +232,7 @@ Les valeurs sont dans les unités réglées dans l'app.
 
 Les fichiers ne sont pas chiffrés : toute personne qui en obtient un peut le lire. Ils ne peuvent pas non plus être restaurés ; pour cela, faites une sauvegarde.
 
-### Importer depuis Excel ou LibreView
+### Importer depuis Excel
 
 **Paramètres > Importer et supprimer** reprend ce que vous avez mesuré jusqu'ici d'un fichier Excel (.xlsx) ou CSV avec une ligne par date et heure.
 
@@ -245,13 +246,9 @@ Vous pouvez réimporter le même fichier à tout moment : ce qui est déjà dans
 
 Les unités sont reconnues à la grandeur des valeurs (mg/dL ou mmol/L, °C ou °F). Le poids est pris dans l'unité réglée dans l'app.
 
-#### Valeurs d'un capteur FreeStyle Libre
-
-Touchez **Ouvrir LibreView** pour aller sur [libreview.com](https://www.libreview.com) dans votre navigateur ; le crayon à côté change le nom et l'adresse, par exemple vers la page dont vous avez toujours besoin ou vers le site d'un autre capteur. Health-y ne peut toutefois lire que les fichiers de capteur de LibreView. Connectez-vous et téléchargez vos données de glucose en fichier CSV sur votre téléphone. Choisissez-le avec **Choisir un fichier** : Health-y le reconnaît tout seul, il n'y a donc pas de colonnes à vérifier. **Trouvé** montre combien de jours sont nouveaux. Le fichier contient toujours tout ; importez donc simplement le plus récent de temps en temps : seul ce qui est nouveau est ajouté, et les valeurs que l'app du capteur a corrigées entre-temps le sont aussi ici. Les valeurs d'une goutte de sang qu'il contient rejoignent vos mesures de glycémie habituelles. L'insuline, l'alimentation et les notes de LibreView ne sont pas reprises.
-
 ### Supprimer toutes les mesures
 
-Sur la même page, **Tout supprimer** enlève toutes les mesures d'une personne : tension, glycémie, température, poids et oxygène sanguin. Par sécurité, il faut taper **oui**. Seule une sauvegarde les ramène. Les poids venant de Garmin sont chargés à nouveau, tant que c'est activé. Les tournées et les médicaments restent ; les mesures prévues réapparaissent comme ouvertes. Les valeurs d'un capteur y ont leur propre bouton, **Supprimer les valeurs du capteur CGM**, et restent quand vous supprimez les mesures.
+Sur la même page, **Tout supprimer** enlève toutes les mesures d'une personne : tension, glycémie, température, poids et oxygène sanguin. Par sécurité, il faut taper **oui**. Seule une sauvegarde les ramène. Les poids venant de Garmin sont chargés à nouveau, tant que c'est activé. Les tournées et les médicaments restent ; les mesures prévues réapparaissent comme ouvertes. Les valeurs d'un capteur restent ; elles ont leur propre bouton sous **Paramètres > Capteur de glycémie**.
 
 ## Garmin
 
@@ -276,7 +273,7 @@ Cochez ce que vous voulez, chaque type séparément :
 | Sommeil | La durée, le temps de chaque phase, au lit de quand à quand, le score et le sommeil qu'il vous fallait |
 | Stress | La moyenne du jour, la valeur la plus haute, et le temps à chaque niveau |
 | Body Battery | La valeur la plus haute et la plus basse, chargé et utilisé, et l'évolution au fil de la journée |
-| Pouls au repos | Aussi le pouls le plus bas et le plus haut du jour, et l'évolution du pouls au fil de la journée |
+| Pouls au repos | Aussi le pouls le plus bas et le plus haut du jour, et l'évolution du pouls au fil de la journée. Ce que vous avez noté sous **Alimentation** y a une ligne et des couverts : touchez les couverts pour voir ce que vous avez mangé, et la moyenne du pouls dans l'heure avant et les 2 heures après |
 | Variabilité cardiaque (VFC) | La moyenne de la nuit, celle de 7 jours, et votre plage habituelle |
 | Oxygène dans le sang (SpO₂) | La moyenne et la valeur la plus basse |
 | Respiration | Respirations par minute, avec la valeur la plus basse et la plus haute |
@@ -299,6 +296,26 @@ Vous venez de vous peser ? Quand vous saisissez un poids, aussi depuis une tourn
 Les données plus anciennes suivent petit à petit en arrière-plan, des plus récentes aux plus anciennes, jusqu'à ce qu'il n'y en ait plus. Pour de nombreuses années, cela peut prendre quelques heures. Les courbes du pouls viennent en dernier et lentement, 8 jours toutes les 2 heures, car il faut demander chaque jour séparément à Garmin : une année prend environ 4 jours.
 
 Si Garmin demande une pause, Health-y attend un peu plus longtemps que demandé. Jusque-là, **Récupérer maintenant** est désactivé, et la page indique à partir de quand il fonctionne à nouveau.
+
+## Capteur de glycémie
+
+Les valeurs d'un FreeStyle Libre peuvent arriver toutes seules, par internet. Health-y se connecte pour cela à LibreLinkUp, où l'on partage les valeurs d'un Libre avec d'autres. Votre application Libre continue comme avant, avec ses alarmes.
+
+1. Dans l'application Libre, invitez un compte à LibreLinkUp, de préférence un deuxième à vous avec une autre adresse e-mail.
+2. Installez l'application LibreLinkUp, créez-y ce compte et acceptez l'invitation. Vous pouvez ensuite supprimer l'application ; si de nouvelles conditions doivent être acceptées un jour, il vous la faudra de nouveau.
+3. Dans **Paramètres > Capteur de glycémie**, saisissez l'adresse et le mot de passe de ce compte et touchez **Se connecter**. Si plusieurs personnes partagent leurs valeurs avec lui, choisissez sous **Valeurs de**.
+
+**Récupérer les nouvelles valeurs** fixe la fréquence en arrière-plan, toutes les 4 heures au début. LibreLinkUp n'a que les 12 dernières heures environ ; il n'y a donc pas de trou tant que votre téléphone est en ligne de temps en temps. L'ouverture des **Mesures** récupère aussi les dernières valeurs, et sur la page du capteur elles arrivent chaque minute tant que vous la regardez. La dernière valeur, avec son heure et une flèche qui montre si elle monte ou descend, se trouve en haut de cette page et sur la carte dans les mesures, là avec la moyenne de la journée jusqu'ici. Une valeur de plus de 15 minutes n'est pas montrée ainsi. Pour des jours plus anciens ou un trou, [importez le fichier de LibreView](#importer-depuis-libreview) : les deux se complètent.
+
+Cette valeur a une couleur : verte de 70 à 180 mg/dL (3,9 à 10,0 mmol/L), orange au-dessus, et rouge en dessous de 70 ou au-dessus de 250 mg/dL (13,9 mmol/L). Les graphiques du capteur ont les mêmes couleurs derrière la ligne, et le petit sur la carte la plage verte. Réglé sur une semaine, celui-ci montre chaque valeur ; pour des durées plus longues, la moyenne de chaque jour. Ce sont les limites d'Abbott, affichées en gris sous **Couleurs des valeurs**. Saisissez-y les vôtres si vous en voulez d'autres, même sans compte. La part du temps passée dans la plage est aussi comptée avec elles, même pour les jours passés.
+
+Le fabricant Abbott ne propose pas cet accès officiellement : il peut cesser de fonctionner un jour, et Abbott pourrait bloquer le compte. Pour les alarmes et les décisions, seule l'application Libre compte. Le mot de passe reste chiffré, sur ce téléphone et dans les sauvegardes chiffrées.
+
+### Importer depuis LibreView
+
+Pour des jours plus anciens ou un trou, reprenez le fichier de LibreView sur la même page, **Paramètres > Capteur de glycémie**. Cela fonctionne aussi sans compte LibreLinkUp. Touchez **Ouvrir LibreView** pour aller sur [libreview.com](https://www.libreview.com) dans votre navigateur ; le crayon à côté change le nom et l'adresse, par exemple vers la page dont vous avez toujours besoin ou vers le site d'un autre capteur. Health-y ne peut toutefois lire que les fichiers de capteur de LibreView. Connectez-vous et téléchargez vos données de glucose en fichier CSV sur votre téléphone. Choisissez-le avec **Choisir un fichier**. **Trouvé** montre combien de jours sont nouveaux. Le fichier contient toujours tout ; importez donc simplement le plus récent de temps en temps : seul ce qui est nouveau est ajouté, et les valeurs que l'app du capteur a corrigées entre-temps le sont aussi ici. Les valeurs d'une goutte de sang qu'il contient rejoignent vos mesures de glycémie habituelles. L'insuline, l'alimentation et les notes de LibreView ne sont pas reprises.
+
+**Supprimer les valeurs du capteur CGM**, en bas de la page, enlève toutes les valeurs du capteur. Vos propres mesures restent.
 
 ## Appareils de mesure
 
@@ -328,7 +345,7 @@ Ensuite, ouvrez la page de saisie d'une tension, d'une température ou de l'oxyg
 
 ## Sauvegarder et restaurer
 
-Chaque sauvegarde est un seul fichier avec toutes les personnes, toutes les mesures, tous les médicaments et tous les réglages. Ce qui a été chargé de Garmin s'y trouve aussi, tout comme vos destinations de sauvegarde. Les sauvegardes chiffrées contiennent aussi les mots de passe des destinations et votre clé Garmin.
+Chaque sauvegarde est un seul fichier avec toutes les personnes, toutes les mesures, tous les médicaments et tous les réglages. Ce qui a été chargé de Garmin s'y trouve aussi, tout comme vos destinations de sauvegarde. Les sauvegardes chiffrées contiennent aussi les mots de passe des destinations, votre clé Garmin et votre compte LibreLinkUp.
 
 ### Chiffrement
 
@@ -336,7 +353,7 @@ Les sauvegardes sont chiffrées dès le départ. Choisissez donc d'abord un mot 
 
 **Notez ce mot de passe en lieu sûr.** Sans lui, personne ne peut ouvrir vos sauvegardes, pas même vous. Si vous le changez, les anciennes sauvegardes gardent le mot de passe avec lequel elles ont été faites.
 
-Vous pouvez désactiver **Chiffrer les sauvegardes**. Toute personne qui obtient un fichier de sauvegarde peut alors lire vos données de santé. Les mots de passe et la clé Garmin ne figurent pas dans les sauvegardes non chiffrées.
+Vous pouvez désactiver **Chiffrer les sauvegardes**. Toute personne qui obtient un fichier de sauvegarde peut alors lire vos données de santé. Les mots de passe, la clé Garmin et le compte LibreLinkUp ne figurent pas dans les sauvegardes non chiffrées.
 
 ### Destinations
 
@@ -371,5 +388,5 @@ Si une sauvegarde automatique échoue encore après quelques essais, une notific
 
 ## Astuces
 
-- **Changer de téléphone :** installez Health-y, restaurez la dernière sauvegarde avec **Un fichier…** et votre mot de passe de sauvegarde, puis activez vos destinations. La clé Garmin est reprise aussi.
+- **Changer de téléphone :** installez Health-y, restaurez la dernière sauvegarde avec **Un fichier…** et votre mot de passe de sauvegarde, puis activez vos destinations. La clé Garmin et le compte LibreLinkUp sont repris aussi.
 - **Après un plantage :** au prochain démarrage, Health-y montre ce qui s'est passé. Touchez **Copier** et envoyez les détails. Rien n'est envoyé automatiquement.
