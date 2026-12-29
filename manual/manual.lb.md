@@ -70,7 +70,7 @@ Mat **Upassen** um Enn vun der Säit wiels de d'Kaarten aus: − hëlt eng ewech
 
 ## Grafiken
 
-Ënner **Miesswäerter** weist d'Kaart vun all Zort Miesswäert déi lescht Deeg am Klengen: am Ufank 7, beim Gewiicht ee Mount. Déi gro Linn mam Häerz, iwwer Bluttdrock a Sauerstoff am Blutt, ass de Puls. Tipp op eng Kaart fir déi grouss Grafik. Drënner stinn d'Duerchschnëtter an all d'Miesswäerter vun där Zäit.
+Ënner **Miesswäerter** weist d'Kaart vun all Zort Miesswäert déi lescht Deeg am Klengen: am Ufank 7, beim Gewiicht ee Mount. Déi gro Linn mam Häerz, iwwer Bluttdrock a Sauerstoff am Blutt, ass de Puls. Tipp op eng Kaart fir déi grouss Grafik. Drënner stinn d'Duerchschnëtter an all d'Miesswäerter vun där Zäit. Wéi vill Zäit se weist, a wéi eng, bleift uewen op der Säit stoen, wann's de scrolls.
 
 - **Zäit:** 1 Woch, 1, 3, 6 oder 9 Méint, 1 Joer, oder **Alles**. Mat de Feiler gees de an der Zäit zréck an erëm no vir. Eng kuerz Zäit weist all Miesswäert, eng méi laang weist Duerchschnëtter: ee Punkt pro Dag, pro Woch, oder pro 4 Wochen, wann et e puer Joer sinn.
 - **Mat de Fanger:** zéi zwee Fanger auserneen, fir manner Zäit méi genee ze gesinn, oder zesummen, fir méi ze gesinn. Wësch no lénks oder riets, fir duerch d'Deeg ze goen.
@@ -79,11 +79,11 @@ Mat **Upassen** um Enn vun der Säit wiels de d'Kaarten aus: − hëlt eng ewech
 - **Bluttzocker** huet zwou Grafiken, mat engem Knäppchen fir all eenzel. **Dag fir Dag** geet der Zäit no; bei Duerchschnëtter weist e Stréch vum niddregsten bis zum héchste Wäert. **No Auerzäit** leet all d'Deeg iwwerteneen, vun 0:00 bis 24:00, ee Punkt pro Miesswäert (oder pro Stonn, mam Duerchschnëtt, wann et ganz vill sinn). Sou gesäis de, zu wéi engen Zäiten deng Wäerter héich oder niddreg sinn. Ënner der Grafik weist **Lescht 14 Miesswäerter** den Duerchschnëtt vun dengen 14 neiste Wäerter, an dovun deen vun de Wäerter vu moies (virun 12:00) a vum Rescht vum Dag, egal wéi eng Zäit d'Grafik weist.
 - **Iessen** steet ënner der Bluttzocker-Grafik, wann se eng Woch oder manner weist, Dag fir Dag: als Punkten, an als Besteck, wann's de op 3 Deeg eran zooms. Tipp drop, fir ze gesinn, wat's de giess hues a wéi däi Bluttzocker sech geännert huet: de leschte Wäert virdrun, bis zu 3 Stonnen, an deen, deen am nootsten un 2 Stonnen duerno ass.
 - **Gewiicht** weist däin Zil, **Temperatur** d'Linn fir Féiwer (38 °C) an ënner der Grafik och den Duerchschnëtt vu moies (virun 12:00) a vum Rescht vum Dag. Bei all Gewiicht an all Temperatur steet den Ënnerscheed zum Wäert virdrun, z. B. ↓ 0.4, och ënner **Haut**.
-- **Bluttzockersensor** weist, wat e FreeStyle Libre notéiert huet, soubal et [importéiert](#aus-excel-oder-libreview-importéieren) ass: fir all Dag den Duerchschnëtt, mat engem Balken vum niddregsten bis zum héchste Wäert. Drënner steet d'Kurv vum Dag, deen's de ugetippt hues, mat engem Punkt all 5 Minutten; bei enger méi laanger Zäit wiels de mat **Dag** oder **Duerchschnëtt**, ob et een eenzelen Dag ass, fir d'éischt dee leschte vun der ugetippter Woch, oder den Duerchschnëtt vun deene Deeg. **Meng Miesswäerter als Punkten** weist op der Kurv, wat's de selwer notéiert hues, fir ze vergläichen. Wësch dës Kurv no riets fir den Dag virdrun, no lénks fir den Dag duerno. Tipp op den Datum, fir en Dag am Kalenner ze wielen. De grénge Sträif geet vu 70 bis 180 mg/dL (3.9 bis 10.0 mmol/L), dem übleche Beräich fir Sensoren, egal wéi en Zilberäich's du agestallt hues. D'Kachele weisen, wéi vill vun der Zäit dran, drënner an driwwer war. Dës Wäerter stinn net ënner **Haut**, net an der Lëscht vun denge Miesswäerter an zielen net bei hir Duerchschnëtter. Zwee Knäppercher wiesselen d'Grafik: **Dag fir Dag** ass déi hei beschriwwen. **No Auerzäit** leet all d'Deeg vum Zäitraum vun 0:00 bis 24:00 iwwerteneen; sou gesäis de, zu wéi enge Stonnen deng Wäerter héich oder niddreg sinn. Bis zu 14 Deeg huet all Dag seng eege dënn Linn; bei méi Deeg ëmfaasst en däischtere Sträif déi mëttelst Halschent vun de Wäerter an en hellen 8 vun 10. Déi staark Linn ass den Duerchschnëtt. Tipp op d'Grafik fir d'Wäerter zu där Auerzäit. Bei méi wéi 300 eegene Miesswäerter weisen d'Punkten den Duerchschnëtt vun all Stonn.
+- **Bluttzockersensor** weist, wat e FreeStyle Libre notéiert huet, soubal et [importéiert](#aus-libreview-importéieren) ass: fir all Dag den Duerchschnëtt, mat engem Balken vum niddregsten bis zum héchste Wäert. Drënner steet d'Kurv vum Dag, deen's de ugetippt hues, mat engem Punkt all 5 Minutten; bei enger méi laanger Zäit wiels de mat **Dag** oder **Duerchschnëtt**, ob et een eenzelen Dag ass, fir d'éischt dee leschte vun der ugetippter Woch, oder den Duerchschnëtt vun deene Deeg. **Meng Miesswäerter als Punkten** weist op der Kurv, wat's de selwer notéiert hues, fir ze vergläichen. Wat's de deen Dag ënner **Iessen** notéiert hues, huet zu senger Zäit eng Linn an e Besteck: tipp op d'Besteck, fir ze gesinn, wat's de giess hues a wéi de Wäert sech geännert huet. Iessen, dat manner wéi 45 Minutten auserneen läit, deelt sech ee Besteck, an een Tipp weist alles. Wësch dës Kurv no riets fir den Dag virdrun, no lénks fir den Dag duerno. Tipp op den Datum, fir en Dag am Kalenner ze wielen. De grénge Sträif geet vu 70 bis 180 mg/dL (3.9 bis 10.0 mmol/L), dem übleche Beräich fir Sensoren, soulaang s du keen eegenen astells. Driwwer gëtt d'Grafik orange, duerno rout, an drënner rout; dës [Grenzen](#bluttzockersensor) kanns du änneren. D'Kachele weisen, wéi vill vun der Zäit dran, drënner an driwwer war. Drënner stinn d'**Variabilitéit** (wéi staark d'Wäerter erop an erof ginn: d'Standardofwäichung a Prozent vum Duerchschnëtt; bis 36 % ass dat üblecht Zil) an de **GMI**, eng Schätzung vum HbA1c aus dem Duerchschnëtt. Dës Wäerter stinn net ënner **Haut**, net an der Lëscht vun denge Miesswäerter an zielen net bei hir Duerchschnëtter. Zwee Knäppercher wiesselen d'Grafik: **Dag fir Dag** ass déi hei beschriwwen. **No Auerzäit** leet all d'Deeg vum Zäitraum vun 0:00 bis 24:00 iwwerteneen; sou gesäis de, zu wéi enge Stonnen deng Wäerter héich oder niddreg sinn. Bis zu 14 Deeg huet all Dag seng eege dënn Linn; bei méi Deeg ëmfaasst en däischtere Sträif déi mëttelst Halschent vun de Wäerter an en hellen 8 vun 10. Déi staark Linn ass den Duerchschnëtt. Tipp op d'Grafik fir d'Wäerter zu där Auerzäit. Bei méi wéi 300 eegene Miesswäerter weisen d'Punkten den Duerchschnëtt vun all Stonn.
 - **Vu Garmin** gëtt et ee Wäert pro Dag. **Schlof** ass ee Balken pro Nuecht mat der Zäit an all Phas (déif, liicht, REM, wakreg); drënner weisen zwou Reie Kachelen d'Duerchschnëtter, d'Zäit am Bett, de Score an d'Zäit vun all Phas. D'Linn iwwer de Balken ass däin Zil fir all Nuecht; d'Zäit, wou's de wakreg waars, ganz uewen, zielt net dozou. **Stress** huet d'Faarwe vu senge Stufen, a Kachele fir d'Zäit an all eenzelner. Bei Body Battery a Pulse Ox geet e Stréch bis zum niddregste Wäert vum Dag. Schrëtt, Stäck a Gedronk weisen d'Zil, dat bei Garmin agestallt ass. Op de Säite vu **Body Battery** a **Roupuls** weist eng zweet Grafik, wéi d'Body Battery oder de Puls am Laf vum Dag war. Tipp op en Dag, op der Grafik driwwer oder an der Lëscht, fir seng Kurv ze gesinn; bei enger méi laanger Zäit wiels de mat **Dag** oder **Duerchschnëtt**, ob et een eenzelen Dag ass, fir d'éischt dee leschte vun der ugetippter Woch, oder den Duerchschnëtt vun deene Deeg. Tipp op d'Kurv fir de Wäert zu där Auerzäit. Wësch dës Kurv no riets fir den Dag virdrun, no lénks fir den Dag duerno. Tipp op den Datum, fir en Dag am Kalenner ze wielen.
 - **Dréi den Handy op d'Säit**, an d'Grafik fëllt den Ecran.
 
-Ënner **Astellungen > Grafiken** stells de d'Zäit fir all Zort Miesswäert an: eemol fir déi kleng Grafik op der Kaart, eemol fir déi grouss beim Opmaachen. Ännerungen op der Grafik selwer gëllen just, bis's de d'Säit verléisst.
+Ënner **Astellungen > Grafiken** stells de d'Zäit fir all Zort Miesswäert an: eemol fir déi kleng Grafik op der Kaart, eemol fir déi grouss beim Opmaachen. Ännerungen op der Grafik selwer gëllen just, bis's de d'Säit verléisst. D'Kaarte vum Bluttzockersensor, vum Puls a vu Body Battery kënnen och déi lescht **24 Stonnen** weisen, Wäert fir Wäert bis zum neisten.
 
 ## Medikamenter a Ronnen
 
@@ -183,9 +183,10 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 | Erënnerungen | Wéi se sech widderhuelen, wat se weisen, wéini en neien Dag ufänkt, d'Land, deem seng Feierdeeg als Weekend zielen, an en Test |
 | App-Spär & Widget | Wien d'App opmaache kann, wat een dran ännere kann, a wat de Startecran weist. Kuck hei drënner |
 | Garmin | Iwwerhëlt, wat deng Garmin-Auer an -Wo moossen. Kuck hei drënner |
+| Bluttzockersensor | Rifft d'Wäerter vun engem FreeStyle Libre vum selwe vu LibreLinkUp of oder iwwerhëlt se aus enger Datei; Grenze fir hir Faarwen. Kuck hei drënner |
 | Miessapparater | Iwwerhëlt d'Wäerter direkt vu Bluttdrockmiesser, Thermometeren a Pulsoximetere mat Bluetooth. Kuck hei drënner |
 | Exportéieren | De Rapport fir den Dokter (PDF), oder all Donnéeën als Datei fir aner Programmer. Kuck hei drënner |
-| Importéieren & löschen | Iwwerhëlt Miesswäerter aus enger Excel-Datei oder aus LibreView, oder löscht se all. Kuck hei drënner |
+| Importéieren & löschen | Iwwerhëlt Miesswäerter aus enger Excel-Datei, oder löscht se all. Kuck hei drënner |
 | Backupen | Kuck hei drënner |
 | Updates & Info | No Updaten kucken, Benoriichtegungen, Rondgang, dëst Handbuch, Iwwer |
 
@@ -197,7 +198,7 @@ Mat **Just Haut a Miesswäerter** ass Health-y am **gespaarte Modus**. Dee ass f
 
 Den **einfache Modus** geet méi wäit, fir een, dee sech mat Appen net auskennt. De gespaarte Modus ass mat dran, an et gëtt just eng Säit: wat elo ze maachen ass, a grousser Schrëft. Fir Medikamenter gëtt et **Alles geholl**, oder **Net alles geholl**, fir déi ofzehaken, déi geholl goufen; déi aner bleiwen op, oder du wiels **De Rescht iwwersprangen**. Ier eppes iwwersprong gëtt, freet d'Säit nach eng Kéier no. Wäerter tipps de mat groussen Tasten an, een nom aneren mat **Weider**; eng onméiglech Zuel, wéi 1132 mat enger Ziffer ze vill, gëtt net ugeholl. Eng Moolzecht bestätegs de mat **Giess**. Dat nächst kënnt vum selwen. Wat verpasst gouf, kënnt als éischt, a rout. Wann's de äntwers, datt et geholl, giess oder gemooss ass, wiels de tëscht **Grad elo** an der geplangter Zäit. **Zeréck** nieft der leschter Äntwert hëlt se 5 Minutte laang zeréck. Wann näischt ze maachen ass, seet d'Säit dat, mat der Auerzäit vun der nächster Ronn. **Schonn elo maachen** mécht se virun hirer Zäit op (**Zeréck** mécht se nees zou), an **Haut schonn gemaach** weist den Dag mat de gemoossene Wäerter. Bei Bluttdrock an Temperatur setzt **Nach eng Kéier** nach eng Miessung derbäi, an **Zeréck** hëlt se nees ewech. Den einfache Modus weist ëmmer d'Zuelen, déi um Miesser stoungen; den Duerchschnëtt vu méi Miessunge steet just op den normale Säiten. Fir tëschenduerch eppes ze moossen, tipp uewen op **+** a wiel, wat. Vertipt? Tipp ënner **Haut schonn gemaach** op d'Zeil. Mat **Änneren** tipps de e Wäert nei an, **Ewechhuelen** hëlt en zeréck. Wat zu enger Ronn gehéiert, ass dann erëm op, a wat bei **Och gemooss** steet, gëtt geläscht. Virdru freet d'Säit no. Medikamenter bei Bedarf kënnen am einfache Modus net agedroe ginn. Fir alles anescht maach d'Schlass op: dann ass déi ganz App do, an déi einfach Säit kënnt zeréck, wann et zougeet.
 
-De **Widget** um Startecran gëtt et a véier Zorten: mat engem Rank, dee weist, wéi vill vun haut gemaach ass, als Linn mat all de Ronne vum Dag, als Dag vun uewen no ënnen, oder mat enger grousser Auerzäit op denger Akzentfaarf. All eenzele weist déi nächst Ronn vun haut, wat dran ass, wat verpasst gouf a wat duerno kënnt. Maach en méi grouss, fir méi ze gesinn. Den Dag vun uewen no ënne ka sou héich gi wéi den Ecran: wat e méi héich ass, wat méi Ronne weisen, wat dran ass. Wann net alles drapasst, kanns de dra scrollen, an e fänkt bei der nächster Ronn un (vun Android 12 un). Tipp drop, fir **Haut** opzemaachen. Lee en mat **Op de Startecran leeën** an der Zort, déi s de wëlls, dohin, oder andeems de de Fanger um Startecran häls. Bei méi Persoune weist en, wiem seng Ronn et ass.
+De **Widget** um Startecran gëtt et a véier Zorten: mat engem Rank, dee weist, wéi vill vun haut gemaach ass, als Linn mat all de Ronne vum Dag, als Dag vun uewen no ënnen, oder mat enger grousser Auerzäit op denger Akzentfaarf. All eenzele weist déi nächst Ronn vun haut, wat dran ass, wat verpasst gouf a wat duerno kënnt. Déi faarweg Linn geet bis bei déi Ronn, déi un der Rei ass, soubal déi virdrun komplett ass. Maach en méi grouss, fir méi ze gesinn. Den Dag vun uewen no ënne ka sou héich gi wéi den Ecran: wat e méi héich ass, wat méi Ronne weisen, wat dran ass. Wann net alles drapasst, kanns de dra scrollen, an e fänkt bei der nächster Ronn un (vun Android 12 un). Tipp drop, fir **Haut** opzemaachen. Lee en mat **Op de Startecran leeën** an der Zort, déi s de wëlls, dohin, oder andeems de de Fanger um Startecran häls. Bei méi Persoune weist en, wiem seng Ronn et ass.
 
 Ouni **Weise, wat an der Ronn ass** weist de Widget just d'Auerzäit, d'Ronn a wéi vill nach op ass. Wann's de d'App-Spär uschalts, geet dat och aus; du kanns et nees uschalten.
 
@@ -215,7 +216,7 @@ De Rapport ass iwwer eng Persoun. Fir all Zort vu Miesswäerter aus deem Zäitra
 - wéi vill Miesswäerter niddreg, am Zilberäich, erhéicht oder héich sinn, a mat wéi enge Limitten se verglach ginn
 - d'Grafiken; de Bluttzocker och no Auerzäit
 
-Duerno kënnt, wat's de vum Bluttzockersensor a vu Garmin mat exportéiers: fir all Zort den Duerchschnëtt, den niddregsten an den héchste Wäert, an d'Grafik; beim Sensor och déi no Auerzäit. Wann's de et ukräizt, kënnt dono, wat's de giess hues, Dag fir Dag. Um Enn kommen d'Medikamenter, wann se ugekräizt sinn: wat, wéini a wéi vill, a wéi vill vun de geplangten Anhuelen an där Zäit geholl goufen.
+De **Bluttzockersensor** huet, wann en ugekräizt ass, zwou eege Säite mat deem, wat d'Dokteren aus de Rapporte vu LibreView kennen. Op der éischter stinn d'Zäit an all Beräich mat den üblechen Ziler, den Duerchschnëtt, de GMI, d'Variabilitéit, wéi vill vun der Zäit de Sensor aktiv war, an d'Kurv no Auerzäit. Op der zweeter stinn d'Grafik Dag fir Dag, d'Zuele vun der Nuecht bis den Owend, an eng kleng Kurv fir all vun de leschte 14 Deeg. Hues de eege Grenzen agestallt, da feelen d'Ziler vun de Beräicher. Duerno kënnt, wat's de vu Garmin mat exportéiers: fir all Zort den Duerchschnëtt, den niddregsten an den héchste Wäert, an d'Grafik. Wann's de et ukräizt, kënnt dono, wat's de giess hues, Dag fir Dag. Um Enn kommen d'Medikamenter, wann se ugekräizt sinn: wat, wéini a wéi vill, a wéi vill vun de geplangten Anhuelen an där Zäit geholl goufen.
 
 #### All Donnéeën
 
@@ -231,7 +232,7 @@ D'Wäerter sinn an den Eenheeten, déi an der App agestallt sinn.
 
 D'Dateie sinn net verschlësselt: jiddereen, deen eng kritt, kann se liesen. Zerécksetze kann een se och net; dofir gëtt et de Backup.
 
-### Aus Excel oder LibreView importéieren
+### Aus Excel importéieren
 
 **Astellungen > Importéieren & löschen** iwwerhëlt dat, wat's de bis elo gemooss hues, aus enger Excel-Datei (.xlsx) oder enger CSV-Datei mat enger Zeil pro Datum an Auerzäit.
 
@@ -245,13 +246,9 @@ Du kanns déi selwecht Datei zu all Moment nach eng Kéier importéieren: wat zu
 
 D'Eenheeten ginn un der Gréisst vun de Wäerter erkannt (mg/dL oder mmol/L, °C oder °F). D'Gewiicht zielt an der Eenheet, déi an der App agestallt ass.
 
-#### Wäerter vun engem Sensor FreeStyle Libre
-
-Tipp op **LibreView opmaachen**, fir am Browser op [libreview.com](https://www.libreview.com) ze kommen; de Stëft niewendrun ännert den Numm an d'Adress, zum Beispill op d'Säit, déi's de ëmmer brauchs, oder op d'Websäit vun engem anere Sensor. Health-y kann awer just d'Sensor-Dateie vu LibreView liesen. Mell dech un a lued deng Glukosedaten als CSV-Datei op däin Telefon erof. Wiel se mat **Datei wielen**: Health-y erkennt se vum selwen, et ginn also keng Kolonnen ze kontrolléieren. **Fonnt** weist, wéi vill Deeg nei sinn. An der Datei steet ëmmer alles; importéier also einfach heiansdo déi neist: just dat, wat nei ass, kënnt derbäi, a Wäerter, déi d'App vum Sensor an der Tëschenzäit verbessert huet, ginn och hei verbessert. Wäerter aus engem Drëps Blutt dran kommen bei deng gewéinlech Bluttzockerwäerter. Insulin, Iessen an Notizen aus LibreView ginn net iwwerholl.
-
 ### All Miesswäerter löschen
 
-Op der selwechter Säit hëlt **All löschen** all d'Miesswäerter vun enger Persoun ewech: Bluttdrock, Bluttzocker, Temperatur, Gewiicht a Sauerstoff am Blutt. Fir sécher ze goen, muss de **jo** antippen. Just e Backup bréngt se zréck. Gewiichter vu Garmin ginn nees gelueden, soulaang dat ugeschalt ass. Ronnen a Medikamenter bleiwen; geplangt Miessunge sinn erëm op. D'Wäerter vun engem Sensor hunn do hiren eegene Knäppchen, **Wäerter vum CGM Sensor löschen**, a bleiwen, wann's de d'Miesswäerter löschs.
+Op der selwechter Säit hëlt **All löschen** all d'Miesswäerter vun enger Persoun ewech: Bluttdrock, Bluttzocker, Temperatur, Gewiicht a Sauerstoff am Blutt. Fir sécher ze goen, muss de **jo** antippen. Just e Backup bréngt se zréck. Gewiichter vu Garmin ginn nees gelueden, soulaang dat ugeschalt ass. Ronnen a Medikamenter bleiwen; geplangt Miessunge sinn erëm op. D'Wäerter vun engem Sensor bleiwen; si hunn hiren eegene Knäppchen ënner **Astellungen > Bluttzockersensor**.
 
 ## Garmin
 
@@ -276,7 +273,7 @@ Kräiz un, wat's de wëlls, all Zort fir sech:
 | Schlof | Wéi laang's de geschlof hues, d'Zäit an all Phas, vu wéini bis wéini am Bett, de Score a wéi vill Schlof's de gebraucht hues |
 | Stress | Den Duerchschnëtt vum Dag, den héchste Wäert an d'Zäit an all Stuf |
 | Body Battery | Den héchsten an den niddregste Wäert, opgelueden a verbraucht, a wéi et am Laf vum Dag war |
-| Roupuls | Och den niddregsten an den héchste Puls vum Dag, a wéi de Puls am Laf vum Dag war |
+| Roupuls | Och den niddregsten an den héchste Puls vum Dag, a wéi de Puls am Laf vum Dag war. Wat's de ënner **Iessen** notéiert hues, huet do eng Linn an e Besteck: tipp op d'Besteck, fir ze gesinn, wat's de giess hues, an den Duerchschnëtt vum Puls an der Stonn virdrun an an den 2 Stonnen duerno |
 | Häerzfrequenzvariabilitéit (HRV) | Den Duerchschnëtt vun der Nuecht, dee vu 7 Deeg, an däin üblechen Beräich |
 | Sauerstoff am Blutt (Pulse Ox) | Den Duerchschnëtt an den niddregste Wäert |
 | Otmung | Wéi dacks's de an der Minutt oteems, mam niddregsten an dem héchste Wäert |
@@ -299,6 +296,26 @@ Grad op der Wo gestan? Wann's de e Gewiicht andréis, och aus enger Ronn, freet 
 Eeler Donnéeë kommen no an no am Hannergrond, vun den neisten bis zu den eelsten, bis näischt Eeleres méi do ass. Bei ville Joer kann dat e puer Stonnen daueren. D'Kurve vum Puls komme fir d'lescht a lues, 8 Deeg all 2 Stonnen, well Garmin no all Dag eenzel gefrot muss ginn: ee Joer dauert ongeféier 4 Deeg.
 
 Wann Garmin eng Paus freet, waart Health-y e bësse méi laang ewéi gefrot. Bis dohin ass **Elo ofruffen** ausgeschalt, an d'Säit seet, vu wéini un et nees geet.
+
+## Bluttzockersensor
+
+D'Wäerter vun engem FreeStyle Libre kënne vum selwe kommen, iwwer den Internet. Health-y mellt sech dofir bei LibreLinkUp un, wou ee seng Libre-Wäerter mat aneren deelt. Deng Libre-App geet weider wéi virdrun, mat hiren Alarmen.
+
+1. Lued an der Libre-App e Kont op LibreLinkUp an, am beschten en zweeten eegene mat enger anerer E-Mail-Adress.
+2. Installéier d'App LibreLinkUp, maach do dëse Kont un an huel d'Invitatioun un. Duerno kanns du d'App ewechhuelen; wann enges Daags nei Konditiounen unzehuele sinn, brauchs du se nees.
+3. Gëff ënner **Astellungen > Bluttzockersensor** d'Adress an d'Passwuert vun dësem Kont an an tipp op **Umellen**. Deele méi Leit hir Wäerter mat him, wiel ënner **Wiem seng Wäerter**.
+
+**Nei Wäerter ofruffen** leet fest, wéi dacks dat am Hannergrond geschitt, fir d'éischt all 4 Stonnen. LibreLinkUp huet just ongeféier déi lescht 12 Stonnen; sou gëtt et keng Lück, soulaang däin Handy heiansdo online ass. Och beim Opmaache vun de **Miesswäerter** kommen déi neist Wäerter, an op der Säit vum Sensor all Minutt, soulaang s du se ukucks. De leschte Wäert, mat der Auerzäit an engem Feil, dee weist, ob e klëmmt oder fält, steet do uewen an op der Kaart an de Miesswäerter, do zesumme mam Duerchschnëtt vum Dag bis elo. E Wäert, deen eeler wéi 15 Minutten ass, gëtt net esou gewisen. Fir eeler Deeg oder eng Lück [importéier d'Datei vu LibreView](#aus-libreview-importéieren): béides passt zesummen.
+
+Dëse Wäert huet eng Faarf: gréng vu 70 bis 180 mg/dL (3.9 bis 10.0 mmol/L), driwwer orange, a rout ënner 70 oder iwwer 250 mg/dL (13.9 mmol/L). D'Grafike vum Sensor hunn déi selwecht Faarwen hannert der Linn, an déi kleng op der Kaart de grénge Beräich. Steet déi op enger Woch, weist se all Wäert; bei méi laanger Zäit den Duerchschnëtt vun all Dag. Dat sinn dem Abbott seng Grenzen, si stinn a gro ënner **Faarwe vun de Wäerter**. Gëff do deng eegen an, wann's de anerer wëlls, och ouni Kont. Och wéi vill vun der Zäit am Beräich war, gëtt domat gezielt, souguer fir vergaangen Deeg.
+
+Den Hiersteller Abbott bitt dësen Zougang net offiziell un: en kann enges Daags net méi goen, an Abbott kéint de Kont spären. Fir Alarmen an Decisiounen zielt just d'Libre-App. D'Passwuert bleift verschlësselt, op dësem Handy an a verschlësselte Backupen.
+
+### Aus LibreView importéieren
+
+Fir eeler Deeg oder eng Lück iwwerhëls de op der selwechter Säit, **Astellungen > Bluttzockersensor**, d'Datei vu LibreView. Dat geet och ouni Kont bei LibreLinkUp. Tipp op **LibreView opmaachen**, fir am Browser op [libreview.com](https://www.libreview.com) ze kommen; de Stëft niewendrun ännert den Numm an d'Adress, zum Beispill op d'Säit, déi's de ëmmer brauchs, oder op d'Websäit vun engem anere Sensor. Health-y kann awer just d'Sensor-Dateie vu LibreView liesen. Mell dech un a lued deng Glukosedaten als CSV-Datei op däin Telefon erof. Wiel se mat **Datei wielen**. **Fonnt** weist, wéi vill Deeg nei sinn. An der Datei steet ëmmer alles; importéier also einfach heiansdo déi neist: just dat, wat nei ass, kënnt derbäi, a Wäerter, déi d'App vum Sensor an der Tëschenzäit verbessert huet, ginn och hei verbessert. Wäerter aus engem Drëps Blutt dran kommen bei deng gewéinlech Bluttzockerwäerter. Insulin, Iessen an Notizen aus LibreView ginn net iwwerholl.
+
+**Wäerter vum CGM Sensor löschen** ënnen op der Säit hëlt all d'Wäerter vum Sensor ewech. Deng eege Miesswäerter bleiwen.
 
 ## Miessapparater
 
@@ -328,7 +345,7 @@ Duerno méchs de d'Säit op, fir e Bluttdrock, eng Temperatur oder de Sauerstoff
 
 ## Backup an zerécksetzen
 
-All Backup ass eng Datei mat alle Persounen, Miesswäerter, Medikamenter an Astellungen. Wat vu Garmin geluede gouf, ass och dran, an deng Späicherplazen och. A verschlësselte Backupe sinn och d'Passwierder vun de Späicherplazen an däi Garmin-Schlëssel.
+All Backup ass eng Datei mat alle Persounen, Miesswäerter, Medikamenter an Astellungen. Wat vu Garmin geluede gouf, ass och dran, an deng Späicherplazen och. A verschlësselte Backupe sinn och d'Passwierder vun de Späicherplazen, däi Garmin-Schlëssel an däi LibreLinkUp-Kont.
 
 ### Verschlësselung
 
@@ -336,7 +353,7 @@ Backupe si vun Ufank un verschlësselt, also lee fir d'éischt e Passwuert fest:
 
 **Schreif d'Passwuert op eng sécher Plaz op.** Ouni dat kritt keen deng Backupen op, och du net. Wann's de et änners, behalen eeler Backupen d'Passwuert, mat deem se gemaach goufen.
 
-Du kanns **Backupe verschlësselen** ausschalten. Da kann jiddereen, deen eng Backup-Datei kritt, deng Gesondheetsdonnéeë liesen. Passwierder an de Garmin-Schlëssel sinn net an oppene Backupen.
+Du kanns **Backupe verschlësselen** ausschalten. Da kann jiddereen, deen eng Backup-Datei kritt, deng Gesondheetsdonnéeë liesen. Passwierder, de Garmin-Schlëssel an de LibreLinkUp-Kont sinn net an oppene Backupen.
 
 ### Späicherplazen
 
@@ -371,5 +388,5 @@ Wann en automatesche Backup och no e puer Versich net klappt, seet eng Benoriich
 
 ## Tipps
 
-- **Op en neit Handy wiesselen:** installéier Health-y, setz de leschte Backup mat **Enger Datei…** an dengem Backup-Passwuert zeréck, a schalt dann deng Späicherplazen un. De Garmin-Schlëssel kënnt och mat.
+- **Op en neit Handy wiesselen:** installéier Health-y, setz de leschte Backup mat **Enger Datei…** an dengem Backup-Passwuert zeréck, a schalt dann deng Späicherplazen un. De Garmin-Schlëssel an de LibreLinkUp-Kont kommen och mat.
 - **No engem Ofstuerz:** beim nächste Start weist Health-y, wat schif gaangen ass. Tipp op **Kopéieren** a schéck d'Detailer weider. Vu selwer gëtt näischt geschéckt.
