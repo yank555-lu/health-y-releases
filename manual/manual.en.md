@@ -70,7 +70,7 @@ What your Garmin watch and scale measure, such as sleep, stress or steps, gets c
 
 ## Graphs
 
-In **Readings**, the card of each kind of reading shows the last days in small: 7 at first, a month for weight. The grey line with the heart, above blood pressure and blood oxygen, is the pulse. Tap a card for the big graph. Under it are the averages and all readings of the time shown.
+In **Readings**, the card of each kind of reading shows the last days in small: 7 at first, a month for weight. The grey line with the heart, above blood pressure and blood oxygen, is the pulse. Tap a card for the big graph. Under it are the averages and all readings of the time shown. How much time it shows, and which, stays at the top of the page while you scroll.
 
 - **Time:** 1 week, 1, 3, 6 or 9 months, 1 year, or **All**. The arrows go back in time and forward again. A short time shows every reading; a longer one shows averages, one point per day, per week, or per 4 weeks when it covers several years.
 - **With your fingers:** pull two fingers apart to see less time in more detail, or together to see more. Swipe left or right to go through the dates.
@@ -79,11 +79,11 @@ In **Readings**, the card of each kind of reading shows the last days in small: 
 - **Blood sugar** has two graphs, with a button for each. **Day by day** follows the time; for averages, a bar shows the lowest to the highest value. **By time of day** puts all days over each other from 0:00 to 24:00, one point per reading (or per hour, with its average, when there are very many), so you see at which hours your values are high or low. Below the graph, **Last 14 readings** shows the average of your 14 newest values, and of the morning ones (before 12:00) and later ones among them, whatever time the graph shows.
 - **Food** is under the blood sugar graph when it shows a week or less, day by day: as dots, and as cutlery once you zoom in to 3 days. Tap one to see what you ate and how your blood sugar changed: the last value before, up to 3 hours, and the one closest to 2 hours after.
 - **Weight** shows your target, **temperature** the line for fever (38 °C), and below the graph also the average of the morning (before 12:00) and of the rest of the day. Each weight and temperature shows the difference to the one before, e.g. ↓ 0.4, also on **Today**.
-- **Blood sugar sensor** shows what a FreeStyle Libre noted, once it's [imported](#import-from-excel-or-libreview): for each day the average, with a bar from the lowest to the highest value. Below it is the curve of the day you tapped, with a point every 5 minutes; for a longer time you choose with **Day** or **Average** whether it's one day, at first the last of the week you tapped, or the average of these days. **My own readings as dots** puts what you noted yourself on the curve, to compare. Swipe this curve to the right for the day before, to the left for the day after. Tap the date to choose a day on the calendar. The green stripe goes from 70 to 180 mg/dL (3.9 to 10.0 mmol/L), the range that's usual for sensors, whatever your own target range is. The tiles show how much of the time was in it, below and above. These values aren't in **Today**, in the list of your readings or in their averages. Two buttons switch the graph: **Day by day** is the one described here. **By time of day** puts all days of the period over each other from 0:00 to 24:00, so you see at which hours your values are high or low. Up to 14 days, each day has a thin line of its own; of more days, a dark stripe holds the middle half of the values and a light one 8 out of 10. The strong line is the average. Tap the graph for the values at that time. Of more than 300 own readings, the dots show the average of each hour.
+- **Blood sugar sensor** shows what a FreeStyle Libre noted, once it's [imported](#import-from-libreview): for each day the average, with a bar from the lowest to the highest value. Below it is the curve of the day you tapped, with a point every 5 minutes; for a longer time you choose with **Day** or **Average** whether it's one day, at first the last of the week you tapped, or the average of these days. **My own readings as dots** puts what you noted yourself on the curve, to compare. What you noted under **Food** that day has a line and cutlery at its time: tap the cutlery to see what you ate and how the value changed. Meals less than 45 minutes apart share one cutlery, and a tap shows them all. Swipe this curve to the right for the day before, to the left for the day after. Tap the date to choose a day on the calendar. The green stripe goes from 70 to 180 mg/dL (3.9 to 10.0 mmol/L), the range that's usual for sensors, unless you set your own. Above it the graph turns orange, then red, and red below it; you can change these [limits](#blood-sugar-sensor). The tiles show how much of the time was in it, below and above. Under them are the **variability** (how much the values go up and down: the standard deviation in percent of the average; up to 36 % is the usual target) and the **GMI**, an estimate of the HbA1c from the average. These values aren't in **Today**, in the list of your readings or in their averages. Two buttons switch the graph: **Day by day** is the one described here. **By time of day** puts all days of the period over each other from 0:00 to 24:00, so you see at which hours your values are high or low. Up to 14 days, each day has a thin line of its own; of more days, a dark stripe holds the middle half of the values and a light one 8 out of 10. The strong line is the average. Tap the graph for the values at that time. Of more than 300 own readings, the dots show the average of each hour.
 - **From Garmin** there is one value per day. **Sleep** is a bar per night with the time in each stage (deep, light, REM, awake); below it, two rows of tiles show the averages, the time in bed, the score and the time of each stage. The line across the bars is your target for each night; the time awake, on top, doesn't count for it. **Stress** has the colors of its levels, and tiles for the time in each. For Body Battery and Pulse Ox, a line goes down to the lowest value of the day. Steps, floors and drinking show the target set at Garmin. On the pages of the **Body Battery** and the **Resting pulse**, a second graph shows how the Body Battery or the pulse went over the day. Tap a day, on the graph above or in the list, to see its curve; for a longer time you choose with **Day** or **Average** whether it's one day, at first the last of the week you tapped, or the average of these days. Tap the curve to see the value at that time. Swipe this curve to the right for the day before, to the left for the day after. Tap the date to choose a day on the calendar.
 - **Turn the phone sideways** and the graph fills the screen.
 
-In **Settings > Graphs** you set the time for every kind of reading: once for the small graph on the card, once for the large one when you open it. Changes on the graph itself last only until you leave the page.
+In **Settings > Graphs** you set the time for every kind of reading: once for the small graph on the card, once for the large one when you open it. Changes on the graph itself last only until you leave the page. The cards of the blood sugar sensor, the pulse and Body Battery can also show the last **24 hours**, value by value up to the newest one.
 
 ## Medication and rounds
 
@@ -183,9 +183,10 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 | Reminders | How reminders repeat, what they show, when a new day starts, the country whose public holidays count as weekend, and a test |
 | App lock & widget | Who can open the app, what can be changed in it, and what the home screen shows. See below |
 | Garmin | Takes over what your Garmin watch and scale measure. See below |
+| Blood sugar sensor | Gets the values of a FreeStyle Libre from LibreLinkUp by itself or takes them from a file; limits for their colors. See below |
 | Measuring devices | Takes the values straight from blood pressure monitors, thermometers and oximeters with Bluetooth. See below |
 | Export | The doctor's report (PDF), or all data as a file for other programs. See below |
-| Import & delete | Takes over readings from an Excel file or from LibreView, or deletes them all. See below |
+| Import & delete | Takes over readings from an Excel file, or deletes them all. See below |
 | Backups | See below |
 | Updates & about | Update check, notifications, tour, this manual, About |
 
@@ -197,7 +198,7 @@ With **Only Today and Readings**, Health-y is in the **locked mode**. It's for a
 
 The **easy mode** goes further, for someone who isn't at home with apps. It includes the locked mode and shows a single page: what's to do now, in large letters. For medicines there's **All taken**, or **Not all taken** to tick off which ones were; the others stay open, or you choose **Skip the rest**. Before anything is skipped, the page asks once more. Values are typed with large keys, one after the other with **Next**; an impossible number, such as 1132 with a digit too many, is refused. A meal takes one tap on **Eaten**. The next thing follows by itself. What was missed comes first, in red. If you answer that it was taken, eaten or measured, choose between **Just now** and the planned time. **Undo** takes the last answer back for 5 minutes. When there's nothing to do, the page says so, with the time of the next round. **Do it now already** opens that one before its time (**Back** closes it again), and **Already done today** shows the day, with the values you measured. For a blood pressure or a temperature, **Measure again** adds another one, and **Back** drops it again. The easy mode always shows the numbers that were on the device; the average of several is only in the normal pages. To measure something in between, tap **+** at the top and choose what. Made a mistake? In **Already done today**, tap the line. A value can be typed again with **Change**; **Remove** takes it back. What belongs to a round is then open again, and what's listed under **Also measured** is deleted. The page asks first. Medicines on demand can't be entered in the easy mode. For anything else, open the padlock: the whole app shows, and the easy page comes back when it locks.
 
-The **widget** on the home screen comes in four looks: with a ring that shows how much of today is done, as a timeline with all rounds of the day, as the day from top to bottom, or with a large time on your accent color. Each shows the next round of today, what's in it, what was missed and what comes after. The day from top to bottom can be as high as the screen: the higher it is, the more rounds show what's in them. Where it's too low for everything, you can scroll it, and it starts at the next round (Android 12 and newer). Make it larger to see more. Tap it to open **Today**. Add it with **Add to the home screen** and the look you like, or by holding your finger on the home screen. With several people, it shows whose round it is.
+The **widget** on the home screen comes in four looks: with a ring that shows how much of today is done, as a timeline with all rounds of the day, as the day from top to bottom, or with a large time on your accent color. Each shows the next round of today, what's in it, what was missed and what comes after. The colored line goes as far as the round whose turn it is, once the one before is complete. The day from top to bottom can be as high as the screen: the higher it is, the more rounds show what's in them. Where it's too low for everything, you can scroll it, and it starts at the next round (Android 12 and newer). Make it larger to see more. Tap it to open **Today**. Add it with **Add to the home screen** and the look you like, or by holding your finger on the home screen. With several people, it shows whose round it is.
 
 With **Say what's in the round** off, the widget shows only the time, the round and how much is open. Turning on the app lock turns this off too; you can turn it back on.
 
@@ -215,7 +216,7 @@ The report is about one person. For each kind of reading measured in the period 
 - how many readings are low, in range, elevated or high, and the limits they're compared with
 - the graphs; blood sugar also by time of day
 
-What you include from the blood sugar sensor and from Garmin comes next: for each kind the average, the lowest and highest value, and the graph; for the sensor also the one by time of day. If you include it, what you ate follows, day by day. At the end comes the medication, as far as you ticked it: what's taken, when and how much, and how many of the planned doses were taken in that time.
+The **Blood sugar sensor**, if it's ticked, has two pages of its own, with what doctors know from the reports of LibreView. The first has the time in each range with the usual targets, the average, the GMI, the variability, for how much of the time the sensor was active, and the curve by time of day. The second has the graph day by day, the numbers from night to evening, and a small curve for each of the last 14 days. The targets are left out if you set your own limits. What you include from Garmin comes next: for each kind the average, the lowest and highest value, and the graph. If you include it, what you ate follows, day by day. At the end comes the medication, as far as you ticked it: what's taken, when and how much, and how many of the planned doses were taken in that time.
 
 #### All data
 
@@ -231,7 +232,7 @@ Values are in the units set in the app.
 
 The files aren't encrypted: anyone who gets one can read it. They also can't be restored; for that, make a backup.
 
-### Import from Excel or LibreView
+### Import from Excel
 
 **Settings > Import & delete** takes over what you've measured so far from an Excel file (.xlsx) or a CSV file with one row per date and time.
 
@@ -245,13 +246,9 @@ You can import the same file again at any time: what's already in the app at the
 
 Units are recognized by the size of the values (mg/dL or mmol/L, °C or °F). The weight is taken in the unit set in the app.
 
-#### Values of a FreeStyle Libre sensor
-
-Tap **Open LibreView** to get to [libreview.com](https://www.libreview.com) in your browser; the pen beside it changes its name and address, for example to the page you always need, or to the website of another sensor. Health-y can only read the sensor files of LibreView, though. Sign in, download your glucose data as a CSV file to your phone. Pick it with **Choose a file**: Health-y recognizes it by itself, so there are no columns to check. **Found** shows how many days are new. The file always holds everything, so just import the newest one from time to time: only what's new is added, and values that the sensor's app has corrected since are corrected here too. Values from a drop of blood in it are added to your usual blood sugar readings. Insulin, food and notes from LibreView aren't taken over.
-
 ### Delete all readings
 
-On the same page, **Delete all** removes every reading of one person: blood pressure, blood sugar, temperature, weight and blood oxygen. To be sure, you have to type **yes**. Only a backup brings them back. Weights from Garmin are loaded again, as long as that's switched on. Rounds and medicines stay; planned measurements show as open again. The values of a sensor have a button of their own there, **Delete the CGM sensor's values**, and stay when you delete the readings.
+On the same page, **Delete all** removes every reading of one person: blood pressure, blood sugar, temperature, weight and blood oxygen. To be sure, you have to type **yes**. Only a backup brings them back. Weights from Garmin are loaded again, as long as that's switched on. Rounds and medicines stay; planned measurements show as open again. The values of a sensor stay; they have a button of their own under **Settings > Blood sugar sensor**.
 
 ## Garmin
 
@@ -276,7 +273,7 @@ Tick what you want, each kind on its own:
 | Sleep | How long you slept, the time in each stage, in bed from when to when, the score, and how much sleep you needed |
 | Stress | The average of the day, the highest value, and the time in each level |
 | Body Battery | The highest and lowest value, charged and used, and how it went over the day |
-| Resting pulse | Also the lowest and highest pulse of the day, and how the pulse went over the day |
+| Resting pulse | Also the lowest and highest pulse of the day, and how the pulse went over the day. What you noted under **Food** has a line and cutlery there: tap the cutlery to see what you ate, and the average pulse of the hour before and of the 2 hours after |
 | Heart rate variability (HRV) | The average of the night, of 7 days, and your usual range |
 | Oxygen in the blood (Pulse Ox) | The average and the lowest value |
 | Breathing | Breaths per minute, with the lowest and highest value |
@@ -299,6 +296,26 @@ Just stepped on the scale? When you enter a weight, also from a round, **Get fro
 Older data follows bit by bit in the background, from the newest to the oldest, until there is nothing older. That can take a few hours for many years. The curves of the pulse come last and slowly, 8 days every 2 hours, as Garmin has to be asked for each day on its own: a year takes about 4 days.
 
 If Garmin asks for a pause, Health-y waits a little longer than asked. Until then **Get now** is off, and the page says from when it works again.
+
+## Blood sugar sensor
+
+The values of a FreeStyle Libre can come by themselves, over the internet. Health-y signs in to LibreLinkUp for that, where a Libre user shares the values with others. Your Libre app keeps working as before, with its alarms.
+
+1. In the Libre app, invite an account to LibreLinkUp, best a second one of your own with another e-mail address.
+2. Install the LibreLinkUp app, create that account there and accept the invitation. The app can be removed afterwards, but if new terms have to be accepted one day, you'll need it again.
+3. In **Settings > Blood sugar sensor**, enter the address and the password of that account and tap **Sign in**. If several people share their values with it, choose under **Whose values**.
+
+**Get new values** sets how often that happens in the background, every 4 hours at first. LibreLinkUp only has about the last 12 hours, so that leaves no gap as long as your phone is online now and then. Opening **Readings** gets the newest values too, and on the page of the sensor they come every minute while you look. The latest value, with its time and an arrow that shows whether it's rising or falling, is at the top there and on the card in Readings, there together with the average of the day so far. A value older than 15 minutes isn't shown that way. For older days or a gap, [import the file from LibreView](#import-from-libreview): both go together.
+
+This value has a color: green from 70 to 180 mg/dL (3.9 to 10.0 mmol/L), orange above that, and red below 70 or above 250 mg/dL (13.9 mmol/L). The graphs of the sensor have the same colors behind the line, and the small one on the card the green range. If that one is set to a week, it shows every value; for longer times, the average of each day. These are Abbott's limits, shown in grey under **Colors of the values**. Type your own there if you want others, also without an account. How much of the time was in the range is counted with them too, also for past days.
+
+Abbott, the maker, doesn't offer this access officially: it can stop working one day, and Abbott could block the account. For alarms and decisions, only the Libre app counts. The password is kept encrypted, on this phone and in encrypted backups.
+
+### Import from LibreView
+
+For older days or a gap, take over the file from LibreView on the same page, **Settings > Blood sugar sensor**. This also works without an account at LibreLinkUp. Tap **Open LibreView** to get to [libreview.com](https://www.libreview.com) in your browser; the pen beside it changes its name and address, for example to the page you always need, or to the website of another sensor. Health-y can only read the sensor files of LibreView, though. Sign in, download your glucose data as a CSV file to your phone. Pick it with **Choose a file**. **Found** shows how many days are new. The file always holds everything, so just import the newest one from time to time: only what's new is added, and values that the sensor's app has corrected since are corrected here too. Values from a drop of blood in it are added to your usual blood sugar readings. Insulin, food and notes from LibreView aren't taken over.
+
+**Delete the CGM sensor's values** at the bottom of the page removes all values of the sensor. Your own readings stay.
 
 ## Measuring devices
 
@@ -328,7 +345,7 @@ From then on, open the page to enter a blood pressure, a temperature or your blo
 
 ## Backups and restore
 
-Each backup is one file with all people, readings, medication and settings. What was loaded from Garmin is in it too, and so are your backup destinations. Encrypted backups also hold the passwords of the destinations and your Garmin key.
+Each backup is one file with all people, readings, medication and settings. What was loaded from Garmin is in it too, and so are your backup destinations. Encrypted backups also hold the passwords of the destinations, your Garmin key and your LibreLinkUp account.
 
 ### Encryption
 
@@ -336,7 +353,7 @@ Backups are encrypted from the start, so choose a password first: **Settings > B
 
 **Write the password down somewhere safe.** Without it, nobody can open your backups, not even you. If you change it, older backups keep the password they were made with.
 
-You can switch off **Encrypt backups**. Then anyone who gets a backup file can read your health data. Passwords and the Garmin key are left out of open backups.
+You can switch off **Encrypt backups**. Then anyone who gets a backup file can read your health data. Passwords, the Garmin key and the LibreLinkUp account are left out of open backups.
 
 ### Destinations
 
@@ -371,5 +388,5 @@ If an automatic backup still fails after a few tries, a notification says where 
 
 ## Tips
 
-- **Moving to a new phone:** install Health-y, restore the latest backup with **A file…** and your backup password, then switch your destinations on. The Garmin key comes along too.
+- **Moving to a new phone:** install Health-y, restore the latest backup with **A file…** and your backup password, then switch your destinations on. The Garmin key and the LibreLinkUp account come along too.
 - **After a crash:** the next time Health-y starts, it shows what went wrong. Tap **Copy** and send the details along. Nothing is sent by itself.
