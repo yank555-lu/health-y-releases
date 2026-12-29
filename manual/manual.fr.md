@@ -79,6 +79,7 @@ Dans **Mesures**, la carte de chaque type de mesure montre les derniers jours en
 - **La glycémie** a deux graphiques, avec un bouton pour chacun. **Jour par jour** suit le temps ; pour les moyennes, un trait va de la valeur la plus basse à la plus haute. **Par heure** superpose tous les jours de 0:00 à 24:00, un point par mesure (ou par heure, avec la moyenne, quand il y en a beaucoup) : vous voyez à quelles heures vos valeurs sont hautes ou basses. Sous le graphique, **14 dernières mesures** montre la moyenne de vos 14 valeurs les plus récentes, et celles du matin (avant 12:00) et du reste de la journée parmi elles, quelle que soit la période affichée.
 - **Les repas** figurent sous le graphique de la glycémie quand il montre une semaine ou moins, jour par jour : sous forme de points, et de couverts dès que vous zoomez sur 3 jours. Touchez-en un pour voir ce que vous avez mangé et comment votre glycémie a changé : la dernière valeur avant, jusqu'à 3 heures, et la plus proche de 2 heures après.
 - **Le poids** montre votre objectif, **la température** la ligne de la fièvre (38 °C) et, sous le graphique, aussi la moyenne du matin (avant 12:00) et du reste de la journée. Chaque poids et chaque température indique la différence avec la mesure précédente, p. ex. ↓ 0,4, aussi sous **Aujourd'hui**.
+- **Capteur de glycémie** montre ce qu'un FreeStyle Libre a noté, une fois [importé](#importer-depuis-excel-ou-libreview) : pour chaque jour la moyenne, avec une barre de la valeur la plus basse à la plus haute. En dessous se trouve la courbe du jour que vous avez touché, avec un point toutes les 5 minutes ; pour une période plus longue, c'est la moyenne de ces jours. **Mes propres mesures en points** place sur la courbe ce que vous avez noté vous-même, pour comparer. La bande verte va de 70 à 180 mg/dL (3,9 à 10,0 mmol/L), la plage habituelle pour les capteurs, quelle que soit votre propre plage cible. Les cases montrent la part du temps passée dedans, en dessous et au-dessus. Ces valeurs ne figurent ni dans **Aujourd'hui**, ni dans la liste de vos mesures, ni dans leurs moyennes. Deux boutons changent de graphique : **Jour par jour** est celui décrit ici. **Par heure** superpose tous les jours de la période de 0:00 à 24:00 ; vous voyez ainsi à quelles heures vos valeurs sont hautes ou basses. Jusqu'à 14 jours, chaque jour a sa propre ligne fine ; au-delà, une bande foncée contient la moitié centrale des valeurs et une bande claire 8 valeurs sur 10. La ligne forte est la moyenne. Touchez le graphique pour voir les valeurs à cette heure. Au-delà de 300 mesures personnelles, les points montrent la moyenne de chaque heure.
 - **Garmin** donne une valeur par jour. **Le sommeil** est une barre par nuit avec le temps de chaque phase (profond, léger, REM, éveillé) ; en dessous, deux rangées de cases montrent les moyennes, les heures au lit, le score et le temps de chaque phase. La ligne sur les barres est votre objectif de chaque nuit ; le temps éveillé, tout en haut, ne compte pas. **Le stress** a les couleurs de ses niveaux, et des cases pour le temps passé dans chacun. Pour la Body Battery et l'oxymétrie, un trait descend jusqu'à la valeur la plus basse du jour. Les pas, les étages et l'hydratation montrent l'objectif fixé chez Garmin. Sur les pages de la **Body Battery** et du **Pouls au repos**, un deuxième graphique montre l'évolution de la Body Battery ou du pouls au fil de la journée. Touchez un jour, sur le graphique au-dessus ou dans la liste, pour voir sa courbe ; pour une période plus longue, c'est la moyenne de ces jours. Touchez la courbe pour voir la valeur à cette heure.
 - **Tournez le téléphone sur le côté** et le graphique remplit l'écran.
 
@@ -184,7 +185,7 @@ Dans **Paramètres > Personnes**, touchez une personne et saisissez les limites 
 | Garmin | Reprend ce que mesurent votre montre et votre balance Garmin. Voir plus bas |
 | Appareils de mesure | Reprend les valeurs directement de tensiomètres, de thermomètres et d'oxymètres Bluetooth. Voir plus bas |
 | Exporter | Le rapport pour le médecin (PDF), ou toutes les données dans un fichier pour d'autres programmes. Voir plus bas |
-| Importer et supprimer | Reprend des mesures d'un fichier Excel, ou les supprime toutes. Voir plus bas |
+| Importer et supprimer | Reprend des mesures d'un fichier Excel ou de LibreView, ou les supprime toutes. Voir plus bas |
 | Sauvegardes | Voir plus bas |
 | Mises à jour et infos | Recherche de mises à jour, notifications, visite guidée, ce mode d'emploi, À propos |
 
@@ -204,7 +205,7 @@ Sans **Montrer le contenu de la tournée**, le widget ne montre que l'heure, la 
 
 **Paramètres > Exporter** crée un fichier à enregistrer ou à partager. Choisissez d'abord le **Format** : le rapport pour le médecin en PDF, ou les données pour d'autres programmes. Choisissez ensuite la personne, la **Période** et la **Langue**, puis touchez **Enregistrer**, qui demande où mettre le fichier, ou **Partager**, qui le donne à une autre app, par exemple le courrier.
 
-La langue peut être celle de la personne qui reçoit le fichier, comme votre médecin : elle ne change pas celle de l'app. Ce que vous avez écrit vous-même, comme les noms des médicaments, reste tel quel. Vos notes ne figurent dans le fichier que si vous cochez **Inclure mes notes**, et l'alimentation que si vous cochez **Inclure l'alimentation**. Chaque type de mesure a sa propre case, toutes cochées au départ. Pour les médicaments, il y en a deux : **Dans les tournées**, et **Au besoin** pour ce que vous avez pris sans tournée. Ce qui vient de Garmin a aussi une case pour chaque type, comme **Sommeil** ou **Stress**. Seul ce dont il y a des données figure dans la liste. Pour le pouls et la Body Battery, les fichiers pour d'autres programmes contiennent aussi la moyenne de chaque heure. L'app retient ces choix.
+La langue peut être celle de la personne qui reçoit le fichier, comme votre médecin : elle ne change pas celle de l'app. Ce que vous avez écrit vous-même, comme les noms des médicaments, reste tel quel. Vos notes ne figurent dans le fichier que si vous cochez **Inclure mes notes**, et l'alimentation que si vous cochez **Inclure l'alimentation**. Chaque type de mesure a sa propre case, toutes cochées au départ, et le **Capteur de glycémie** aussi. Pour les médicaments, il y en a deux : **Dans les tournées**, et **Au besoin** pour ce que vous avez pris sans tournée. Ce qui vient de Garmin a aussi une case pour chaque type, comme **Sommeil** ou **Stress**. Seul ce dont il y a des données figure dans la liste. Pour le pouls, la Body Battery et le capteur, les fichiers pour d'autres programmes contiennent aussi la moyenne de chaque heure. L'app retient ces choix.
 
 #### Rapport pour le médecin (PDF)
 
@@ -214,7 +215,7 @@ Le rapport concerne une seule personne. Pour chaque type de mesure de la périod
 - combien de mesures sont basses, dans la cible, élevées ou hautes, et les limites auxquelles elles sont comparées
 - les graphiques ; la glycémie aussi par heure de la journée
 
-Vient ensuite ce que vous incluez de Garmin : pour chaque type, la moyenne, la valeur la plus basse et la plus haute, et le graphique. Si vous l'incluez, ce que vous avez mangé suit, jour par jour. À la fin viennent les médicaments, s'ils sont cochés : lesquels, quand et combien, et combien des prises prévues ont été faites pendant cette période.
+Vient ensuite ce que vous incluez du capteur de glycémie et de Garmin : pour chaque type, la moyenne, la valeur la plus basse et la plus haute, et le graphique ; pour le capteur, aussi celui par heure. Si vous l'incluez, ce que vous avez mangé suit, jour par jour. À la fin viennent les médicaments, s'ils sont cochés : lesquels, quand et combien, et combien des prises prévues ont été faites pendant cette période.
 
 #### Toutes les données
 
@@ -230,9 +231,9 @@ Les valeurs sont dans les unités réglées dans l'app.
 
 Les fichiers ne sont pas chiffrés : toute personne qui en obtient un peut le lire. Ils ne peuvent pas non plus être restaurés ; pour cela, faites une sauvegarde.
 
-### Importer depuis Excel
+### Importer depuis Excel ou LibreView
 
-**Paramètres > Importer et supprimer** reprend ce que vous avez mesuré jusqu'ici d'un fichier Excel (.xlsx) avec une ligne par date et heure.
+**Paramètres > Importer et supprimer** reprend ce que vous avez mesuré jusqu'ici d'un fichier Excel (.xlsx) ou CSV avec une ligne par date et heure.
 
 1. Touchez **Choisir un fichier**. S'il y a plusieurs personnes, choisissez d'abord à qui sont les valeurs.
 2. Vérifiez les **Colonnes**. Elles sont reconnues à leurs titres ; corrigez ce qui ne va pas. Les colonnes calculées, comme les moyennes, ne sont pas nécessaires. Une **Note** est reprise pour chaque mesure de sa ligne.
@@ -244,9 +245,13 @@ Vous pouvez réimporter le même fichier à tout moment : ce qui est déjà dans
 
 Les unités sont reconnues à la grandeur des valeurs (mg/dL ou mmol/L, °C ou °F). Le poids est pris dans l'unité réglée dans l'app.
 
+#### Valeurs d'un capteur FreeStyle Libre
+
+Touchez **Ouvrir LibreView** pour aller sur [libreview.com](https://www.libreview.com) dans votre navigateur ; le crayon à côté change le nom et l'adresse, par exemple vers la page dont vous avez toujours besoin ou vers le site d'un autre capteur. Health-y ne peut toutefois lire que les fichiers de capteur de LibreView. Connectez-vous et téléchargez vos données de glucose en fichier CSV sur votre téléphone. Choisissez-le avec **Choisir un fichier** : Health-y le reconnaît tout seul, il n'y a donc pas de colonnes à vérifier. **Trouvé** montre combien de jours sont nouveaux. Le fichier contient toujours tout ; importez donc simplement le plus récent de temps en temps : seul ce qui est nouveau est ajouté. Les valeurs d'une goutte de sang qu'il contient rejoignent vos mesures de glycémie habituelles. L'insuline, l'alimentation et les notes de LibreView ne sont pas reprises.
+
 ### Supprimer toutes les mesures
 
-Sur la même page, **Tout supprimer** enlève toutes les mesures d'une personne : tension, glycémie, température, poids et oxygène sanguin. Par sécurité, il faut taper **oui**. Seule une sauvegarde les ramène. Les poids venant de Garmin sont chargés à nouveau, tant que c'est activé. Les tournées et les médicaments restent ; les mesures prévues réapparaissent comme ouvertes.
+Sur la même page, **Tout supprimer** enlève toutes les mesures d'une personne : tension, glycémie, température, poids et oxygène sanguin. Par sécurité, il faut taper **oui**. Seule une sauvegarde les ramène. Les poids venant de Garmin sont chargés à nouveau, tant que c'est activé. Les tournées et les médicaments restent ; les mesures prévues réapparaissent comme ouvertes. Les valeurs d'un capteur y ont leur propre bouton, **Supprimer les valeurs du capteur CGM**, et restent quand vous supprimez les mesures.
 
 ## Garmin
 
