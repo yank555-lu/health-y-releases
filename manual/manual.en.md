@@ -79,6 +79,7 @@ In **Readings**, the card of each kind of reading shows the last days in small: 
 - **Blood sugar** has two graphs, with a button for each. **Day by day** follows the time; for averages, a bar shows the lowest to the highest value. **By time of day** puts all days over each other from 0:00 to 24:00, one point per reading (or per hour, with its average, when there are very many), so you see at which hours your values are high or low. Below the graph, **Last 14 readings** shows the average of your 14 newest values, and of the morning ones (before 12:00) and later ones among them, whatever time the graph shows.
 - **Food** is under the blood sugar graph when it shows a week or less, day by day: as dots, and as cutlery once you zoom in to 3 days. Tap one to see what you ate and how your blood sugar changed: the last value before, up to 3 hours, and the one closest to 2 hours after.
 - **Weight** shows your target, **temperature** the line for fever (38 °C), and below the graph also the average of the morning (before 12:00) and of the rest of the day. Each weight and temperature shows the difference to the one before, e.g. ↓ 0.4, also on **Today**.
+- **Blood sugar sensor** shows what a FreeStyle Libre noted, once it's [imported](#import-from-excel-or-libreview): for each day the average, with a bar from the lowest to the highest value. Below it is the curve of the day you tapped, with a point every 5 minutes; for a longer time it's the average of these days. **My own readings as dots** puts what you noted yourself on the curve, to compare. The green stripe goes from 70 to 180 mg/dL (3.9 to 10.0 mmol/L), the range that's usual for sensors, whatever your own target range is. The tiles show how much of the time was in it, below and above. These values aren't in **Today**, in the list of your readings or in their averages. Two buttons switch the graph: **Day by day** is the one described here. **By time of day** puts all days of the period over each other from 0:00 to 24:00, so you see at which hours your values are high or low. Up to 14 days, each day has a thin line of its own; of more days, a dark stripe holds the middle half of the values and a light one 8 out of 10. The strong line is the average. Tap the graph for the values at that time. Of more than 300 own readings, the dots show the average of each hour.
 - **From Garmin** there is one value per day. **Sleep** is a bar per night with the time in each stage (deep, light, REM, awake); below it, two rows of tiles show the averages, the time in bed, the score and the time of each stage. The line across the bars is your target for each night; the time awake, on top, doesn't count for it. **Stress** has the colors of its levels, and tiles for the time in each. For Body Battery and Pulse Ox, a line goes down to the lowest value of the day. Steps, floors and drinking show the target set at Garmin. On the pages of the **Body Battery** and the **Resting pulse**, a second graph shows how the Body Battery or the pulse went over the day. Tap a day, on the graph above or in the list, to see its curve; for a longer time it's the average of these days. Tap the curve to see the value at that time.
 - **Turn the phone sideways** and the graph fills the screen.
 
@@ -184,7 +185,7 @@ In **Settings > People**, tap a person and enter the limits you were given, for 
 | Garmin | Takes over what your Garmin watch and scale measure. See below |
 | Measuring devices | Takes the values straight from blood pressure monitors, thermometers and oximeters with Bluetooth. See below |
 | Export | The doctor's report (PDF), or all data as a file for other programs. See below |
-| Import & delete | Takes over readings from an Excel file, or deletes them all. See below |
+| Import & delete | Takes over readings from an Excel file or from LibreView, or deletes them all. See below |
 | Backups | See below |
 | Updates & about | Update check, notifications, tour, this manual, About |
 
@@ -204,7 +205,7 @@ With **Say what's in the round** off, the widget shows only the time, the round 
 
 **Settings > Export** makes a file to save or to share. First choose the **Format**: the doctor's report as a PDF, or the data for other programs. Then choose the person, the **Period** and the **Language**, and tap **Save**, which asks where to put the file, or **Share**, which hands it to another app, such as mail.
 
-The language can be that of whoever gets the file, such as your doctor: it doesn't change that of the app. What you typed yourself, such as the names of medicines, stays as it is. Your notes are only in the file if you tick **Include my notes**, and food only with **Include food**. Each kind of reading has a tick of its own, all on at first. For medicines there are two: **In rounds**, and **On demand** for what you took without a round. What comes from Garmin has a tick for each kind too, such as **Sleep** or **Stress**. Only what there's something of is listed. For the pulse and the Body Battery, the files for other programs also have the average of every hour. The app remembers these choices.
+The language can be that of whoever gets the file, such as your doctor: it doesn't change that of the app. What you typed yourself, such as the names of medicines, stays as it is. Your notes are only in the file if you tick **Include my notes**, and food only with **Include food**. Each kind of reading has a tick of its own, all on at first, and so has the **Blood sugar sensor**. For medicines there are two: **In rounds**, and **On demand** for what you took without a round. What comes from Garmin has a tick for each kind too, such as **Sleep** or **Stress**. Only what there's something of is listed. For the pulse, the Body Battery and the sensor, the files for other programs also have the average of every hour. The app remembers these choices.
 
 #### Doctor's report (PDF)
 
@@ -214,7 +215,7 @@ The report is about one person. For each kind of reading measured in the period 
 - how many readings are low, in range, elevated or high, and the limits they're compared with
 - the graphs; blood sugar also by time of day
 
-What you include from Garmin comes next: for each kind the average, the lowest and highest value, and the graph. If you include it, what you ate follows, day by day. At the end comes the medication, as far as you ticked it: what's taken, when and how much, and how many of the planned doses were taken in that time.
+What you include from the blood sugar sensor and from Garmin comes next: for each kind the average, the lowest and highest value, and the graph; for the sensor also the one by time of day. If you include it, what you ate follows, day by day. At the end comes the medication, as far as you ticked it: what's taken, when and how much, and how many of the planned doses were taken in that time.
 
 #### All data
 
@@ -230,9 +231,9 @@ Values are in the units set in the app.
 
 The files aren't encrypted: anyone who gets one can read it. They also can't be restored; for that, make a backup.
 
-### Import from Excel
+### Import from Excel or LibreView
 
-**Settings > Import & delete** takes over what you've measured so far from an Excel file (.xlsx) with one row per date and time.
+**Settings > Import & delete** takes over what you've measured so far from an Excel file (.xlsx) or a CSV file with one row per date and time.
 
 1. Tap **Choose a file**. With several people, first choose whose values they are.
 2. Check the **Columns**. They're recognized by their titles; change what's wrong. Calculated columns, such as averages, aren't needed. A **Note** goes to every reading of its row.
@@ -244,9 +245,13 @@ You can import the same file again at any time: what's already in the app at the
 
 Units are recognized by the size of the values (mg/dL or mmol/L, °C or °F). The weight is taken in the unit set in the app.
 
+#### Values of a FreeStyle Libre sensor
+
+Tap **Open LibreView** to get to [libreview.com](https://www.libreview.com) in your browser; the pen beside it changes its name and address, for example to the page you always need, or to the website of another sensor. Health-y can only read the sensor files of LibreView, though. Sign in, download your glucose data as a CSV file to your phone. Pick it with **Choose a file**: Health-y recognizes it by itself, so there are no columns to check. **Found** shows how many days are new. The file always holds everything, so just import the newest one from time to time: only what's new is added. Values from a drop of blood in it are added to your usual blood sugar readings. Insulin, food and notes from LibreView aren't taken over.
+
 ### Delete all readings
 
-On the same page, **Delete all** removes every reading of one person: blood pressure, blood sugar, temperature, weight and blood oxygen. To be sure, you have to type **yes**. Only a backup brings them back. Weights from Garmin are loaded again, as long as that's switched on. Rounds and medicines stay; planned measurements show as open again.
+On the same page, **Delete all** removes every reading of one person: blood pressure, blood sugar, temperature, weight and blood oxygen. To be sure, you have to type **yes**. Only a backup brings them back. Weights from Garmin are loaded again, as long as that's switched on. Rounds and medicines stay; planned measurements show as open again. The values of a sensor have a button of their own there, **Delete the CGM sensor's values**, and stay when you delete the readings.
 
 ## Garmin
 
