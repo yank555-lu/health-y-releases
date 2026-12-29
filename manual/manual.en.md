@@ -247,7 +247,7 @@ Units are recognized by the size of the values (mg/dL or mmol/L, °C or °F). Th
 
 #### Values of a FreeStyle Libre sensor
 
-Tap **Open LibreView** to get to [libreview.com](https://www.libreview.com) in your browser; the pen beside it changes its name and address, for example to the page you always need, or to the website of another sensor. Health-y can only read the sensor files of LibreView, though. Sign in, download your glucose data as a CSV file to your phone. Pick it with **Choose a file**: Health-y recognizes it by itself, so there are no columns to check. **Found** shows how many days are new. The file always holds everything, so just import the newest one from time to time: only what's new is added. Values from a drop of blood in it are added to your usual blood sugar readings. Insulin, food and notes from LibreView aren't taken over.
+Tap **Open LibreView** to get to [libreview.com](https://www.libreview.com) in your browser; the pen beside it changes its name and address, for example to the page you always need, or to the website of another sensor. Health-y can only read the sensor files of LibreView, though. Sign in, download your glucose data as a CSV file to your phone. Pick it with **Choose a file**: Health-y recognizes it by itself, so there are no columns to check. **Found** shows how many days are new. The file always holds everything, so just import the newest one from time to time: only what's new is added, and values that the sensor's app has corrected since are corrected here too. Values from a drop of blood in it are added to your usual blood sugar readings. Insulin, food and notes from LibreView aren't taken over.
 
 ### Delete all readings
 
