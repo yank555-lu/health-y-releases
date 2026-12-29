@@ -79,6 +79,7 @@ Mat **Upassen** um Enn vun der Säit wiels de d'Kaarten aus: − hëlt eng ewech
 - **Bluttzocker** huet zwou Grafiken, mat engem Knäppchen fir all eenzel. **Dag fir Dag** geet der Zäit no; bei Duerchschnëtter weist e Stréch vum niddregsten bis zum héchste Wäert. **No Auerzäit** leet all d'Deeg iwwerteneen, vun 0:00 bis 24:00, ee Punkt pro Miesswäert (oder pro Stonn, mam Duerchschnëtt, wann et ganz vill sinn). Sou gesäis de, zu wéi engen Zäiten deng Wäerter héich oder niddreg sinn. Ënner der Grafik weist **Lescht 14 Miesswäerter** den Duerchschnëtt vun dengen 14 neiste Wäerter, an dovun deen vun de Wäerter vu moies (virun 12:00) a vum Rescht vum Dag, egal wéi eng Zäit d'Grafik weist.
 - **Iessen** steet ënner der Bluttzocker-Grafik, wann se eng Woch oder manner weist, Dag fir Dag: als Punkten, an als Besteck, wann's de op 3 Deeg eran zooms. Tipp drop, fir ze gesinn, wat's de giess hues a wéi däi Bluttzocker sech geännert huet: de leschte Wäert virdrun, bis zu 3 Stonnen, an deen, deen am nootsten un 2 Stonnen duerno ass.
 - **Gewiicht** weist däin Zil, **Temperatur** d'Linn fir Féiwer (38 °C) an ënner der Grafik och den Duerchschnëtt vu moies (virun 12:00) a vum Rescht vum Dag. Bei all Gewiicht an all Temperatur steet den Ënnerscheed zum Wäert virdrun, z. B. ↓ 0.4, och ënner **Haut**.
+- **Bluttzockersensor** weist, wat e FreeStyle Libre notéiert huet, soubal et [importéiert](#aus-excel-oder-libreview-importéieren) ass: fir all Dag den Duerchschnëtt, mat engem Balken vum niddregsten bis zum héchste Wäert. Drënner steet d'Kurv vum Dag, deen's de ugetippt hues, mat engem Punkt all 5 Minutten; bei enger méi laanger Zäit ass et den Duerchschnëtt vun deene Deeg. **Meng Miesswäerter als Punkten** weist op der Kurv, wat's de selwer notéiert hues, fir ze vergläichen. De grénge Sträif geet vu 70 bis 180 mg/dL (3.9 bis 10.0 mmol/L), dem übleche Beräich fir Sensoren, egal wéi en Zilberäich's du agestallt hues. D'Kachele weisen, wéi vill vun der Zäit dran, drënner an driwwer war. Dës Wäerter stinn net ënner **Haut**, net an der Lëscht vun denge Miesswäerter an zielen net bei hir Duerchschnëtter. Zwee Knäppercher wiesselen d'Grafik: **Dag fir Dag** ass déi hei beschriwwen. **No Auerzäit** leet all d'Deeg vum Zäitraum vun 0:00 bis 24:00 iwwerteneen; sou gesäis de, zu wéi enge Stonnen deng Wäerter héich oder niddreg sinn. Bis zu 14 Deeg huet all Dag seng eege dënn Linn; bei méi Deeg ëmfaasst en däischtere Sträif déi mëttelst Halschent vun de Wäerter an en hellen 8 vun 10. Déi staark Linn ass den Duerchschnëtt. Tipp op d'Grafik fir d'Wäerter zu där Auerzäit. Bei méi wéi 300 eegene Miesswäerter weisen d'Punkten den Duerchschnëtt vun all Stonn.
 - **Vu Garmin** gëtt et ee Wäert pro Dag. **Schlof** ass ee Balken pro Nuecht mat der Zäit an all Phas (déif, liicht, REM, wakreg); drënner weisen zwou Reie Kachelen d'Duerchschnëtter, d'Zäit am Bett, de Score an d'Zäit vun all Phas. D'Linn iwwer de Balken ass däin Zil fir all Nuecht; d'Zäit, wou's de wakreg waars, ganz uewen, zielt net dozou. **Stress** huet d'Faarwe vu senge Stufen, a Kachele fir d'Zäit an all eenzelner. Bei Body Battery a Pulse Ox geet e Stréch bis zum niddregste Wäert vum Dag. Schrëtt, Stäck a Gedronk weisen d'Zil, dat bei Garmin agestallt ass. Op de Säite vu **Body Battery** a **Roupuls** weist eng zweet Grafik, wéi d'Body Battery oder de Puls am Laf vum Dag war. Tipp op en Dag, op der Grafik driwwer oder an der Lëscht, fir seng Kurv ze gesinn; bei enger méi laanger Zäit ass et den Duerchschnëtt vun deene Deeg. Tipp op d'Kurv fir de Wäert zu där Auerzäit.
 - **Dréi den Handy op d'Säit**, an d'Grafik fëllt den Ecran.
 
@@ -184,7 +185,7 @@ Tipp ënner **Astellungen > Persounen** op eng Persoun an dro d'Grenzen an, déi
 | Garmin | Iwwerhëlt, wat deng Garmin-Auer an -Wo moossen. Kuck hei drënner |
 | Miessapparater | Iwwerhëlt d'Wäerter direkt vu Bluttdrockmiesser, Thermometeren a Pulsoximetere mat Bluetooth. Kuck hei drënner |
 | Exportéieren | De Rapport fir den Dokter (PDF), oder all Donnéeën als Datei fir aner Programmer. Kuck hei drënner |
-| Importéieren & löschen | Iwwerhëlt Miesswäerter aus enger Excel-Datei, oder löscht se all. Kuck hei drënner |
+| Importéieren & löschen | Iwwerhëlt Miesswäerter aus enger Excel-Datei oder aus LibreView, oder löscht se all. Kuck hei drënner |
 | Backupen | Kuck hei drënner |
 | Updates & Info | No Updaten kucken, Benoriichtegungen, Rondgang, dëst Handbuch, Iwwer |
 
@@ -204,7 +205,7 @@ Ouni **Weise, wat an der Ronn ass** weist de Widget just d'Auerzäit, d'Ronn a w
 
 **Astellungen > Exportéieren** mécht eng Datei fir ze späicheren oder ze deelen. Wiel fir d'éischt de **Format**: de Rapport fir den Dokter als PDF, oder d'Donnéeë fir aner Programmer. Wiel dann d'Persoun, den **Zäitraum** an d'**Sprooch**, an tipp op **Späicheren**, dat freet, wouhin d'Datei soll, oder op **Deelen**, dat gëtt se un eng aner App weider, z.B. Mail.
 
-D'Sprooch kann déi vun deem sinn, deen d'Datei kritt, z.B. vun dengem Dokter: si ännert näischt un der Sprooch vun der App. Wat's de selwer geschriwwen hues, z.B. d'Nimm vun de Medikamenter, bleift, wéi et ass. Deng Notizen stinn just an der Datei, wann's de **Meng Notizen mat exportéieren** ukräizt, an d'Iessen just mat **Iessen mat exportéieren**. All Zort Miesswäert huet hir eege Këscht, um Ufank sinn all ugekräizt. Fir d'Medikamenter ginn et der zwou: **An de Ronnen**, a **Bei Bedarf** fir dat, wat's de ouni Ronn geholl hues. Och wat vu Garmin kënnt, huet fir all Zort eng Këscht, zum Beispill **Schlof** oder **Stress**. An der Lëscht steet just, wouvun eppes do ass. Fir de Puls an d'Body Battery steet an den Dateie fir aner Programmer och den Duerchschnëtt vun all Stonn. D'App späichert dat.
+D'Sprooch kann déi vun deem sinn, deen d'Datei kritt, z.B. vun dengem Dokter: si ännert näischt un der Sprooch vun der App. Wat's de selwer geschriwwen hues, z.B. d'Nimm vun de Medikamenter, bleift, wéi et ass. Deng Notizen stinn just an der Datei, wann's de **Meng Notizen mat exportéieren** ukräizt, an d'Iessen just mat **Iessen mat exportéieren**. All Zort Miesswäert huet hir eege Këscht, um Ufank sinn all ugekräizt; och de **Bluttzockersensor** huet eng. Fir d'Medikamenter ginn et der zwou: **An de Ronnen**, a **Bei Bedarf** fir dat, wat's de ouni Ronn geholl hues. Och wat vu Garmin kënnt, huet fir all Zort eng Këscht, zum Beispill **Schlof** oder **Stress**. An der Lëscht steet just, wouvun eppes do ass. Fir de Puls, d'Body Battery an de Sensor steet an den Dateie fir aner Programmer och den Duerchschnëtt vun all Stonn. D'App späichert dat.
 
 #### Rapport fir den Dokter (PDF)
 
@@ -214,7 +215,7 @@ De Rapport ass iwwer eng Persoun. Fir all Zort vu Miesswäerter aus deem Zäitra
 - wéi vill Miesswäerter niddreg, am Zilberäich, erhéicht oder héich sinn, a mat wéi enge Limitten se verglach ginn
 - d'Grafiken; de Bluttzocker och no Auerzäit
 
-Duerno kënnt, wat's de vu Garmin mat exportéiers: fir all Zort den Duerchschnëtt, den niddregsten an den héchste Wäert, an d'Grafik. Wann's de et ukräizt, kënnt dono, wat's de giess hues, Dag fir Dag. Um Enn kommen d'Medikamenter, wann se ugekräizt sinn: wat, wéini a wéi vill, a wéi vill vun de geplangten Anhuelen an där Zäit geholl goufen.
+Duerno kënnt, wat's de vum Bluttzockersensor a vu Garmin mat exportéiers: fir all Zort den Duerchschnëtt, den niddregsten an den héchste Wäert, an d'Grafik; beim Sensor och déi no Auerzäit. Wann's de et ukräizt, kënnt dono, wat's de giess hues, Dag fir Dag. Um Enn kommen d'Medikamenter, wann se ugekräizt sinn: wat, wéini a wéi vill, a wéi vill vun de geplangten Anhuelen an där Zäit geholl goufen.
 
 #### All Donnéeën
 
@@ -230,9 +231,9 @@ D'Wäerter sinn an den Eenheeten, déi an der App agestallt sinn.
 
 D'Dateie sinn net verschlësselt: jiddereen, deen eng kritt, kann se liesen. Zerécksetze kann een se och net; dofir gëtt et de Backup.
 
-### Aus Excel importéieren
+### Aus Excel oder LibreView importéieren
 
-**Astellungen > Importéieren & löschen** iwwerhëlt dat, wat's de bis elo gemooss hues, aus enger Excel-Datei (.xlsx) mat enger Zeil pro Datum an Auerzäit.
+**Astellungen > Importéieren & löschen** iwwerhëlt dat, wat's de bis elo gemooss hues, aus enger Excel-Datei (.xlsx) oder enger CSV-Datei mat enger Zeil pro Datum an Auerzäit.
 
 1. Tipp op **Datei wielen**. Bei e puer Persoune wiels de fir d'éischt, wiem d'Wäerter sinn.
 2. Kuck d'**Kolonnen** no. Si ginn un den Iwwerschrëften erkannt; änner, wat net stëmmt. Ausgerechent Kolonnen, wéi Duerchschnëtter, brauch een net. Eng **Notiz** kënnt bei all Miesswäert vun hirer Zeil.
@@ -244,9 +245,13 @@ Du kanns déi selwecht Datei zu all Moment nach eng Kéier importéieren: wat zu
 
 D'Eenheeten ginn un der Gréisst vun de Wäerter erkannt (mg/dL oder mmol/L, °C oder °F). D'Gewiicht zielt an der Eenheet, déi an der App agestallt ass.
 
+#### Wäerter vun engem Sensor FreeStyle Libre
+
+Tipp op **LibreView opmaachen**, fir am Browser op [libreview.com](https://www.libreview.com) ze kommen; de Stëft niewendrun ännert den Numm an d'Adress, zum Beispill op d'Säit, déi's de ëmmer brauchs, oder op d'Websäit vun engem anere Sensor. Health-y kann awer just d'Sensor-Dateie vu LibreView liesen. Mell dech un a lued deng Glukosedaten als CSV-Datei op däin Telefon erof. Wiel se mat **Datei wielen**: Health-y erkennt se vum selwen, et ginn also keng Kolonnen ze kontrolléieren. **Fonnt** weist, wéi vill Deeg nei sinn. An der Datei steet ëmmer alles; importéier also einfach heiansdo déi neist: just dat, wat nei ass, kënnt derbäi. Wäerter aus engem Drëps Blutt dran kommen bei deng gewéinlech Bluttzockerwäerter. Insulin, Iessen an Notizen aus LibreView ginn net iwwerholl.
+
 ### All Miesswäerter löschen
 
-Op der selwechter Säit hëlt **All löschen** all d'Miesswäerter vun enger Persoun ewech: Bluttdrock, Bluttzocker, Temperatur, Gewiicht a Sauerstoff am Blutt. Fir sécher ze goen, muss de **jo** antippen. Just e Backup bréngt se zréck. Gewiichter vu Garmin ginn nees gelueden, soulaang dat ugeschalt ass. Ronnen a Medikamenter bleiwen; geplangt Miessunge sinn erëm op.
+Op der selwechter Säit hëlt **All löschen** all d'Miesswäerter vun enger Persoun ewech: Bluttdrock, Bluttzocker, Temperatur, Gewiicht a Sauerstoff am Blutt. Fir sécher ze goen, muss de **jo** antippen. Just e Backup bréngt se zréck. Gewiichter vu Garmin ginn nees gelueden, soulaang dat ugeschalt ass. Ronnen a Medikamenter bleiwen; geplangt Miessunge sinn erëm op. D'Wäerter vun engem Sensor hunn do hiren eegene Knäppchen, **Wäerter vum CGM Sensor löschen**, a bleiwen, wann's de d'Miesswäerter löschs.
 
 ## Garmin
 
