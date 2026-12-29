@@ -70,7 +70,7 @@ Mit **Anpassen** am Ende der Seite wählst du die Karten: − nimmt eine weg, + 
 
 ## Grafiken
 
-Unter **Messwerte** zeigt die Karte jeder Messwertart die letzten Tage im Kleinen: am Anfang 7, beim Gewicht einen Monat. Die graue Linie mit dem Herz, über Blutdruck und Sauerstoff im Blut, ist der Puls. Tippe auf eine Karte für die große Grafik. Darunter stehen die Durchschnitte und alle Messwerte dieser Zeit.
+Unter **Messwerte** zeigt die Karte jeder Messwertart die letzten Tage im Kleinen: am Anfang 7, beim Gewicht einen Monat. Die graue Linie mit dem Herz, über Blutdruck und Sauerstoff im Blut, ist der Puls. Tippe auf eine Karte für die große Grafik. Darunter stehen die Durchschnitte und alle Messwerte dieser Zeit. Wie viel Zeit sie zeigt und welche, bleibt beim Scrollen oben auf der Seite stehen.
 
 - **Zeit:** 1 Woche, 1, 3, 6 oder 9 Monate, 1 Jahr oder **Alles**. Mit den Pfeilen gehst du in der Zeit zurück und wieder vor. Eine kurze Zeit zeigt jeden Messwert, eine längere Durchschnitte: ein Punkt pro Tag, pro Woche, oder pro 4 Wochen, wenn es mehrere Jahre sind.
 - **Mit den Fingern:** Zieh zwei Finger auseinander, um weniger Zeit genauer zu sehen, oder zusammen, um mehr zu sehen. Wische nach links oder rechts, um durch die Tage zu gehen.
@@ -79,11 +79,11 @@ Unter **Messwerte** zeigt die Karte jeder Messwertart die letzten Tage im Kleine
 - **Blutzucker** hat zwei Grafiken, mit einem Knopf für jede. **Tag für Tag** folgt der Zeit; bei Durchschnitten reicht ein Strich vom niedrigsten bis zum höchsten Wert. **Nach Uhrzeit** legt alle Tage übereinander, von 0:00 bis 24:00, ein Punkt pro Messwert (oder pro Stunde, mit dem Durchschnitt, wenn es sehr viele sind). So siehst du, zu welchen Zeiten deine Werte hoch oder niedrig sind. Unter der Grafik zeigt **Letzte 14 Messwerte** den Durchschnitt deiner 14 neuesten Werte und davon den der Werte vom Morgen (vor 12:00) und vom Rest des Tages, egal welche Zeit die Grafik zeigt.
 - **Essen** steht unter der Blutzucker-Grafik, wenn sie eine Woche oder weniger zeigt, Tag für Tag: als Punkte, und als Besteck, sobald du auf 3 Tage hineinzoomst. Tippe darauf, um zu sehen, was du gegessen hast und wie sich dein Blutzucker geändert hat: der letzte Wert davor, bis zu 3 Stunden, und der, der 2 Stunden danach am nächsten ist.
 - **Gewicht** zeigt dein Ziel, **Temperatur** die Linie für Fieber (38 °C) und unter der Grafik auch den Durchschnitt vom Morgen (vor 12:00) und vom Rest des Tages. Bei jedem Gewicht und jeder Temperatur steht der Unterschied zum vorigen Wert, z. B. ↓ 0,4, auch unter **Heute**.
-- **Blutzuckersensor** zeigt, was ein FreeStyle Libre notiert hat, sobald es [importiert](#aus-excel-oder-libreview-importieren) ist: für jeden Tag den Durchschnitt, mit einem Balken vom niedrigsten bis zum höchsten Wert. Darunter steht die Kurve des Tages, den du angetippt hast, mit einem Punkt alle 5 Minuten; bei einer längeren Zeit wählst du mit **Tag** oder **Durchschnitt**, ob es ein einzelner Tag ist, zuerst der letzte der angetippten Woche, oder der Durchschnitt dieser Tage. **Eigene Messwerte als Punkte** zeigt zum Vergleich auf der Kurve, was du selbst notiert hast. Wische diese Kurve nach rechts für den Tag davor, nach links für den Tag danach. Tippe auf das Datum, um einen Tag im Kalender zu wählen. Der grüne Streifen geht von 70 bis 180 mg/dL (3,9 bis 10,0 mmol/L), dem üblichen Bereich für Sensoren, egal, welchen Zielbereich du eingestellt hast. Die Kacheln zeigen, wie viel der Zeit darin, darunter und darüber lag. Diese Werte stehen nicht unter **Heute**, nicht in der Liste deiner Messwerte und zählen nicht zu deren Durchschnitten. Zwei Knöpfe wechseln die Grafik: **Tag für Tag** ist die hier beschriebene. **Nach Uhrzeit** legt alle Tage des Zeitraums von 0:00 bis 24:00 übereinander; so siehst du, zu welchen Stunden deine Werte hoch oder niedrig sind. Bis zu 14 Tagen hat jeder Tag eine eigene dünne Linie; bei mehr Tagen umfasst ein dunkler Streifen die mittlere Hälfte der Werte und ein heller 8 von 10. Die kräftige Linie ist der Durchschnitt. Tippe auf die Grafik für die Werte zu dieser Uhrzeit. Bei mehr als 300 eigenen Messwerten zeigen die Punkte den Durchschnitt jeder Stunde.
+- **Blutzuckersensor** zeigt, was ein FreeStyle Libre notiert hat, sobald es [importiert](#aus-libreview-importieren) ist: für jeden Tag den Durchschnitt, mit einem Balken vom niedrigsten bis zum höchsten Wert. Darunter steht die Kurve des Tages, den du angetippt hast, mit einem Punkt alle 5 Minuten; bei einer längeren Zeit wählst du mit **Tag** oder **Durchschnitt**, ob es ein einzelner Tag ist, zuerst der letzte der angetippten Woche, oder der Durchschnitt dieser Tage. **Eigene Messwerte als Punkte** zeigt zum Vergleich auf der Kurve, was du selbst notiert hast. Was du an dem Tag unter **Essen** notiert hast, hat zu seiner Zeit eine Linie und ein Besteck: Tippe auf das Besteck, um zu sehen, was du gegessen hast und wie sich der Wert geändert hat. Mahlzeiten, die weniger als 45 Minuten auseinanderliegen, teilen sich ein Besteck, und ein Tippen zeigt sie alle. Wische diese Kurve nach rechts für den Tag davor, nach links für den Tag danach. Tippe auf das Datum, um einen Tag im Kalender zu wählen. Der grüne Streifen geht von 70 bis 180 mg/dL (3,9 bis 10,0 mmol/L), dem üblichen Bereich für Sensoren, solange du keinen eigenen einstellst. Darüber wird die Grafik orange, dann rot, und darunter rot; diese [Grenzen](#blutzuckersensor) kannst du ändern. Die Kacheln zeigen, wie viel der Zeit darin, darunter und darüber lag. Darunter stehen die **Variabilität** (wie stark die Werte schwanken: die Standardabweichung in Prozent des Durchschnitts; bis 36 % ist das übliche Ziel) und der **GMI**, eine Schätzung des HbA1c aus dem Durchschnitt. Diese Werte stehen nicht unter **Heute**, nicht in der Liste deiner Messwerte und zählen nicht zu deren Durchschnitten. Zwei Knöpfe wechseln die Grafik: **Tag für Tag** ist die hier beschriebene. **Nach Uhrzeit** legt alle Tage des Zeitraums von 0:00 bis 24:00 übereinander; so siehst du, zu welchen Stunden deine Werte hoch oder niedrig sind. Bis zu 14 Tagen hat jeder Tag eine eigene dünne Linie; bei mehr Tagen umfasst ein dunkler Streifen die mittlere Hälfte der Werte und ein heller 8 von 10. Die kräftige Linie ist der Durchschnitt. Tippe auf die Grafik für die Werte zu dieser Uhrzeit. Bei mehr als 300 eigenen Messwerten zeigen die Punkte den Durchschnitt jeder Stunde.
 - **Von Garmin** gibt es einen Wert pro Tag. **Schlaf** ist ein Balken pro Nacht mit der Zeit in jeder Phase (tief, leicht, REM, wach); darunter zeigen zwei Reihen Kacheln die Durchschnitte, die Zeit im Bett, den Score und die Zeit jeder Phase. Die Linie über den Balken ist dein Ziel für jede Nacht; die Zeit im Wachen ganz oben zählt nicht dazu. **Stress** hat die Farben seiner Stufen und Kacheln für die Zeit in jeder. Bei Body Battery und Pulse Ox geht ein Strich bis zum niedrigsten Wert des Tages. Schritte, Etagen und Getrunkenes zeigen das Ziel, das bei Garmin eingestellt ist. Auf den Seiten von **Body Battery** und **Ruhepuls** zeigt eine zweite Grafik, wie die Body Battery oder der Puls im Lauf des Tages war. Tippe auf einen Tag, in der Grafik darüber oder in der Liste, um seine Kurve zu sehen; bei einer längeren Zeit wählst du mit **Tag** oder **Durchschnitt**, ob es ein einzelner Tag ist, zuerst der letzte der angetippten Woche, oder der Durchschnitt dieser Tage. Tippe auf die Kurve für den Wert zu dieser Uhrzeit. Wische diese Kurve nach rechts für den Tag davor, nach links für den Tag danach. Tippe auf das Datum, um einen Tag im Kalender zu wählen.
 - **Drehe das Handy auf die Seite**, und die Grafik füllt den Bildschirm.
 
-Unter **Einstellungen > Grafiken** stellst du die Zeit für jede Art von Messwert ein: einmal für die kleine Grafik auf der Karte, einmal für die große beim Öffnen. Änderungen in der Grafik selbst gelten nur, bis du die Seite verlässt.
+Unter **Einstellungen > Grafiken** stellst du die Zeit für jede Art von Messwert ein: einmal für die kleine Grafik auf der Karte, einmal für die große beim Öffnen. Änderungen in der Grafik selbst gelten nur, bis du die Seite verlässt. Die Karten vom Blutzuckersensor, vom Puls und von Body Battery können auch die letzten **24 Stunden** zeigen, Wert für Wert bis zum neuesten.
 
 ## Medikamente und Runden
 
@@ -183,9 +183,10 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 | Erinnerungen | Wie sie sich wiederholen, was sie zeigen, wann ein neuer Tag beginnt, das Land, dessen Feiertage als Wochenende zählen, und ein Test |
 | App-Sperre & Widget | Wer die App öffnen kann, was man darin ändern kann, und was der Startbildschirm zeigt. Siehe unten |
 | Garmin | Übernimmt, was deine Garmin-Uhr und -Waage messen. Siehe unten |
+| Blutzuckersensor | Ruft die Werte eines FreeStyle Libre von selbst von LibreLinkUp ab oder übernimmt sie aus einer Datei; Grenzen für ihre Farben. Siehe unten |
 | Messgeräte | Übernimmt die Werte direkt von Blutdruckmessgeräten, Thermometern und Pulsoximetern mit Bluetooth. Siehe unten |
 | Exportieren | Der Bericht für den Arzt (PDF), oder alle Daten als Datei für andere Programme. Siehe unten |
-| Importieren & löschen | Übernimmt Messwerte aus einer Excel-Datei oder aus LibreView oder löscht alle. Siehe unten |
+| Importieren & löschen | Übernimmt Messwerte aus einer Excel-Datei oder löscht alle. Siehe unten |
 | Sicherungen | Siehe unten |
 | Updates & Info | Suche nach Updates, Benachrichtigungen, Rundgang, diese Anleitung, Über |
 
@@ -197,7 +198,7 @@ Mit **Nur Heute und Messwerte** ist Health-y im **gesperrten Modus**. Er ist fü
 
 Der **einfache Modus** geht weiter, für jemanden, der mit Apps nicht vertraut ist. Er schließt den gesperrten Modus ein und zeigt eine einzige Seite: was jetzt zu tun ist, in großer Schrift. Für Medikamente gibt es **Alles genommen**, oder **Nicht alles genommen**, um die genommenen abzuhaken; die anderen bleiben offen, oder du wählst **Den Rest überspringen**. Bevor etwas übersprungen wird, fragt die Seite noch einmal nach. Werte tippst du mit großen Tasten, einen nach dem anderen mit **Weiter**; eine unmögliche Zahl, etwa 1132 mit einer Ziffer zu viel, wird nicht angenommen. Eine Mahlzeit bestätigst du mit **Gegessen**. Das Nächste kommt von selbst. Was verpasst wurde, kommt zuerst, in Rot. Antwortest du, dass es genommen, gegessen oder gemessen ist, wählst du zwischen **Gerade eben** und der geplanten Zeit. **Zurück** neben der letzten Antwort nimmt sie 5 Minuten lang zurück. Wenn nichts zu tun ist, sagt die Seite das, mit der Uhrzeit der nächsten Runde. **Schon jetzt machen** öffnet sie vor ihrer Zeit (**Zurück** schließt sie wieder), und **Heute schon gemacht** zeigt den Tag mit den gemessenen Werten. Bei Blutdruck und Temperatur fügt **Nochmal messen** eine weitere Messung hinzu, und **Zurück** nimmt sie wieder weg. Der einfache Modus zeigt immer die Zahlen, die auf dem Gerät standen; der Mittelwert mehrerer Messungen steht nur auf den normalen Seiten. Um zwischendurch etwas zu messen, tippe oben auf **+** und wähle, was. Vertan? Tippe unter **Heute schon gemacht** auf die Zeile. Mit **Ändern** tippst du einen Wert neu, **Entfernen** nimmt ihn zurück. Was zu einer Runde gehört, ist dann wieder offen, und was bei **Auch gemessen** steht, wird gelöscht. Vorher fragt die Seite nach. Medikamente bei Bedarf lassen sich im einfachen Modus nicht eintragen. Für alles andere öffnest du das Schloss: Dann ist die ganze App da, und die einfache Seite kommt zurück, wenn es zugeht.
 
-Das **Widget** auf dem Startbildschirm gibt es in vier Arten: mit einem Ring, der zeigt, wie viel von heute erledigt ist, als Linie mit allen Runden des Tages, als Tag von oben nach unten, oder mit großer Uhrzeit auf deiner Akzentfarbe. Jedes zeigt die nächste Runde von heute, was dazugehört, was verpasst wurde und was danach kommt. Mach es größer, um mehr zu sehen. Der Tag von oben nach unten kann so hoch werden wie der Bildschirm: Je höher, desto mehr Runden zeigen ihren Inhalt. Passt nicht alles hinein, kannst du darin scrollen, und er beginnt bei der nächsten Runde (ab Android 12). Tippe darauf, um **Heute** zu öffnen. Füge es mit **Zum Startbildschirm hinzufügen** und der Art deiner Wahl hinzu, oder indem du den Finger auf dem Startbildschirm hältst. Bei mehreren Personen zeigt es, wessen Runde es ist.
+Das **Widget** auf dem Startbildschirm gibt es in vier Arten: mit einem Ring, der zeigt, wie viel von heute erledigt ist, als Linie mit allen Runden des Tages, als Tag von oben nach unten, oder mit großer Uhrzeit auf deiner Akzentfarbe. Jedes zeigt die nächste Runde von heute, was dazugehört, was verpasst wurde und was danach kommt. Die farbige Linie reicht bis zu der Runde, die an der Reihe ist, sobald die davor vollständig ist. Mach es größer, um mehr zu sehen. Der Tag von oben nach unten kann so hoch werden wie der Bildschirm: Je höher, desto mehr Runden zeigen ihren Inhalt. Passt nicht alles hinein, kannst du darin scrollen, und er beginnt bei der nächsten Runde (ab Android 12). Tippe darauf, um **Heute** zu öffnen. Füge es mit **Zum Startbildschirm hinzufügen** und der Art deiner Wahl hinzu, oder indem du den Finger auf dem Startbildschirm hältst. Bei mehreren Personen zeigt es, wessen Runde es ist.
 
 Ohne **Inhalt der Runde zeigen** zeigt das Widget nur Uhrzeit, Runde und wie viel offen ist. Wenn du die App-Sperre einschaltest, geht das auch aus; du kannst es wieder einschalten.
 
@@ -215,7 +216,7 @@ Der Bericht ist über eine Person. Für jede Art von Messwerten aus dem Zeitraum
 - wie viele Messwerte niedrig, im Zielbereich, erhöht oder hoch sind, und mit welchen Grenzen sie verglichen werden
 - die Grafiken; den Blutzucker auch nach Uhrzeit
 
-Danach kommt, was du vom Blutzuckersensor und von Garmin mit ausgibst: für jede Art der Durchschnitt, der niedrigste und der höchste Wert und die Grafik; beim Sensor auch die nach Uhrzeit. Wenn du es ankreuzt, folgt, was du gegessen hast, Tag für Tag. Am Ende stehen die Medikamente, soweit angekreuzt: was, wann und wie viel, und wie viele der geplanten Einnahmen in dieser Zeit genommen wurden.
+Der **Blutzuckersensor** hat, wenn er angekreuzt ist, zwei eigene Seiten mit dem, was Ärzte von den Berichten aus LibreView kennen. Auf der ersten stehen die Zeit in jedem Bereich mit den üblichen Zielen, der Durchschnitt, der GMI, die Variabilität, wie viel der Zeit der Sensor aktiv war, und die Kurve nach Uhrzeit. Auf der zweiten stehen die Grafik Tag für Tag, die Zahlen von nachts bis abends und eine kleine Kurve für jeden der letzten 14 Tage. Hast du eigene Grenzen eingestellt, fehlen die Ziele der Bereiche. Danach kommt, was du von Garmin mit ausgibst: für jede Art der Durchschnitt, der niedrigste und der höchste Wert und die Grafik. Wenn du es ankreuzt, folgt, was du gegessen hast, Tag für Tag. Am Ende stehen die Medikamente, soweit angekreuzt: was, wann und wie viel, und wie viele der geplanten Einnahmen in dieser Zeit genommen wurden.
 
 #### Alle Daten
 
@@ -231,7 +232,7 @@ Die Werte stehen in den Einheiten, die in der App eingestellt sind.
 
 Die Dateien sind nicht verschlüsselt: Wer eine bekommt, kann sie lesen. Sie lassen sich auch nicht wiederherstellen; dafür gibt es die Sicherung.
 
-### Aus Excel oder LibreView importieren
+### Aus Excel importieren
 
 **Einstellungen > Importieren & löschen** übernimmt, was du bisher gemessen hast, aus einer Excel-Datei (.xlsx) oder einer CSV-Datei mit einer Zeile pro Datum und Uhrzeit.
 
@@ -245,13 +246,9 @@ Du kannst dieselbe Datei jederzeit noch einmal importieren: Was zur selben Minut
 
 Die Einheiten werden an der Größe der Werte erkannt (mg/dL oder mmol/L, °C oder °F). Das Gewicht gilt in der Einheit, die in der App eingestellt ist.
 
-#### Werte eines Sensors FreeStyle Libre
-
-Tippe auf **LibreView öffnen**, um im Browser zu [libreview.com](https://www.libreview.com) zu kommen; der Stift daneben ändert Name und Adresse, zum Beispiel auf die Seite, die du immer brauchst, oder auf die Website eines anderen Sensors. Health-y kann allerdings nur die Sensor-Dateien von LibreView lesen. Melde dich an und lade deine Glukosedaten als CSV-Datei auf dein Telefon herunter. Wähle sie mit **Datei wählen**: Health-y erkennt sie von selbst, es gibt also keine Spalten zu prüfen. **Gefunden** zeigt, wie viele Tage neu sind. Die Datei enthält immer alles; importiere also einfach ab und zu die neueste: Nur Neues kommt dazu, und Werte, die die App des Sensors inzwischen korrigiert hat, werden auch hier korrigiert. Werte aus einem Blutstropfen darin kommen zu deinen gewöhnlichen Blutzuckerwerten. Insulin, Essen und Notizen aus LibreView werden nicht übernommen.
-
 ### Alle Messwerte löschen
 
-Auf derselben Seite entfernt **Alle löschen** alle Messwerte einer Person: Blutdruck, Blutzucker, Temperatur, Gewicht und Sauerstoff im Blut. Zur Sicherheit musst du **ja** eintippen. Nur eine Sicherung bringt sie zurück. Gewichte von Garmin werden wieder geladen, solange das eingeschaltet ist. Runden und Medikamente bleiben; geplante Messungen sind wieder offen. Die Werte eines Sensors haben dort einen eigenen Knopf, **Werte des CGM-Sensors löschen**, und bleiben, wenn du die Messwerte löschst.
+Auf derselben Seite entfernt **Alle löschen** alle Messwerte einer Person: Blutdruck, Blutzucker, Temperatur, Gewicht und Sauerstoff im Blut. Zur Sicherheit musst du **ja** eintippen. Nur eine Sicherung bringt sie zurück. Gewichte von Garmin werden wieder geladen, solange das eingeschaltet ist. Runden und Medikamente bleiben; geplante Messungen sind wieder offen. Die Werte eines Sensors bleiben; sie haben einen eigenen Knopf unter **Einstellungen > Blutzuckersensor**.
 
 ## Garmin
 
@@ -276,7 +273,7 @@ Kreuze an, was du willst, jede Art für sich:
 | Schlaf | Wie lange du geschlafen hast, die Zeit in jeder Phase, von wann bis wann im Bett, der Score und wie viel Schlaf du gebraucht hast |
 | Stress | Der Durchschnitt des Tages, der höchste Wert und die Zeit in jeder Stufe |
 | Body Battery | Der höchste und der niedrigste Wert, aufgeladen und verbraucht, und der Verlauf über den Tag |
-| Ruhepuls | Auch der niedrigste und der höchste Puls des Tages, und der Verlauf des Pulses über den Tag |
+| Ruhepuls | Auch der niedrigste und der höchste Puls des Tages, und der Verlauf des Pulses über den Tag. Was du unter **Essen** notiert hast, hat dort eine Linie und ein Besteck: Tippe auf das Besteck, um zu sehen, was du gegessen hast, und den Durchschnitt des Pulses in der Stunde davor und den 2 Stunden danach |
 | Herzfrequenzvariabilität (HRV) | Der Durchschnitt der Nacht, der von 7 Tagen und dein üblicher Bereich |
 | Sauerstoff im Blut (Pulse Ox) | Der Durchschnitt und der niedrigste Wert |
 | Atmung | Atemzüge pro Minute, mit dem niedrigsten und dem höchsten Wert |
@@ -299,6 +296,26 @@ Gerade auf der Waage gestanden? Wenn du ein Gewicht einträgst, auch aus einer R
 Ältere Daten folgen nach und nach im Hintergrund, von den neuesten zu den ältesten, bis nichts Älteres mehr da ist. Bei vielen Jahren kann das ein paar Stunden dauern. Die Kurven vom Puls kommen zuletzt und langsam, 8 Tage alle 2 Stunden, weil Garmin nach jedem Tag einzeln gefragt werden muss: Ein Jahr dauert etwa 4 Tage.
 
 Bittet Garmin um eine Pause, wartet Health-y etwas länger als verlangt. Bis dahin ist **Jetzt abrufen** ausgeschaltet, und die Seite sagt, ab wann es wieder geht.
+
+## Blutzuckersensor
+
+Die Werte eines FreeStyle Libre können von selbst kommen, über das Internet. Health-y meldet sich dafür bei LibreLinkUp an, wo man die Werte eines Libre mit anderen teilt. Deine Libre-App geht weiter wie bisher, mit ihren Alarmen.
+
+1. Lade in der Libre-App ein Konto zu LibreLinkUp ein, am besten ein zweites eigenes mit einer anderen E-Mail-Adresse.
+2. Installiere die App LibreLinkUp, lege dort dieses Konto an und nimm die Einladung an. Die App kannst du danach entfernen; wenn eines Tages neue Bedingungen angenommen werden müssen, brauchst du sie wieder.
+3. Gib unter **Einstellungen > Blutzuckersensor** die Adresse und das Passwort dieses Kontos ein und tippe auf **Anmelden**. Teilen mehrere Personen ihre Werte mit ihm, wähle unter **Wessen Werte**.
+
+**Neue Werte abrufen** legt fest, wie oft das im Hintergrund geschieht, zuerst alle 4 Stunden. LibreLinkUp hat nur etwa die letzten 12 Stunden; so entsteht keine Lücke, solange dein Handy ab und zu online ist. Auch beim Öffnen der **Messwerte** kommen die neuesten Werte, und auf der Seite des Sensors jede Minute, solange du sie ansiehst. Der letzte Wert, mit der Uhrzeit und einem Pfeil, der zeigt, ob er steigt oder fällt, steht dort oben und auf der Karte in den Messwerten, dort zusammen mit dem Durchschnitt des Tages bis jetzt. Ein Wert, der älter als 15 Minuten ist, wird nicht so gezeigt. Für ältere Tage oder eine Lücke [importiere die Datei von LibreView](#aus-libreview-importieren): Beides passt zusammen.
+
+Dieser Wert hat eine Farbe: grün von 70 bis 180 mg/dL (3,9 bis 10,0 mmol/L), darüber orange, und rot unter 70 oder über 250 mg/dL (13,9 mmol/L). Die Grafiken des Sensors haben dieselben Farben hinter der Linie, die kleine auf der Karte den grünen Bereich. Steht diese auf einer Woche, zeigt sie jeden Wert; bei längerer Zeit den Durchschnitt jedes Tages. Das sind die Grenzen von Abbott, sie stehen grau unter **Farben der Werte**. Gib dort eigene ein, wenn du andere möchtest, auch ohne Konto. Auch wie viel der Zeit im Bereich war, wird damit gezählt, selbst für vergangene Tage.
+
+Der Hersteller Abbott bietet diesen Zugang nicht offiziell an: Er kann eines Tages nicht mehr gehen, und Abbott könnte das Konto sperren. Für Alarme und Entscheidungen zählt nur die Libre-App. Das Passwort bleibt verschlüsselt, auf diesem Handy und in verschlüsselten Sicherungen.
+
+### Aus LibreView importieren
+
+Für ältere Tage oder eine Lücke übernimmst du auf derselben Seite, **Einstellungen > Blutzuckersensor**, die Datei von LibreView. Das geht auch ohne Konto bei LibreLinkUp. Tippe auf **LibreView öffnen**, um im Browser zu [libreview.com](https://www.libreview.com) zu kommen; der Stift daneben ändert Name und Adresse, zum Beispiel auf die Seite, die du immer brauchst, oder auf die Website eines anderen Sensors. Health-y kann allerdings nur die Sensor-Dateien von LibreView lesen. Melde dich an und lade deine Glukosedaten als CSV-Datei auf dein Telefon herunter. Wähle sie mit **Datei wählen**. **Gefunden** zeigt, wie viele Tage neu sind. Die Datei enthält immer alles; importiere also einfach ab und zu die neueste: Nur Neues kommt dazu, und Werte, die die App des Sensors inzwischen korrigiert hat, werden auch hier korrigiert. Werte aus einem Blutstropfen darin kommen zu deinen gewöhnlichen Blutzuckerwerten. Insulin, Essen und Notizen aus LibreView werden nicht übernommen.
+
+**Werte des CGM-Sensors löschen** unten auf der Seite entfernt alle Werte des Sensors. Deine eigenen Messwerte bleiben.
 
 ## Messgeräte
 
@@ -328,7 +345,7 @@ Danach öffnest du die Seite, um einen Blutdruck, eine Temperatur oder den Sauer
 
 ## Sichern und wiederherstellen
 
-Jede Sicherung ist eine Datei mit allen Personen, Messwerten, Medikamenten und Einstellungen. Was von Garmin geladen wurde, ist auch dabei, ebenso deine Speicherorte. Verschlüsselte Sicherungen enthalten auch die Passwörter der Speicherorte und deinen Garmin-Schlüssel.
+Jede Sicherung ist eine Datei mit allen Personen, Messwerten, Medikamenten und Einstellungen. Was von Garmin geladen wurde, ist auch dabei, ebenso deine Speicherorte. Verschlüsselte Sicherungen enthalten auch die Passwörter der Speicherorte, deinen Garmin-Schlüssel und dein LibreLinkUp-Konto.
 
 ### Verschlüsselung
 
@@ -336,7 +353,7 @@ Sicherungen sind von Anfang an verschlüsselt, also lege zuerst ein Passwort fes
 
 **Schreib das Passwort an einem sicheren Ort auf.** Ohne es kann niemand deine Sicherungen öffnen, auch du nicht. Wenn du es änderst, behalten ältere Sicherungen das Passwort, mit dem sie gemacht wurden.
 
-Du kannst **Sicherungen verschlüsseln** ausschalten. Dann kann jeder, der eine Sicherungsdatei bekommt, deine Gesundheitsdaten lesen. Passwörter und der Garmin-Schlüssel sind in offenen Sicherungen nicht enthalten.
+Du kannst **Sicherungen verschlüsseln** ausschalten. Dann kann jeder, der eine Sicherungsdatei bekommt, deine Gesundheitsdaten lesen. Passwörter, der Garmin-Schlüssel und das LibreLinkUp-Konto sind in offenen Sicherungen nicht enthalten.
 
 ### Speicherorte
 
@@ -371,5 +388,5 @@ Schlägt eine automatische Sicherung auch nach ein paar Versuchen fehl, sagt ein
 
 ## Tipps
 
-- **Umzug auf ein neues Handy:** Installiere Health-y, stelle die letzte Sicherung mit **Einer Datei…** und deinem Sicherungspasswort wieder her und schalte dann deine Speicherorte ein. Der Garmin-Schlüssel kommt auch mit.
+- **Umzug auf ein neues Handy:** Installiere Health-y, stelle die letzte Sicherung mit **Einer Datei…** und deinem Sicherungspasswort wieder her und schalte dann deine Speicherorte ein. Der Garmin-Schlüssel und das LibreLinkUp-Konto kommen auch mit.
 - **Nach einem Absturz:** Beim nächsten Start zeigt Health-y, was schiefging. Tippe auf **Kopieren** und schick die Angaben weiter. Von selbst wird nichts gesendet.
