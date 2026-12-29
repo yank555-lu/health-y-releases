@@ -79,6 +79,7 @@ In **Misurazioni** la scheda di ogni tipo di misurazione mostra in piccolo gli u
 - **La glicemia** ha due grafici, con un pulsante per ciascuno. **Giorno per giorno** segue il tempo; per le medie, una barra va dal valore più basso al più alto. **Per ora** sovrappone tutti i giorni dalle 0:00 alle 24:00, un punto per misurazione (o per ora, con la media, quando sono moltissime): così vedi a quali ore i tuoi valori sono alti o bassi. Sotto il grafico, **Ultime 14 misurazioni** mostra la media dei tuoi 14 valori più recenti e, tra questi, quella del mattino (prima delle 12:00) e del resto della giornata, qualunque sia il periodo mostrato.
 - **Il cibo** è sotto il grafico della glicemia quando mostra una settimana o meno, giorno per giorno: come punti, e come posate quando ingrandisci fino a 3 giorni. Toccane uno per vedere cosa hai mangiato e come è cambiata la glicemia: l'ultimo valore prima, fino a 3 ore, e quello più vicino a 2 ore dopo.
 - **Il peso** mostra il tuo obiettivo, **la temperatura** la linea della febbre (38 °C) e, sotto il grafico, anche la media del mattino (prima delle 12:00) e del resto della giornata. Ogni peso e ogni temperatura mostra la differenza dalla misura precedente, ad es. ↓ 0,4, anche in **Oggi**.
+- **Sensore della glicemia** mostra ciò che un FreeStyle Libre ha annotato, una volta [importato](#importare-da-excel-o-libreview): per ogni giorno la media, con una barra dal valore più basso al più alto. Sotto c'è la curva del giorno che hai toccato, con un punto ogni 5 minuti; per un periodo più lungo è la media di quei giorni. **Le mie misurazioni come punti** mette sulla curva ciò che hai annotato tu, per confrontare. La fascia verde va da 70 a 180 mg/dL (da 3,9 a 10,0 mmol/L), l'intervallo abituale per i sensori, qualunque sia il tuo intervallo. I riquadri mostrano quanta parte del tempo era dentro, sotto e sopra. Questi valori non sono in **Oggi**, né nell'elenco delle tue misurazioni, né nelle loro medie. Due pulsanti cambiano il grafico: **Giorno per giorno** è quello descritto qui. **Per ora** sovrappone tutti i giorni del periodo dalle 0:00 alle 24:00, così vedi a quali ore i tuoi valori sono alti o bassi. Fino a 14 giorni, ogni giorno ha una sua linea sottile; con più giorni, una fascia scura contiene la metà centrale dei valori e una chiara 8 su 10. La linea forte è la media. Tocca il grafico per i valori a quell'ora. Con più di 300 misurazioni tue, i punti mostrano la media di ogni ora.
 - **Da Garmin** arriva un valore al giorno. **Il sonno** è una barra per notte con il tempo di ogni fase (profondo, leggero, REM, sveglio); sotto, due file di riquadri mostrano le medie, le ore a letto, il punteggio e il tempo di ogni fase. La linea sulle barre è il tuo obiettivo per ogni notte; il tempo da sveglio, in cima, non conta. **Lo stress** ha i colori dei suoi livelli, e riquadri per il tempo in ognuno. Per Body Battery e Pulse Ox una linea scende fino al valore più basso del giorno. Passi, piani e idratazione mostrano l'obiettivo impostato in Garmin. Nelle pagine di **Body Battery** e **Polso a riposo** un secondo grafico mostra l'andamento della Body Battery o del polso durante la giornata. Tocca un giorno, nel grafico sopra o nell'elenco, per vedere la sua curva; per un periodo più lungo è la media di quei giorni. Tocca la curva per il valore a quell'ora.
 - **Gira il telefono di lato** e il grafico riempie lo schermo.
 
@@ -184,7 +185,7 @@ In **Impostazioni > Persone** tocca una persona e inserisci i limiti che ti sono
 | Garmin | Riprende ciò che misurano il tuo orologio e la tua bilancia Garmin. Vedi sotto |
 | Misuratori | Prende i valori direttamente da misuratori di pressione, termometri e saturimetri Bluetooth. Vedi sotto |
 | Esportare | Il rapporto per il medico (PDF), o tutti i dati in un file per altri programmi. Vedi sotto |
-| Importare ed eliminare | Riprende misurazioni da un file Excel, o le elimina tutte. Vedi sotto |
+| Importare ed eliminare | Riprende misurazioni da un file Excel o da LibreView, o le elimina tutte. Vedi sotto |
 | Backup | Vedi sotto |
 | Aggiornamenti e info | Ricerca aggiornamenti, notifiche, visita guidata, questo manuale, Informazioni |
 
@@ -204,7 +205,7 @@ Senza **Mostra il contenuto del giro**, il widget mostra solo l'ora, il giro e q
 
 **Impostazioni > Esportare** crea un file da salvare o condividere. Scegli prima il **Formato**: il rapporto per il medico in PDF, o i dati per altri programmi. Poi scegli la persona, il **Periodo** e la **Lingua**, e tocca **Salva**, che chiede dove mettere il file, o **Condividi**, che lo passa a un'altra app, per esempio la posta.
 
-La lingua può essere quella di chi riceve il file, come il tuo medico: non cambia quella dell'app. Ciò che hai scritto tu, come i nomi dei farmaci, resta com'è. Le tue note sono nel file solo se spunti **Includi le mie note**, e il cibo solo con **Includi il cibo**. Ogni tipo di misurazione ha la sua casella, all'inizio tutte spuntate. Per i farmaci ce ne sono due: **Nei giri**, e **Al bisogno** per ciò che hai preso senza un giro. Anche ciò che arriva da Garmin ha una casella per ogni tipo, come **Sonno** o **Stress**. È elencato solo ciò di cui ci sono dati. Per il polso e la Body Battery, i file per altri programmi contengono anche la media di ogni ora. L'app ricorda queste scelte.
+La lingua può essere quella di chi riceve il file, come il tuo medico: non cambia quella dell'app. Ciò che hai scritto tu, come i nomi dei farmaci, resta com'è. Le tue note sono nel file solo se spunti **Includi le mie note**, e il cibo solo con **Includi il cibo**. Ogni tipo di misurazione ha la sua casella, all'inizio tutte spuntate, e così il **Sensore della glicemia**. Per i farmaci ce ne sono due: **Nei giri**, e **Al bisogno** per ciò che hai preso senza un giro. Anche ciò che arriva da Garmin ha una casella per ogni tipo, come **Sonno** o **Stress**. È elencato solo ciò di cui ci sono dati. Per il polso, la Body Battery e il sensore, i file per altri programmi contengono anche la media di ogni ora. L'app ricorda queste scelte.
 
 #### Rapporto per il medico (PDF)
 
@@ -214,7 +215,7 @@ Il rapporto riguarda una sola persona. Per ogni tipo di misurazione del periodo 
 - quante misurazioni sono basse, nell'intervallo, elevate o alte, e i limiti con cui sono confrontate
 - i grafici; la glicemia anche per ora del giorno
 
-Poi viene ciò che includi da Garmin: per ogni tipo la media, il valore più basso e più alto, e il grafico. Se lo includi, segue ciò che hai mangiato, giorno per giorno. Alla fine ci sono i farmaci, se spuntati: quali, quando e quanto, e quante delle assunzioni previste sono state fatte in quel periodo.
+Poi viene ciò che includi dal sensore della glicemia e da Garmin: per ogni tipo la media, il valore più basso e più alto, e il grafico; per il sensore anche quello per ora. Se lo includi, segue ciò che hai mangiato, giorno per giorno. Alla fine ci sono i farmaci, se spuntati: quali, quando e quanto, e quante delle assunzioni previste sono state fatte in quel periodo.
 
 #### Tutti i dati
 
@@ -230,9 +231,9 @@ I valori sono nelle unità impostate nell'app.
 
 I file non sono cifrati: chiunque ne riceva uno può leggerlo. Inoltre non possono essere ripristinati; per quello fai un backup.
 
-### Importare da Excel
+### Importare da Excel o LibreView
 
-**Impostazioni > Importare ed eliminare** riprende ciò che hai misurato finora da un file Excel (.xlsx) con una riga per data e ora.
+**Impostazioni > Importare ed eliminare** riprende ciò che hai misurato finora da un file Excel (.xlsx) o CSV con una riga per data e ora.
 
 1. Tocca **Scegli un file**. Se ci sono più persone, scegli prima di chi sono i valori.
 2. Controlla le **Colonne**. Vengono riconosciute dai titoli; correggi ciò che non va. Le colonne calcolate, come le medie, non servono. Una **Nota** va a ogni misurazione della sua riga.
@@ -244,9 +245,13 @@ Puoi importare di nuovo lo stesso file quando vuoi: ciò che è già nell'app al
 
 Le unità vengono riconosciute dalla grandezza dei valori (mg/dL o mmol/L, °C o °F). Il peso è preso nell'unità impostata nell'app.
 
+#### Valori di un sensore FreeStyle Libre
+
+Tocca **Apri LibreView** per andare su [libreview.com](https://www.libreview.com) nel browser; la matita accanto cambia il nome e l'indirizzo, per esempio con la pagina che ti serve sempre o con il sito di un altro sensore. Health-y può però leggere solo i file del sensore di LibreView. Accedi e scarica i tuoi dati del glucosio come file CSV sul telefono. Sceglilo con **Scegli un file**: Health-y lo riconosce da solo, quindi non ci sono colonne da controllare. **Trovato** mostra quanti giorni sono nuovi. Il file contiene sempre tutto; importa quindi semplicemente il più recente ogni tanto: si aggiunge solo ciò che è nuovo. I valori da una goccia di sangue che contiene vanno tra le tue solite misurazioni della glicemia. Insulina, cibo e note di LibreView non vengono ripresi.
+
 ### Eliminare tutte le misurazioni
 
-Nella stessa pagina, **Elimina tutte** toglie tutte le misurazioni di una persona: pressione, glicemia, temperatura, peso e ossigeno nel sangue. Per sicurezza devi scrivere **sì**. Solo un backup le riporta. I pesi da Garmin vengono caricati di nuovo, finché l'opzione è attiva. Giri e farmaci restano; le misurazioni previste tornano aperte.
+Nella stessa pagina, **Elimina tutte** toglie tutte le misurazioni di una persona: pressione, glicemia, temperatura, peso e ossigeno nel sangue. Per sicurezza devi scrivere **sì**. Solo un backup le riporta. I pesi da Garmin vengono caricati di nuovo, finché l'opzione è attiva. Giri e farmaci restano; le misurazioni previste tornano aperte. I valori di un sensore hanno lì un pulsante proprio, **Elimina i valori del sensore CGM**, e restano quando elimini le misurazioni.
 
 ## Garmin
 
