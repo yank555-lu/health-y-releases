@@ -79,6 +79,7 @@ Unter **Messwerte** zeigt die Karte jeder Messwertart die letzten Tage im Kleine
 - **Blutzucker** hat zwei Grafiken, mit einem Knopf für jede. **Tag für Tag** folgt der Zeit; bei Durchschnitten reicht ein Strich vom niedrigsten bis zum höchsten Wert. **Nach Uhrzeit** legt alle Tage übereinander, von 0:00 bis 24:00, ein Punkt pro Messwert (oder pro Stunde, mit dem Durchschnitt, wenn es sehr viele sind). So siehst du, zu welchen Zeiten deine Werte hoch oder niedrig sind. Unter der Grafik zeigt **Letzte 14 Messwerte** den Durchschnitt deiner 14 neuesten Werte und davon den der Werte vom Morgen (vor 12:00) und vom Rest des Tages, egal welche Zeit die Grafik zeigt.
 - **Essen** steht unter der Blutzucker-Grafik, wenn sie eine Woche oder weniger zeigt, Tag für Tag: als Punkte, und als Besteck, sobald du auf 3 Tage hineinzoomst. Tippe darauf, um zu sehen, was du gegessen hast und wie sich dein Blutzucker geändert hat: der letzte Wert davor, bis zu 3 Stunden, und der, der 2 Stunden danach am nächsten ist.
 - **Gewicht** zeigt dein Ziel, **Temperatur** die Linie für Fieber (38 °C) und unter der Grafik auch den Durchschnitt vom Morgen (vor 12:00) und vom Rest des Tages. Bei jedem Gewicht und jeder Temperatur steht der Unterschied zum vorigen Wert, z. B. ↓ 0,4, auch unter **Heute**.
+- **Blutzuckersensor** zeigt, was ein FreeStyle Libre notiert hat, sobald es [importiert](#aus-excel-oder-libreview-importieren) ist: für jeden Tag den Durchschnitt, mit einem Balken vom niedrigsten bis zum höchsten Wert. Darunter steht die Kurve des Tages, den du angetippt hast, mit einem Punkt alle 5 Minuten; bei einer längeren Zeit ist es der Durchschnitt dieser Tage. **Eigene Messwerte als Punkte** zeigt zum Vergleich auf der Kurve, was du selbst notiert hast. Der grüne Streifen geht von 70 bis 180 mg/dL (3,9 bis 10,0 mmol/L), dem üblichen Bereich für Sensoren, egal, welchen Zielbereich du eingestellt hast. Die Kacheln zeigen, wie viel der Zeit darin, darunter und darüber lag. Diese Werte stehen nicht unter **Heute**, nicht in der Liste deiner Messwerte und zählen nicht zu deren Durchschnitten. Zwei Knöpfe wechseln die Grafik: **Tag für Tag** ist die hier beschriebene. **Nach Uhrzeit** legt alle Tage des Zeitraums von 0:00 bis 24:00 übereinander; so siehst du, zu welchen Stunden deine Werte hoch oder niedrig sind. Bis zu 14 Tagen hat jeder Tag eine eigene dünne Linie; bei mehr Tagen umfasst ein dunkler Streifen die mittlere Hälfte der Werte und ein heller 8 von 10. Die kräftige Linie ist der Durchschnitt. Tippe auf die Grafik für die Werte zu dieser Uhrzeit. Bei mehr als 300 eigenen Messwerten zeigen die Punkte den Durchschnitt jeder Stunde.
 - **Von Garmin** gibt es einen Wert pro Tag. **Schlaf** ist ein Balken pro Nacht mit der Zeit in jeder Phase (tief, leicht, REM, wach); darunter zeigen zwei Reihen Kacheln die Durchschnitte, die Zeit im Bett, den Score und die Zeit jeder Phase. Die Linie über den Balken ist dein Ziel für jede Nacht; die Zeit im Wachen ganz oben zählt nicht dazu. **Stress** hat die Farben seiner Stufen und Kacheln für die Zeit in jeder. Bei Body Battery und Pulse Ox geht ein Strich bis zum niedrigsten Wert des Tages. Schritte, Etagen und Getrunkenes zeigen das Ziel, das bei Garmin eingestellt ist. Auf den Seiten von **Body Battery** und **Ruhepuls** zeigt eine zweite Grafik, wie die Body Battery oder der Puls im Lauf des Tages war. Tippe auf einen Tag, in der Grafik darüber oder in der Liste, um seine Kurve zu sehen; bei einer längeren Zeit ist es der Durchschnitt dieser Tage. Tippe auf die Kurve für den Wert zu dieser Uhrzeit.
 - **Drehe das Handy auf die Seite**, und die Grafik füllt den Bildschirm.
 
@@ -184,7 +185,7 @@ Tippe unter **Einstellungen > Personen** auf eine Person und trage die Grenzen e
 | Garmin | Übernimmt, was deine Garmin-Uhr und -Waage messen. Siehe unten |
 | Messgeräte | Übernimmt die Werte direkt von Blutdruckmessgeräten, Thermometern und Pulsoximetern mit Bluetooth. Siehe unten |
 | Exportieren | Der Bericht für den Arzt (PDF), oder alle Daten als Datei für andere Programme. Siehe unten |
-| Importieren & löschen | Übernimmt Messwerte aus einer Excel-Datei oder löscht alle. Siehe unten |
+| Importieren & löschen | Übernimmt Messwerte aus einer Excel-Datei oder aus LibreView oder löscht alle. Siehe unten |
 | Sicherungen | Siehe unten |
 | Updates & Info | Suche nach Updates, Benachrichtigungen, Rundgang, diese Anleitung, Über |
 
@@ -204,7 +205,7 @@ Ohne **Inhalt der Runde zeigen** zeigt das Widget nur Uhrzeit, Runde und wie vie
 
 **Einstellungen > Exportieren** macht eine Datei zum Speichern oder Teilen. Wähle zuerst das **Format**: den Bericht für den Arzt als PDF, oder die Daten für andere Programme. Wähle dann die Person, den **Zeitraum** und die **Sprache** und tippe auf **Speichern**, das fragt, wohin die Datei soll, oder auf **Teilen**, das sie an eine andere App weitergibt, etwa Mail.
 
-Die Sprache kann die des Empfängers sein, etwa deines Arztes: Sie ändert nichts an der Sprache der App. Was du selbst geschrieben hast, etwa die Namen der Medikamente, bleibt, wie es ist. Deine Notizen stehen nur in der Datei, wenn du **Meine Notizen aufnehmen** ankreuzt, das Essen nur mit **Essen aufnehmen**. Jede Art von Messwert hat ein eigenes Kästchen, am Anfang sind alle angekreuzt. Für die Medikamente gibt es zwei: **In den Runden**, und **Bei Bedarf** für das, was du ohne Runde genommen hast. Auch was von Garmin kommt, hat für jede Art ein Kästchen, etwa **Schlaf** oder **Stress**. Aufgelistet ist nur, wovon etwas da ist. Für Puls und Body Battery enthalten die Dateien für andere Programme auch den Durchschnitt jeder Stunde. Die App merkt sich das.
+Die Sprache kann die des Empfängers sein, etwa deines Arztes: Sie ändert nichts an der Sprache der App. Was du selbst geschrieben hast, etwa die Namen der Medikamente, bleibt, wie es ist. Deine Notizen stehen nur in der Datei, wenn du **Meine Notizen aufnehmen** ankreuzt, das Essen nur mit **Essen aufnehmen**. Jede Art von Messwert hat ein eigenes Kästchen, am Anfang sind alle angekreuzt; auch der **Blutzuckersensor** hat eines. Für die Medikamente gibt es zwei: **In den Runden**, und **Bei Bedarf** für das, was du ohne Runde genommen hast. Auch was von Garmin kommt, hat für jede Art ein Kästchen, etwa **Schlaf** oder **Stress**. Aufgelistet ist nur, wovon etwas da ist. Für Puls, Body Battery und Sensor enthalten die Dateien für andere Programme auch den Durchschnitt jeder Stunde. Die App merkt sich das.
 
 #### Bericht für den Arzt (PDF)
 
@@ -214,7 +215,7 @@ Der Bericht ist über eine Person. Für jede Art von Messwerten aus dem Zeitraum
 - wie viele Messwerte niedrig, im Zielbereich, erhöht oder hoch sind, und mit welchen Grenzen sie verglichen werden
 - die Grafiken; den Blutzucker auch nach Uhrzeit
 
-Danach kommt, was du von Garmin mit ausgibst: für jede Art der Durchschnitt, der niedrigste und der höchste Wert und die Grafik. Wenn du es ankreuzt, folgt, was du gegessen hast, Tag für Tag. Am Ende stehen die Medikamente, soweit angekreuzt: was, wann und wie viel, und wie viele der geplanten Einnahmen in dieser Zeit genommen wurden.
+Danach kommt, was du vom Blutzuckersensor und von Garmin mit ausgibst: für jede Art der Durchschnitt, der niedrigste und der höchste Wert und die Grafik; beim Sensor auch die nach Uhrzeit. Wenn du es ankreuzt, folgt, was du gegessen hast, Tag für Tag. Am Ende stehen die Medikamente, soweit angekreuzt: was, wann und wie viel, und wie viele der geplanten Einnahmen in dieser Zeit genommen wurden.
 
 #### Alle Daten
 
@@ -230,9 +231,9 @@ Die Werte stehen in den Einheiten, die in der App eingestellt sind.
 
 Die Dateien sind nicht verschlüsselt: Wer eine bekommt, kann sie lesen. Sie lassen sich auch nicht wiederherstellen; dafür gibt es die Sicherung.
 
-### Aus Excel importieren
+### Aus Excel oder LibreView importieren
 
-**Einstellungen > Importieren & löschen** übernimmt, was du bisher gemessen hast, aus einer Excel-Datei (.xlsx) mit einer Zeile pro Datum und Uhrzeit.
+**Einstellungen > Importieren & löschen** übernimmt, was du bisher gemessen hast, aus einer Excel-Datei (.xlsx) oder einer CSV-Datei mit einer Zeile pro Datum und Uhrzeit.
 
 1. Tippe auf **Datei wählen**. Bei mehreren Personen wählst du zuerst, wem die Werte gehören.
 2. Prüfe die **Spalten**. Sie werden an den Überschriften erkannt; ändere, was nicht stimmt. Berechnete Spalten wie Durchschnitte werden nicht gebraucht. Eine **Notiz** kommt zu jedem Messwert ihrer Zeile.
@@ -244,9 +245,13 @@ Du kannst dieselbe Datei jederzeit noch einmal importieren: Was zur selben Minut
 
 Die Einheiten werden an der Größe der Werte erkannt (mg/dL oder mmol/L, °C oder °F). Das Gewicht gilt in der Einheit, die in der App eingestellt ist.
 
+#### Werte eines Sensors FreeStyle Libre
+
+Tippe auf **LibreView öffnen**, um im Browser zu [libreview.com](https://www.libreview.com) zu kommen; der Stift daneben ändert Name und Adresse, zum Beispiel auf die Seite, die du immer brauchst, oder auf die Website eines anderen Sensors. Health-y kann allerdings nur die Sensor-Dateien von LibreView lesen. Melde dich an und lade deine Glukosedaten als CSV-Datei auf dein Telefon herunter. Wähle sie mit **Datei wählen**: Health-y erkennt sie von selbst, es gibt also keine Spalten zu prüfen. **Gefunden** zeigt, wie viele Tage neu sind. Die Datei enthält immer alles; importiere also einfach ab und zu die neueste: Nur Neues kommt dazu. Werte aus einem Blutstropfen darin kommen zu deinen gewöhnlichen Blutzuckerwerten. Insulin, Essen und Notizen aus LibreView werden nicht übernommen.
+
 ### Alle Messwerte löschen
 
-Auf derselben Seite entfernt **Alle löschen** alle Messwerte einer Person: Blutdruck, Blutzucker, Temperatur, Gewicht und Sauerstoff im Blut. Zur Sicherheit musst du **ja** eintippen. Nur eine Sicherung bringt sie zurück. Gewichte von Garmin werden wieder geladen, solange das eingeschaltet ist. Runden und Medikamente bleiben; geplante Messungen sind wieder offen.
+Auf derselben Seite entfernt **Alle löschen** alle Messwerte einer Person: Blutdruck, Blutzucker, Temperatur, Gewicht und Sauerstoff im Blut. Zur Sicherheit musst du **ja** eintippen. Nur eine Sicherung bringt sie zurück. Gewichte von Garmin werden wieder geladen, solange das eingeschaltet ist. Runden und Medikamente bleiben; geplante Messungen sind wieder offen. Die Werte eines Sensors haben dort einen eigenen Knopf, **Werte des CGM-Sensors löschen**, und bleiben, wenn du die Messwerte löschst.
 
 ## Garmin
 
