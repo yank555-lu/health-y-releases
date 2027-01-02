@@ -70,7 +70,7 @@ What your Garmin watch and scale measure, such as sleep, stress or steps, gets c
 
 ## Graphs
 
-In **Readings**, the card of each kind of reading shows the last days in small: 7 at first, a month for weight. The grey line with the heart, above blood pressure and blood oxygen, is the pulse. Tap a card for the big graph. Under it are the averages, then the lowest and the highest value, and all readings of the time shown. **ø of 8** means the average of 8 values, and the small number behind a blood pressure is the pulse. How much time it shows, and which, stays at the top of the page while you scroll.
+In **Readings**, the card of each kind of reading shows the last days in small: 7 at first, a month for weight. The grey line with the heart, above blood pressure and blood oxygen, is the pulse. Tap a card for the big graph. Under it are the averages, then the lowest and the highest value, and all readings of the time shown. Averages are made of the values as you see them, already rounded. **ø of 8** means the average of 8 values, and the small number behind a blood pressure is the pulse. How much time it shows, and which, stays at the top of the page while you scroll.
 
 - **Time:** 1 week, 1, 3, 6 or 9 months, 1 year, or **All**. The arrows go back in time and forward again. A short time shows every reading; a longer one shows averages, one point per day, per week, or per 4 weeks when it covers several years.
 - **With your fingers:** pull two fingers apart to see less time in more detail, or together to see more. Swipe left or right to go through the dates.
