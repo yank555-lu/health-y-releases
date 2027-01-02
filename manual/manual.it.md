@@ -70,7 +70,7 @@ Con **Personalizza**, in fondo alla pagina, scegli le schede: − ne toglie una,
 
 ## Grafici
 
-In **Misurazioni** la scheda di ogni tipo di misurazione mostra in piccolo gli ultimi giorni: 7 all'inizio, un mese per il peso. La linea grigia con il cuore, sopra la pressione e l'ossigeno nel sangue, è il polso. Tocca una scheda per il grafico grande. Sotto trovi le medie, poi il valore più basso e il più alto e tutte le misurazioni del periodo mostrato. **ø su 8** è la media di 8 valori, e il piccolo numero dietro una pressione è il polso. Quanto tempo mostra, e quale, resta in cima alla pagina mentre scorri.
+In **Misurazioni** la scheda di ogni tipo di misurazione mostra in piccolo gli ultimi giorni: 7 all'inizio, un mese per il peso. La linea grigia con il cuore, sopra la pressione e l'ossigeno nel sangue, è il polso. Tocca una scheda per il grafico grande. Sotto trovi le medie, poi il valore più basso e il più alto e tutte le misurazioni del periodo mostrato. Le medie si calcolano dai valori come li vedi, già arrotondati. **ø su 8** è la media di 8 valori, e il piccolo numero dietro una pressione è il polso. Quanto tempo mostra, e quale, resta in cima alla pagina mentre scorri.
 
 - **Periodo:** 1 settimana, 1, 3, 6 o 9 mesi, 1 anno, oppure **Tutto**. Con le frecce vai indietro nel tempo e di nuovo avanti. Un periodo breve mostra ogni misurazione; uno più lungo mostra le medie, un punto al giorno, a settimana, oppure ogni 4 settimane quando copre più anni.
 - **Con le dita:** allontana due dita per vedere meno tempo con più dettagli, avvicinale per vederne di più. Scorri a sinistra o a destra per passare da una data all'altra.
