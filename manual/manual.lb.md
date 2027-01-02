@@ -274,7 +274,7 @@ Kräiz un, wat's de wëlls, all Zort fir sech:
 | Stress | Den Duerchschnëtt vum Dag, den héchste Wäert an d'Zäit an all Stuf |
 | Body Battery | Den héchsten an den niddregste Wäert, opgelueden a verbraucht, a wéi et am Laf vum Dag war |
 | Roupuls | Och den niddregsten an den héchste Puls vum Dag, a wéi de Puls am Laf vum Dag war. Wat's de ënner **Iessen** notéiert hues, huet do eng Linn an e Besteck: tipp op d'Besteck, fir ze gesinn, wat's de giess hues, an den Duerchschnëtt vum Puls an der Stonn virdrun an an den 2 Stonnen duerno |
-| Häerzfrequenzvariabilitéit (HRV) | Den Duerchschnëtt vun der Nuecht, dee vu 7 Deeg, an däin üblechen Beräich |
+| Häerzfrequenzvariabilitéit (HRV) | Den Duerchschnëtt vun der Nuecht, dee vu 7 Deeg, an däin üblechen Beräich. De grénge Beräich op der Grafik geet mat, sou gesäis de, wéi en sech mat der Zäit ännert |
 | Sauerstoff am Blutt (Pulse Ox) | Den Duerchschnëtt an den niddregste Wäert |
 | Otmung | Wéi dacks's de an der Minutt oteems, mam niddregsten an dem héchste Wäert |
 | Gedronk | Wat's de bei Garmin agedroen hues, an däin Zil |
