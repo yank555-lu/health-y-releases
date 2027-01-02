@@ -274,7 +274,7 @@ Spunta ciò che vuoi, ogni tipo per conto suo:
 | Stress | La media del giorno, il valore più alto e il tempo in ogni livello |
 | Body Battery | Il valore più alto e più basso, caricato e usato, e l'andamento durante la giornata |
 | Polso a riposo | Anche il polso più basso e più alto del giorno, e l'andamento del polso durante la giornata. Quello che hai annotato in **Cibo** ha lì una linea e le posate: tocca le posate per vedere che cosa hai mangiato, e la media del polso nell'ora prima e nelle 2 ore dopo |
-| Variabilità cardiaca (HRV) | La media della notte, quella di 7 giorni e il tuo intervallo abituale |
+| Variabilità cardiaca (HRV) | La media della notte, quella di 7 giorni e il tuo intervallo abituale. La fascia verde del grafico lo segue, così vedi come cambia nel tempo |
 | Ossigeno nel sangue (Pulse Ox) | La media e il valore più basso |
 | Respirazione | Respiri al minuto, con il valore più basso e più alto |
 | Idratazione | Ciò che hai inserito in Garmin, e il tuo obiettivo |
