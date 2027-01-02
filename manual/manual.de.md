@@ -70,7 +70,7 @@ Mit **Anpassen** am Ende der Seite wählst du die Karten: − nimmt eine weg, + 
 
 ## Grafiken
 
-Unter **Messwerte** zeigt die Karte jeder Messwertart die letzten Tage im Kleinen: am Anfang 7, beim Gewicht einen Monat. Die graue Linie mit dem Herz, über Blutdruck und Sauerstoff im Blut, ist der Puls. Tippe auf eine Karte für die große Grafik. Darunter stehen die Durchschnitte, dann der niedrigste und der höchste Wert und alle Messwerte dieser Zeit. **ø aus 8** ist der Durchschnitt aus 8 Werten, und die kleine Zahl hinter einem Blutdruck ist der Puls. Wie viel Zeit sie zeigt und welche, bleibt beim Scrollen oben auf der Seite stehen.
+Unter **Messwerte** zeigt die Karte jeder Messwertart die letzten Tage im Kleinen: am Anfang 7, beim Gewicht einen Monat. Die graue Linie mit dem Herz, über Blutdruck und Sauerstoff im Blut, ist der Puls. Tippe auf eine Karte für die große Grafik. Darunter stehen die Durchschnitte, dann der niedrigste und der höchste Wert und alle Messwerte dieser Zeit. Durchschnitte werden aus den Werten gebildet, wie du sie siehst, also schon gerundet. **ø aus 8** ist der Durchschnitt aus 8 Werten, und die kleine Zahl hinter einem Blutdruck ist der Puls. Wie viel Zeit sie zeigt und welche, bleibt beim Scrollen oben auf der Seite stehen.
 
 - **Zeit:** 1 Woche, 1, 3, 6 oder 9 Monate, 1 Jahr oder **Alles**. Mit den Pfeilen gehst du in der Zeit zurück und wieder vor. Eine kurze Zeit zeigt jeden Messwert, eine längere Durchschnitte: ein Punkt pro Tag, pro Woche, oder pro 4 Wochen, wenn es mehrere Jahre sind.
 - **Mit den Fingern:** Zieh zwei Finger auseinander, um weniger Zeit genauer zu sehen, oder zusammen, um mehr zu sehen. Wische nach links oder rechts, um durch die Tage zu gehen.
