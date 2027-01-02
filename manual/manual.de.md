@@ -274,7 +274,7 @@ Kreuze an, was du willst, jede Art für sich:
 | Stress | Der Durchschnitt des Tages, der höchste Wert und die Zeit in jeder Stufe |
 | Body Battery | Der höchste und der niedrigste Wert, aufgeladen und verbraucht, und der Verlauf über den Tag |
 | Ruhepuls | Auch der niedrigste und der höchste Puls des Tages, und der Verlauf des Pulses über den Tag. Was du unter **Essen** notiert hast, hat dort eine Linie und ein Besteck: Tippe auf das Besteck, um zu sehen, was du gegessen hast, und den Durchschnitt des Pulses in der Stunde davor und den 2 Stunden danach |
-| Herzfrequenzvariabilität (HRV) | Der Durchschnitt der Nacht, der von 7 Tagen und dein üblicher Bereich |
+| Herzfrequenzvariabilität (HRV) | Der Durchschnitt der Nacht, der von 7 Tagen und dein üblicher Bereich. Der grüne Bereich auf der Grafik folgt ihm, so siehst du, wie er sich mit der Zeit ändert |
 | Sauerstoff im Blut (Pulse Ox) | Der Durchschnitt und der niedrigste Wert |
 | Atmung | Atemzüge pro Minute, mit dem niedrigsten und dem höchsten Wert |
 | Getrunken | Was du bei Garmin eingetragen hast, und dein Ziel |
