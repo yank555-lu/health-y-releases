@@ -274,7 +274,7 @@ Cochez ce que vous voulez, chaque type séparément :
 | Stress | La moyenne du jour, la valeur la plus haute, et le temps à chaque niveau |
 | Body Battery | La valeur la plus haute et la plus basse, chargé et utilisé, et l'évolution au fil de la journée |
 | Pouls au repos | Aussi le pouls le plus bas et le plus haut du jour, et l'évolution du pouls au fil de la journée. Ce que vous avez noté sous **Alimentation** y a une ligne et des couverts : touchez les couverts pour voir ce que vous avez mangé, et la moyenne du pouls dans l'heure avant et les 2 heures après |
-| Variabilité cardiaque (VFC) | La moyenne de la nuit, celle de 7 jours, et votre plage habituelle |
+| Variabilité cardiaque (VFC) | La moyenne de la nuit, celle de 7 jours, et votre plage habituelle. La zone verte du graphique la suit ; vous voyez ainsi comment elle évolue avec le temps |
 | Oxygène dans le sang (SpO₂) | La moyenne et la valeur la plus basse |
 | Respiration | Respirations par minute, avec la valeur la plus basse et la plus haute |
 | Hydratation | Ce que vous avez saisi chez Garmin, et votre objectif |
