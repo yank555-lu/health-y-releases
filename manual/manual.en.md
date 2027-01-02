@@ -274,7 +274,7 @@ Tick what you want, each kind on its own:
 | Stress | The average of the day, the highest value, and the time in each level |
 | Body Battery | The highest and lowest value, charged and used, and how it went over the day |
 | Resting pulse | Also the lowest and highest pulse of the day, and how the pulse went over the day. What you noted under **Food** has a line and cutlery there: tap the cutlery to see what you ate, and the average pulse of the hour before and of the 2 hours after |
-| Heart rate variability (HRV) | The average of the night, of 7 days, and your usual range |
+| Heart rate variability (HRV) | The average of the night, of 7 days, and your usual range. The green range on the graph follows it, so you see how it changes over time |
 | Oxygen in the blood (Pulse Ox) | The average and the lowest value |
 | Breathing | Breaths per minute, with the lowest and highest value |
 | Drinking | What you entered at Garmin, and your target |
