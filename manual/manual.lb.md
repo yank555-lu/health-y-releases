@@ -70,7 +70,7 @@ Mat **Upassen** um Enn vun der Säit wiels de d'Kaarten aus: − hëlt eng ewech
 
 ## Grafiken
 
-Ënner **Miesswäerter** weist d'Kaart vun all Zort Miesswäert déi lescht Deeg am Klengen: am Ufank 7, beim Gewiicht ee Mount. Déi gro Linn mam Häerz, iwwer Bluttdrock a Sauerstoff am Blutt, ass de Puls. Tipp op eng Kaart fir déi grouss Grafik. Drënner stinn d'Duerchschnëtter, dann deen niddregsten an deen héchste Wäert an all d'Miesswäerter vun där Zäit. **ø aus 8** ass den Duerchschnëtt aus 8 Wäerter, an déi kleng Zuel hannert engem Bluttdrock ass de Puls. Wéi vill Zäit se weist, a wéi eng, bleift uewen op der Säit stoen, wann's de scrolls.
+Ënner **Miesswäerter** weist d'Kaart vun all Zort Miesswäert déi lescht Deeg am Klengen: am Ufank 7, beim Gewiicht ee Mount. Déi gro Linn mam Häerz, iwwer Bluttdrock a Sauerstoff am Blutt, ass de Puls. Tipp op eng Kaart fir déi grouss Grafik. Drënner stinn d'Duerchschnëtter, dann deen niddregsten an deen héchste Wäert an all d'Miesswäerter vun där Zäit. D'Duerchschnëtter gi vun de Wäerter gerechent, wéi's de se gesäis, also schonn ofgeronnt. **ø aus 8** ass den Duerchschnëtt aus 8 Wäerter, an déi kleng Zuel hannert engem Bluttdrock ass de Puls. Wéi vill Zäit se weist, a wéi eng, bleift uewen op der Säit stoen, wann's de scrolls.
 
 - **Zäit:** 1 Woch, 1, 3, 6 oder 9 Méint, 1 Joer, oder **Alles**. Mat de Feiler gees de an der Zäit zréck an erëm no vir. Eng kuerz Zäit weist all Miesswäert, eng méi laang weist Duerchschnëtter: ee Punkt pro Dag, pro Woch, oder pro 4 Wochen, wann et e puer Joer sinn.
 - **Mat de Fanger:** zéi zwee Fanger auserneen, fir manner Zäit méi genee ze gesinn, oder zesummen, fir méi ze gesinn. Wësch no lénks oder riets, fir duerch d'Deeg ze goen.
